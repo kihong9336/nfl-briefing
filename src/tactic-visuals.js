@@ -814,7 +814,25 @@ function twoEdgePressureFumbleRecovery(item) {
   </section>`;
 }
 
+function counterHotWrBluffRelease(item) {
+  const panels = [
+    {label:'① 가드 풀 · 러닝 페이크', paths:'<path data-action="guard-pull" d="M70 110Q130 155 210 110" stroke="#78c8ff"/><path data-action="run-fake" d="M100 205L170 205" stroke="#ffd54a"/>', actors:player(60,100,'G')+player(80,205,'QB')+player(200,205,'RB')},
+    {label:'② WR 블록 동작 · 수비 반응', paths:'<path data-action="wr-bluff" d="M80 180L120 135" stroke="#78c8ff"/><path data-action="defense-reaction" d="M210 85L175 130" stroke="#ff5b68" stroke-dasharray="3 5"/>', actors:player(65,200,'WR')+player(220,65,'D','defense')},
+    {label:'③ WR 해제 · QB 패스', paths:'<path data-action="wr-release" d="M200 160L200 85" stroke="#78c8ff"/><path data-action="qb-pass" d="M80 210L180 85" stroke="#ffd54a" stroke-dasharray="10 7"/>', actors:player(65,225,'QB')+player(200,185,'WR')}
+  ];
+  return `<section class="counter-hot-wr" aria-label="${escapeXml(item.title)}" style="width:100%;min-width:0;overflow-wrap:anywhere">
+    <p>역할 개념도 · 실제 정렬 재현 아님. 화살표는 역할 전환을 설명하며 실제 루트 방향·거리를 뜻하지 않습니다.</p>
+    ${panels.map((p,i)=>`<svg data-step="${i+1}" class="play-diagram" viewBox="0 0 300 280" role="img" aria-label="${p.label}" style="display:block;width:100%;max-width:100%;height:auto">
+      <defs><marker id="wr-hot-${i}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path fill="context-stroke" d="M0 0L10 5L0 10z"/></marker></defs>
+      <rect class="field-bg" width="300" height="280" rx="12"/><text x="12" y="27" fill="currentColor" font-size="15">${p.label}</text>
+      <g fill="none" stroke-width="4" marker-end="url(#wr-hot-${i})">${p.paths}</g>${p.actors}
+    </svg>`).join('')}
+    <p>파랑 실선: 이동·블록 동작 / 빨강 짧은 점선: 수비 반응 / 노랑 긴 점선: 패스 / 노랑 실선: 러닝 페이크. D는 수비 역할입니다.</p>
+  </section>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'counter-hot-wr-bluff-release') return counterHotWrBluffRelease(item);
   if (item?.diagram?.kind === 'two-edge-pressure-fumble-recovery') return twoEdgePressureFumbleRecovery(item);
   if (item?.diagram?.kind === 'endzone-boundary-catch') return endzoneBoundaryCatch(item);
   if (item?.diagram?.kind === 'flat-release-middle-window') return flatReleaseMiddleWindow(item);
