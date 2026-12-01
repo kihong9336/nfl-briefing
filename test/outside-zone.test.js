@@ -1,0 +1,10 @@
+import {chromium} from 'playwright';
+import test from 'node:test';
+for (const width of [320,390]) test(`outside-zone mobile fit ${width}px`,async()=>{const browser=await chromium.launch({headless:true});try{const page=await browser.newPage({viewport:{width,height:844}});await page.setContent(renderTacticDiagram(tactic));assert.equal(await page.locator('svg').count(),3);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));assert.ok(await page.locator('svg').evaluateAll(nodes=>nodes.every(svg=>[...svg.querySelectorAll('text')].every(t=>{const b=t.getBoundingClientRect(),s=svg.getBoundingClientRect();return b.left>=s.left&&b.right<=s.right;}))));}finally{await browser.close();}});
+import assert from 'node:assert/strict';
+import {renderTacticDiagram} from '../src/tactic-visuals.js';
+import {validateEdition} from '../src/publish.js';
+import {briefings} from '../src/data.js';
+const tactic = {id:'outside-zone-test',team:'panthers',label:'러닝 개념',title:'바깥으로 늘리고 열린 길을 읽는 러닝',concept:'바깥쪽 이동으로 수비를 늘리는 일반적인 러닝 개념입니다.',easy:'공격선이 함께 움직이고 러닝백은 열린 길을 찾습니다.',gameUse:'구단의 경기 분석을 바탕으로 러닝을 이해하는 개념입니다.',whyItWorks:'수비가 가로로 움직이며 생기는 간격을 읽습니다.',defenseCounter:'수비는 바깥 경계와 안쪽 추격 간격을 유지합니다.',diagram:{kind:'outside-zone-stretch-read',caption:'실제 배치 재현이 아닌 일반적인 outside-zone 개념도'},breakdown:[1,2,3].map(n=>({label:String(n),text:'공격 움직임과 수비 대응을 함께 살펴보는 단계입니다.'})),watchOrder:['라인의 첫 이동 방향','바깥 경계를 지키는 수비','접촉 이후 주자의 전진'],source:{label:'Panthers',url:'https://www.panthers.com/news/inside-the-numbers-panthers-at-buccaneers-in-week-12'}};
+test('outside-zone diagram has mobile viewBox and distinct blocking, running, edge and pursuit',()=>{const html=renderTacticDiagram(tactic); for(const s of ['viewBox="0 0 360 360"','width:100%','data-action="zone-block"','data-action="runner-read"','data-action="edge-contain"','data-action="inside-pursuit"','실제 배치 재현 아님']) assert.ok(html.includes(s),s); assert.equal((html.match(/data-step=/g)||[]).length,3);});
+test('publication accepts sourced outside-zone tactic',()=>{const e=structuredClone(briefings.find(e=>e.sample===false)); e.tactics=[tactic]; assert.doesNotThrow(()=>validateEdition(e));});

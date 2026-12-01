@@ -831,7 +831,20 @@ function counterHotWrBluffRelease(item) {
   </section>`;
 }
 
+function outsideZoneStretchRead(item) {
+  const panels = [
+    {label:'① 함께 가로로 이동', actors:player(95,190,'OL')+player(155,190,'OL')+player(110,280,'RB'),paths:'<path data-action="zone-block" d="M95 165L140 145M155 165L200 145" stroke="#78c8ff"/><path d="M130 280Q200 280 250 230" stroke="#ffd54a" marker-end="url(#oz-run-0)"/>'},
+    {label:'② 바깥 경계 · 안쪽 틈 읽기',actors:player(100,280,'RB')+player(290,115,'D','defense')+player(170,90,'LB','defense'),paths:'<path data-action="runner-read" d="M120 280Q230 275 265 180M215 250L205 165" stroke="#ffd54a" marker-end="url(#oz-run-1)"/><path data-action="edge-contain" d="M290 140L290 190" stroke="#ff5b68" stroke-dasharray="5 5"/><path data-action="inside-pursuit" d="M170 115L205 160" stroke="#ff5b68" stroke-dasharray="5 5"/>'},
+    {label:'③ 진로 결정 · 접촉 이후 전진',actors:player(180,275,'RB')+player(120,160,'D','defense'),paths:'<path d="M180 250Q230 200 210 105" stroke="#ffd54a" marker-end="url(#oz-run-2)"/><path d="M140 175L175 210" stroke="#ff5b68" stroke-dasharray="5 5"/>'}
+  ];
+  return `<section aria-label="${escapeXml(item.title)}" style="width:100%;min-width:0">
+    ${panels.map((p,i)=>`<svg data-step="${i+1}" class="play-diagram" viewBox="0 0 360 360" role="img" aria-label="${p.label}" style="display:block;width:100%;height:auto"><defs><marker id="oz-run-${i}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="#ffd54a" d="M0 0L10 5L0 10z"/></marker></defs><rect class="field-bg" width="360" height="360" rx="12"/><text x="12" y="30" fill="#cbd5e1" font-size="16">${p.label}</text><text x="12" y="55" fill="#cbd5e1" font-size="13">공격 방향 ↑</text><g fill="none" stroke-width="4">${p.paths}</g>${p.actors}<text x="12" y="337" fill="#cbd5e1" font-size="13">일반 개념도 · 실제 배치 재현 아님</text></svg>`).join('')}
+    <p>파랑 선: 블로킹 이동 · 노랑 화살표: 러닝 경로·선택지 · 빨강 점선: 수비 대응. 같은 플레이의 좌표나 거리 재현이 아닙니다.</p>
+  </section>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'outside-zone-stretch-read') return outsideZoneStretchRead(item);
   if (item?.diagram?.kind === 'counter-hot-wr-bluff-release') return counterHotWrBluffRelease(item);
   if (item?.diagram?.kind === 'two-edge-pressure-fumble-recovery') return twoEdgePressureFumbleRecovery(item);
   if (item?.diagram?.kind === 'endzone-boundary-catch') return endzoneBoundaryCatch(item);
