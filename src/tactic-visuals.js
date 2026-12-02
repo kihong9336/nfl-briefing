@@ -843,7 +843,25 @@ function outsideZoneStretchRead(item) {
   </section>`;
 }
 
+function quickPassWindowDecision(item) {
+  const labels = ['① 보호와 거리', '② 안쪽으로 열린 창', '③ 공 보유 · 좁아지는 창'];
+  return `<section style="max-width:100%;min-width:0;overflow-wrap:anywhere"><p>일반 개념도 · 실제 정렬 재현 아님 · 공격 ↑</p>${labels.map((label,i)=>`<div data-panel="${i+1}" style="min-width:0"><h4>${label}</h4>
+    <svg class="play-diagram" viewBox="0 0 320 310" role="img" aria-label="${escapeXml(item.title)}: ${label}. 공격 위쪽, 첫 다운 선 너머의 안쪽 창과 QB 판단" style="display:block;width:100%;max-width:100%;height:auto">
+      <rect class="field-bg" width="320" height="310" rx="12"/>
+      <text x="16" y="26" fill="#cbd5e1" font-size="13">공격 ↑ · 거리 비례 아님</text>
+      <path d="M16 100H304" stroke="#ffd54a" stroke-width="2" stroke-dasharray="6 5"/><text x="16" y="90" fill="#ffd54a" font-size="13">첫 다운 선 · 5야드</text>
+      <path class="line-scrimmage" d="M16 190H304"/><text x="16" y="181" fill="#cbd5e1" font-size="13">스크리미지</text>
+      ${i>0?`<ellipse data-action="${i===1?'window-open':'window-narrow'}" cx="170" cy="65" rx="${i===1?55:22}" ry="24" fill="#ffd54a" fill-opacity="0.25" stroke="#ffd54a"/>`:''}
+      <path data-action="inside-route" d="M265 210V65H195l10 -5m-10 5l10 5" fill="none" stroke="#ffd54a" stroke-width="3"/>
+      ${player(160,260,'QB','offense',18)}${player(i===0?265:190,i===0?210:65,'WR','offense',17)}${player(i===0?280:i===1?245:220,i===0?145:50,'CB','defense',17)}
+      ${i===2?'<path data-action="man-pursuit" d="M245 45L215 58" stroke="#ff5b68" stroke-width="3" stroke-dasharray="4 4"/>':''}
+      <ellipse data-action="qb-hold" cx="181" cy="260" rx="4" ry="7" fill="#ffd54a"/>
+      <text x="16" y="300" fill="#cbd5e1" font-size="12">노랑: 루트·창·공 · 빨강: 맨 커버 수비</text>
+    </svg></div>`).join('')}</section>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'quick-pass-window-decision') return quickPassWindowDecision(item);
   if (item?.diagram?.kind === 'outside-zone-stretch-read') return outsideZoneStretchRead(item);
   if (item?.diagram?.kind === 'counter-hot-wr-bluff-release') return counterHotWrBluffRelease(item);
   if (item?.diagram?.kind === 'two-edge-pressure-fumble-recovery') return twoEdgePressureFumbleRecovery(item);
