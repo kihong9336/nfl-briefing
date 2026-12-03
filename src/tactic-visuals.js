@@ -860,7 +860,27 @@ function quickPassWindowDecision(item) {
     </svg></div>`).join('')}</section>`;
 }
 
+function twoBackShotgunPassOptions(item) {
+  return `<section style="max-width:100%;min-width:0;overflow-wrap:anywhere" aria-label="${escapeXml(item.title)}">
+    <p><strong>20 personnel · RB 2 · TE 0 · WR 3</strong><br>일반 배치 예시 · 실제 스냅 재현 아님</p>
+    <svg class="play-diagram" viewBox="0 0 320 280" role="img" aria-label="샷건 QB와 두 RB, 세 WR, OL 다섯 명. 공격 11명, 공격 방향 위쪽" style="display:block;width:100%;max-width:100%;height:auto">
+      <rect class="field-bg" width="320" height="280" rx="12"/>
+      <text x="16" y="28" fill="#cbd5e1" font-size="13">공격 ↑ · 샷건 · TE 없음</text>
+      <path class="line-scrimmage" d="M12 130H308"/>
+      ${[100,130,160,190,220].map(x=>player(x,145,'OL','offense',13)).join('')}
+      ${player(25,145,'WR','offense',15)}${player(65,180,'WR','offense',15)}${player(290,145,'WR','offense',15)}
+      ${player(160,215,'QB','offense',16)}${player(110,235,'RB','offense',16)}${player(210,235,'RB','offense',16)}
+    </svg>
+    <details open><summary>1 · 인원 확인</summary><p>OL 5명과 QB 1명, RB 2명, WR 3명이다. 러닝백 수만으로 러닝을 예측하지 않는다.</p></details>
+    <p>아래는 서로 다른 선택이다. 같은 RB가 동시에 두 임무를 수행하는 그림이 아니다.</p>
+    <details><summary>2A · 보호에 남는 선택</summary><p>RB가 QB 주변에 남아 압박을 막는다. 수비는 보호 인원과 실제 패스 출구를 따로 읽는다.</p></details>
+    <details><summary>2B · 패스 릴리스 선택</summary><p>RB가 백필드를 벗어나 패스 출구가 된다. 수비는 따라갈지 다른 수비수에게 인계할지 소통해야 한다.</p></details>
+    <details open><summary>3 · 수비의 인계</summary><p>러닝 통로를 지키면서 실제로 나온 패스 출구를 맡는다. 특정 커버리지 콜이나 실제 수비 실수를 재현한 것은 아니다.</p></details>
+  </section>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'two-back-shotgun-pass-options') return twoBackShotgunPassOptions(item);
   if (item?.diagram?.kind === 'quick-pass-window-decision') return quickPassWindowDecision(item);
   if (item?.diagram?.kind === 'outside-zone-stretch-read') return outsideZoneStretchRead(item);
   if (item?.diagram?.kind === 'counter-hot-wr-bluff-release') return counterHotWrBluffRelease(item);
