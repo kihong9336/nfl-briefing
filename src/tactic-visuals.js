@@ -879,7 +879,18 @@ function twoBackShotgunPassOptions(item) {
   </section>`;
 }
 
+function tossPullLeadHurdle(item) {
+  const panel = (label, drawing) => `<svg class="play-diagram" viewBox="0 0 320 190" role="img" aria-label="${label}" style="display:block;width:100%;max-width:100%;height:auto"><rect class="field-bg" width="320" height="190" rx="12"/><text x="14" y="25" fill="#cbd5e1" font-size="14">${label}</text>${drawing}</svg>`;
+  return `<section aria-label="${escapeXml(item.title)}" style="max-width:100%;min-width:0;overflow-wrap:anywhere">
+    <p>일반 개념도 · 실제 정렬·거리 재현 아님 · 2nd &amp; 1 at LA 5</p>
+    ${panel('1 · 피치: 공을 바깥으로', `${player(245,100,'QB')}${player(90,130,'RB')}<path class="pass-path" d="M220 105 Q170 150 115 130"/><text x="200" y="160" fill="#cbd5e1" font-size="13">Mahomes</text><text x="60" y="170" fill="#cbd5e1" font-size="13">Walker</text>`)}
+    ${panel('2 · 선행 블록: 태클이 먼저 이동', `${player(220,145,'LT')}${player(90,70,'CB','defense')}<path class="route-path" d="M198 140 Q90 145 90 100"/><path class="pressure-path" d="M70 98 H110"/><text x="190" y="180" fill="#cbd5e1" font-size="13">Benson</text><text x="45" y="45" fill="#cbd5e1" font-size="13">McDuffie</text>`)}
+    ${panel('3 · 마무리: 블록 접점 너머 골라인', `<path class="line-scrimmage" d="M15 60H305"/><text x="190" y="50" fill="#cbd5e1" font-size="13">GOAL LINE</text>${player(100,145,'RB')}<path class="route-path" d="M100 120 Q45 75 100 40"/><ellipse cx="115" cy="95" rx="22" ry="12" fill="#78c8ff"/><text x="155" y="110" fill="#cbd5e1" font-size="13">블록 접점</text><text x="150" y="155" fill="#cbd5e1" font-size="13">Walker · 5-yard TD</text>`)}
+  </section>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'toss-pull-lead-hurdle') return tossPullLeadHurdle(item);
   if (item?.diagram?.kind === 'two-back-shotgun-pass-options') return twoBackShotgunPassOptions(item);
   if (item?.diagram?.kind === 'quick-pass-window-decision') return quickPassWindowDecision(item);
   if (item?.diagram?.kind === 'outside-zone-stretch-read') return outsideZoneStretchRead(item);
