@@ -889,7 +889,18 @@ function tossPullLeadHurdle(item) {
   </section>`;
 }
 
+function heavyToEmptyMatchup(item) {
+  const panel = (label, drawing) => `<svg class="play-diagram" viewBox="0 0 320 190" role="img" aria-label="${label}" style="display:block;width:100%;max-width:100%;height:auto"><rect class="field-bg" width="320" height="190" rx="12"/><text x="14" y="25" fill="#cbd5e1" font-size="14">${label}</text>${drawing}</svg>`;
+  return `<section aria-label="${escapeXml(item.title)}" style="max-width:100%;min-width:0;overflow-wrap:anywhere">
+    <p>일반 관계 개념도 · 실제 좌표 재현 아님</p>
+    ${panel('1 · 3TE 인원 → 무거운 수비', `${player(90,90,'TE')}${player(160,90,'TE')}${player(230,90,'TE')}<text x="22" y="150" fill="#cbd5e1" font-size="14">짧은 거리 러닝에 대비한 수비 인원</text>`)}
+    ${panel('2 · 같은 인원 → 다섯 명 분산', `${[40,100,160,220,280].map(x => player(x,70,'O','offense',16)).join('')}<path class="pass-path" d="M160 90V125"/>${player(160,145,'D','defense',16)}<text x="190" y="118" fill="#cbd5e1" font-size="14">Kelce ↔ Bailey</text><text x="18" y="180" fill="#cbd5e1" font-size="13">O: 패스 출구 · D: 커버 담당</text>`)}
+    ${panel('3 · 빠른 스냅 → 중앙 패스', `${player(65,115,'QB')}${player(250,115,'TE')}<path class="pass-path" d="M90 115H225"/><text x="110" y="95" fill="#cbd5e1" font-size="14">8야드 연결</text><text x="20" y="170" fill="#cbd5e1" font-size="13">수비 재정렬 전 시작 · 공격 기회 갱신</text>`)}
+  </section>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'heavy-to-empty-matchup') return heavyToEmptyMatchup(item);
   if (item?.diagram?.kind === 'toss-pull-lead-hurdle') return tossPullLeadHurdle(item);
   if (item?.diagram?.kind === 'two-back-shotgun-pass-options') return twoBackShotgunPassOptions(item);
   if (item?.diagram?.kind === 'quick-pass-window-decision') return quickPassWindowDecision(item);
