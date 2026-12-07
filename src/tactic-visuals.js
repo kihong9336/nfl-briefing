@@ -899,7 +899,20 @@ function heavyToEmptyMatchup(item) {
   </section>`;
 }
 
+function goalLineLowDriveJumpSplit(item) {
+  const panel = (label, drawing, note) => `<svg class="play-diagram" viewBox="0 0 320 210" role="img" aria-label="${escapeXml(label)}" style="width:100%;max-width:100%;height:auto"><title>${escapeXml(label)}</title><rect width="320" height="210" rx="12" fill="#102b24"/><text x="14" y="25" fill="#fff" font-size="15">${label}</text><path d="M165 42V175" stroke="#fff" stroke-width="2" stroke-dasharray="5 4"/><text x="174" y="55" fill="#cbd5e1" font-size="12">골라인</text>${drawing}<text x="14" y="197" fill="#cbd5e1" font-size="13">${note}</text></svg>`;
+  const qb = player(62,145,'QB','offense',18);
+  const dl = player(190,145,'DL','defense',18);
+  const lb = player(190,84,'LB','defense',18);
+  return `<section class="goal-line-split" aria-label="${escapeXml(item.title)}" style="max-width:100%;min-width:0;overflow-wrap:anywhere"><p>일반 역할 개념도 · 실제 배치 재현 아님 · 옆에서 본 높이 관계 · 공격 →</p>
+    ${panel('① 낮은 길과 점프를 구분', `${qb}${dl}${lb}<path d="M83 145H161M83 132Q120 50 161 84" fill="none" stroke="#f4cc58" stroke-width="3"/>`, '노랑: QB의 두 가지 전진 선택')}
+    ${panel('② DL은 낮게, LB는 위로', `${qb}${dl}${lb}<path d="M168 145H141M168 84H141" stroke="#7dd3fc" stroke-width="4"/><text x="226" y="89" fill="#fff" font-size="12">점프 대비</text><text x="226" y="149" fill="#fff" font-size="12">낮은 길 저지</text>`, '점프 담당이 떠도 라인은 버텨야 한다')}
+    ${panel('③ 아래쪽 선택도 라인이 저지', `${qb}${dl}${lb}<path d="M83 145H143" stroke="#f4cc58" stroke-width="4"/><path d="M150 130V160" stroke="#7dd3fc" stroke-width="5"/><text x="18" y="75" fill="#fff" font-size="13">위쪽 대안 제한</text>`, '두 역할의 협동으로 필요한 전진 차단')}
+  </section>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'goal-line-low-drive-jump-split') return goalLineLowDriveJumpSplit(item);
   if (item?.diagram?.kind === 'heavy-to-empty-matchup') return heavyToEmptyMatchup(item);
   if (item?.diagram?.kind === 'toss-pull-lead-hurdle') return tossPullLeadHurdle(item);
   if (item?.diagram?.kind === 'two-back-shotgun-pass-options') return twoBackShotgunPassOptions(item);
