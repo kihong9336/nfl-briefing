@@ -911,7 +911,25 @@ function goalLineLowDriveJumpSplit(item) {
   </section>`;
 }
 
+function december8Concept(item) {
+  const push = item.diagram.kind === 'te-direct-snap-double-push';
+  const prefix = push ? 'direct-snap' : 'spill-fit';
+  const panel = (n, label, drawing, note) => `<svg class="play-diagram" viewBox="0 0 320 210" role="img" aria-label="${escapeXml(label)}" style="display:block;width:100%;max-width:100%;height:auto"><title>${escapeXml(label)}</title><defs><marker id="${prefix}-${n}-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="#f4cc58" d="M0 0L10 5L0 10z"/></marker><marker id="${prefix}-${n}-d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="#7dd3fc" d="M0 0L10 5L0 10z"/></marker></defs><rect width="320" height="210" rx="12" fill="#102b24"/><text x="12" y="24" fill="#fff" font-size="14">${label}</text>${drawing}<text x="12" y="197" fill="#cbd5e1" font-size="12">${note}</text></svg>`;
+  const line = (n,d,defense=false) => `<path d="${d}" fill="none" stroke="${defense?'#7dd3fc':'#f4cc58'}" stroke-width="3" ${defense?'stroke-dasharray="5 3"':''} marker-end="url(#${prefix}-${n}-${defense?'d':'o'})"/>`;
+  const content = push ? [
+    panel(1,'① 센터 → TE 직접 스냅',`${player(160,65,'C')}${player(160,150,'TE')}${line(1,'M160 89V123')}`,'공의 전달 방향 ↓ · 전진 방향 ↑'),
+    panel(2,'② 전방 블록 + 후방 지원',`${player(160,62,'OL','offense',17)}${player(160,112,'TE','offense',18)}${player(100,165,'OL1','offense',18)}${player(220,165,'OL2','offense',18)}${line(2,'M160 44V33')}${line(2,'M113 149L145 128')}${line(2,'M207 149L175 128')}`,'앞은 공간을 만들고 뒤의 두 OL은 밀어준다'),
+    panel(3,'③ 구령보다 공의 출발 확인',`${player(160,65,'D','defense')}${player(160,145,'TE')}<path d="M25 105H295" stroke="#fff" stroke-dasharray="5 4"/><text x="22" y="48" fill="#fff" font-size="12">수비: 출발 규율</text>${line(3,'M160 122V110')}`,'변화하는 구령 · 성급한 출발은 오프사이드')
+  ] : [
+    panel(1,'① 엣지의 안쪽 압축',`${player(160,70,'EDGE','defense',20)}${player(160,145,'OL')}${line(1,'M160 94V119',true)}`,'EDGE: 가장자리 수비 · 블로커의 통로 압축'),
+    panel(2,'② 주자를 바깥으로 유도',`${player(130,75,'EDGE','defense',20)}${player(100,155,'RB')}${line(2,'M120 151Q230 155 240 76')}`,'노랑 실선: RB 이동 · 안쪽 길이 좁아진다'),
+    panel(3,'③ 바깥 지원이 마무리',`${player(100,60,'S','defense')}${player(100,155,'RB')}${line(3,'M120 151Q220 155 245 110')}${line(3,'M124 62Q220 62 245 98',true)}`,'파랑 점선: 수비 이동 · S는 세이프티')
+  ];
+  return `<section aria-label="${escapeXml(item.title)}" style="max-width:100%;min-width:0;overflow-wrap:anywhere"><p>일반 개념도 · 실제 정렬 재현 아님 · 공격 전진 ↑</p>${content.join('')}</section>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (['te-direct-snap-double-push', 'spill-overlap-run-fit'].includes(item?.diagram?.kind)) return december8Concept(item);
   if (item?.diagram?.kind === 'goal-line-low-drive-jump-split') return goalLineLowDriveJumpSplit(item);
   if (item?.diagram?.kind === 'heavy-to-empty-matchup') return heavyToEmptyMatchup(item);
   if (item?.diagram?.kind === 'toss-pull-lead-hurdle') return tossPullLeadHurdle(item);
