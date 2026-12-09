@@ -928,7 +928,25 @@ function december8Concept(item) {
   return `<section aria-label="${escapeXml(item.title)}" style="max-width:100%;min-width:0;overflow-wrap:anywhere"><p>일반 개념도 · 실제 정렬 재현 아님 · 공격 전진 ↑</p>${content.join('')}</section>`;
 }
 
+function delayedCornerBlitz(item) {
+  const panels = [
+    ['① 태클의 첫 반응', 'Faalele는 Sweat를 칩 · Johnson 대기', '<path data-action="tackle-chip" d="M210 166L190 125" stroke="#78c8ff"/>'],
+    ['② 한 박자 늦은 진입', 'Bush 반대편 압박 · Johnson 진입', '<path data-action="delayed-entry" d="M280 110Q300 175 235 220" stroke="#ff5b68"/><path data-action="opposite-pressure" d="M55 110Q45 175 125 220" stroke="#ff5b68"/>'],
+    ['③ 탈출을 따라 마무리', 'Lawrence 오른쪽 이동 · Johnson 추격', '<path data-action="qb-escape" d="M165 230L240 250" stroke="#ffd54a"/><path data-action="corner-pursuit" d="M280 110Q310 200 250 250" stroke="#ff5b68"/>']
+  ];
+  return `<section aria-label="${escapeXml(item.title)}" style="max-width:100%;min-width:0;overflow-wrap:anywhere"><p>구단 분석에 따른 일반 개념도 · 실제 정렬 재현 아님. 공격의 오른쪽은 화면 오른쪽이며 수비의 왼쪽입니다.</p>${panels.map(([label,note,paths],i)=>`<div data-panel="${i+1}"><h4>${label}</h4>
+    <svg class="play-diagram" viewBox="0 0 340 320" role="img" aria-labelledby="delayed-title-${i} delayed-desc-${i}" style="display:block;width:100%;max-width:100%;height:auto">
+      <title id="delayed-title-${i}">${escapeXml(item.title)} · ${label}</title><desc id="delayed-desc-${i}">${note}. 공격 방향 위쪽, 주체 사이 역할 관계를 표시하며 거리 비례가 아닙니다.</desc>
+      <defs><marker id="delayed-arrow-${i}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="context-stroke" d="M0 0L10 5L0 10z"/></marker></defs>
+      <rect class="field-bg" width="340" height="320" rx="12"/><text x="14" y="25" fill="#cbd5e1" font-size="13">공격 ↑ · 공격 오른쪽 →</text><path class="line-scrimmage" d="M15 150H325"/>
+      <g fill="none" stroke-width="4" marker-end="url(#delayed-arrow-${i})">${paths}</g>
+      ${player(210,185,'RT','offense',18)}${player(185,105,'EDGE','defense',20)}${player(280,90,'CB','defense',18)}${player(55,90,'LB','defense',18)}${player(i===2?245:165,i===2?255:235,'QB','offense',18)}
+      <g fill="#cbd5e1" font-size="12"><text x="184" y="215">Faalele</text><text x="155" y="72">Sweat</text><text x="255" y="60">Johnson</text><text x="35" y="60">Bush</text><text x="125" y="285">Lawrence</text><text x="14" y="310">파랑: 칩 · 빨강: 압박 · 노랑: QB 이동</text></g>
+    </svg></div>`).join('')}</section>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'delayed-corner-blitz-protection-commitment') return delayedCornerBlitz(item);
   if (['te-direct-snap-double-push', 'spill-overlap-run-fit'].includes(item?.diagram?.kind)) return december8Concept(item);
   if (item?.diagram?.kind === 'goal-line-low-drive-jump-split') return goalLineLowDriveJumpSplit(item);
   if (item?.diagram?.kind === 'heavy-to-empty-matchup') return heavyToEmptyMatchup(item);
