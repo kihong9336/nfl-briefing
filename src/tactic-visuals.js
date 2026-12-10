@@ -945,7 +945,20 @@ function delayedCornerBlitz(item) {
     </svg></div>`).join('')}</section>`;
 }
 
+function threeUnderneath(item) {
+  const panels = ['① 압박처럼 보여도 출구를 준비', '② 드롭 반대쪽에 3 대 2', '③ 두 번째 짧은 창으로 연결'];
+  return `<section style="max-width:100%;min-width:0;overflow-wrap:anywhere" aria-label="${escapeXml(item.title)}"><p>일반 개념도 · 실제 선수 좌표나 전체 22명의 배치 재현이 아닙니다.</p>${panels.map((label,i)=>`<div data-panel="${i+1}"><h4>${label}</h4><svg class="play-diagram" viewBox="0 0 340 340" style="display:block;width:100%;max-width:100%;height:auto" role="img" aria-labelledby="under-title-${i} under-desc-${i}"><title id="under-title-${i}">${label}</title><desc id="under-desc-${i}">공격 방향 위쪽. 압박 위협과 실제 러시는 구분한다. 왼쪽으로 드롭하는 수비 반대쪽에 세 리시버와 두 짧은 수비가 만드는 패스 창.</desc><defs><marker id="under-arrow-${i}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="context-stroke" d="M0 0L10 5L0 10z"/></marker></defs><rect class="field-bg" width="340" height="340" rx="12"/><text x="12" y="24" fill="#cbd5e1" font-size="14">공격 ↑ · 역할 관계도</text><path class="line-scrimmage" d="M12 210H328"/>
+  <g fill="none" stroke-width="3" marker-end="url(#under-arrow-${i})">
+  ${i===0?'<path data-action="pressure-threat" d="M80 190L110 235M140 190L135 235" stroke="#ff5b68" stroke-dasharray="5 5"/>':'<path data-action="actual-rush" d="M140 190L135 245" stroke="#ff5b68"/><path data-action="zone-drop" d="M80 190L45 130" stroke="#78c8ff"/>'}
+  <path data-action="receiver-one" d="M175 245L175 175L150 175" stroke="#ffd54a"/><path data-action="receiver-two" d="M235 245L235 135L215 150" stroke="#ffd54a"/><path data-action="receiver-three" d="M300 245L300 175L315 175" stroke="#ffd54a"/>
+  ${i===2?'<path data-action="short-pass" d="M115 285L215 150" stroke="#ffd54a" stroke-dasharray="4 5"/>':''}</g>
+  ${i>0?'<ellipse cx="225" cy="125" rx="90" ry="45" fill="#78c8ff" fill-opacity=".10" stroke="#78c8ff" stroke-dasharray="5 5"/>':''}
+  ${player(110,285,'QB','offense',16)}${player(i?45:80,i?110:185,'LB','defense',16)}${player(140,185,'D','defense',16)}${player(175,245,'R1','offense',16)}${player(235,245,'R2','offense',16)}${player(300,245,'R3','offense',16)}${player(190,100,'D1','defense',16)}${player(275,100,'D2','defense',16)}
+  <g fill="#cbd5e1" font-size="12"><text x="12" y="317">노랑: 루트 · 점선: 패스/압박 위협</text><text x="12" y="333">빨강 실선: 실제 러시 · 파랑: 드롭</text></g></svg></div>`).join('')}</section>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'three-underneath-vs-zone-dropper') return threeUnderneath(item);
   if (item?.diagram?.kind === 'delayed-corner-blitz-protection-commitment') return delayedCornerBlitz(item);
   if (['te-direct-snap-double-push', 'spill-overlap-run-fit'].includes(item?.diagram?.kind)) return december8Concept(item);
   if (item?.diagram?.kind === 'goal-line-low-drive-jump-split') return goalLineLowDriveJumpSplit(item);
