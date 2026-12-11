@@ -957,7 +957,18 @@ function threeUnderneath(item) {
   <g fill="#cbd5e1" font-size="12"><text x="12" y="317">노랑: 루트 · 점선: 패스/압박 위협</text><text x="12" y="333">빨강 실선: 실제 러시 · 파랑: 드롭</text></g></svg></div>`).join('')}</section>`;
 }
 
+function crossDogCreeper(item) {
+  const labels = ['① 중앙의 두 LB · 보호 담당 확인', '② 교차 진입 · 보호 경로의 접점', '③ 중앙 압박 + 양쪽 엣지 드롭'];
+  return `<section aria-label="${escapeXml(item.title)}" style="max-width:100%;min-width:0;overflow-wrap:anywhere"><p>일반 개념도 · 실제 정렬 재현 아님 · 공격 ↑</p>${labels.map((label,i)=>`<div data-panel="${i+1}"><h4>${label}</h4><svg class="play-diagram" viewBox="0 0 320 360" role="img" aria-label="${label}" style="display:block;width:100%;max-width:100%;height:auto"><title>${label}</title><desc>LB1은 Cashman, LB2는 Eric Wilson. 센터 Jared Wilson과 러닝백 Stevenson의 보호 경로 사이로 교차 압박이 들어온다.</desc><defs><marker id="cross-dog-${i}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="context-stroke" d="M0 0L10 5L0 10z"/></marker></defs><rect class="field-bg" width="320" height="360" rx="12"/><path class="line-scrimmage" d="M14 160H306"/>
+  <g fill="none" stroke-width="3" marker-end="url(#cross-dog-${i})">
+  ${i===0?'<path data-action="center-protection" d="M140 204L125 132" stroke="#ffd54a" stroke-dasharray="5 4"/><path data-action="rb-protection" d="M220 239L205 132" stroke="#ffd54a" stroke-dasharray="5 4"/>':'<path data-action="cross-wilson" d="M195 132Q175 175 122 190" stroke="#ff5b68"/><path data-action="cross-cashman" d="M125 132Q180 168 180 230L157 266" stroke="#ff5b68"/><ellipse cx="150" cy="184" rx="34" ry="20" stroke="#ffd54a" stroke-dasharray="4 4"/>'}
+  ${i===2?'<path data-action="left-edge-drop" d="M42 126L42 65" stroke="#78c8ff"/><path data-action="right-edge-drop" d="M278 126L278 65" stroke="#78c8ff"/>':''}</g>
+  ${player(125,112,'LB1','defense',17)}${player(195,112,'LB2','defense',17)}${player(42,145,'E','defense',16)}${player(278,145,'E','defense',16)}${player(140,222,'C','offense',17)}${player(220,258,'RB','offense',17)}${player(140,286,'QB','offense',17)}
+  <g fill="#cbd5e1" font-size="12"><text x="87" y="84">Cashman</text><text x="172" y="84">Eric Wilson</text><text x="53" y="247">Jared Wilson</text><text x="191" y="292">Stevenson</text><text x="12" y="325">빨강: 교차 압박 · 노랑: 보호/접점</text><text x="12" y="345">파랑: 엣지 드롭 · E: 가장자리 수비</text></g></svg></div>`).join('')}</section>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'cross-dog-creeper-rb-center') return crossDogCreeper(item);
   if (item?.diagram?.kind === 'three-underneath-vs-zone-dropper') return threeUnderneath(item);
   if (item?.diagram?.kind === 'delayed-corner-blitz-protection-commitment') return delayedCornerBlitz(item);
   if (['te-direct-snap-double-push', 'spill-overlap-run-fit'].includes(item?.diagram?.kind)) return december8Concept(item);
