@@ -967,7 +967,28 @@ function crossDogCreeper(item) {
   <g fill="#cbd5e1" font-size="12"><text x="87" y="84">Cashman</text><text x="172" y="84">Eric Wilson</text><text x="53" y="247">Jared Wilson</text><text x="191" y="292">Stevenson</text><text x="12" y="325">빨강: 교차 압박 · 노랑: 보호/접점</text><text x="12" y="345">파랑: 엣지 드롭 · E: 가장자리 수비</text></g></svg></div>`).join('')}</section>`;
 }
 
+function zeroThreatQuartersScreen(item) {
+  const labels = ['1 · Cover-0: 일곱 명 압박', '2 · Quarters: 두 명 후퇴', '3 · Cover-2: 스크린 대응'];
+  const notes = ['7명 러시 ↔ 6명 보호 · 깊은 안전망 없음', 'P: Ponder · S: Spillane · B: Byard', '짧은 패스 길목으로 수비 집결'];
+  return `<section aria-label="${escapeXml(item.title)}" style="max-width:100%;min-width:0;overflow-wrap:anywhere"><p>일반 개념도 · 실제 좌표 재현 아님 · 공격 ↑. 각 패널은 서로 다른 콜입니다. Cover-2의 인원 배치는 원리 설명용입니다.</p>${labels.map((label,i)=>{
+    const front=[40,80,120,160,200,240,280];
+    const deep=i===0?[]:i===1?[40,120,200,280]:[80,240];
+    const back=i===0?[[35,110],[115,110],[205,110],[285,110]]:i===1?deep.map(x=>[x,60]):[[80,60],[240,60],[160,115],[40,115]];
+    const arrow=(action,x,y,tx,ty)=>`<path data-action="${action}" d="M${x} ${y}L${tx} ${ty}" fill="none" stroke="${action==='rush'?'#ff5b68':'#78c8ff'}" stroke-width="3" ${action==='drop'?'stroke-dasharray="5 4"':''} marker-end="url(#zero-${i}-${action})"/>`;
+    return `<div data-panel="${i+1}"><h4>${label}</h4><svg class="play-diagram" viewBox="0 0 320 320" role="img" aria-label="${label}" style="display:block;width:100%;max-width:100%;height:auto"><title>${label}</title><defs>${['rush','drop'].map(a=>`<marker id="zero-${i}-${a}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="${a==='rush'?'#ff5b68':'#78c8ff'}" d="M0 0L10 5L0 10z"/></marker>`).join('')}</defs><rect class="field-bg" width="320" height="320" rx="12"/>
+      ${deep.map(x=>`<rect data-zone="deep" x="${x-(i===1?32:65)}" y="35" width="${i===1?64:130}" height="50" rx="10" fill="#78c8ff" fill-opacity=".15"/>`).join('')}
+      <path class="line-scrimmage" d="M12 205H308"/>
+      ${front.map((x,n)=>{const drop=i===1&&(n===1||n===5)||i===2&&(n===0||n===1||n===5);return arrow(drop?'drop':'rush',x,drop?160:190,drop?x:160,drop?115:245);}).join('')}
+      ${front.map((x,n)=>player(x,175,i===1?(n===1?'P':n===5?'S':n===6?'B':'D'):'D','defense',13)).join('')}
+      ${back.map(([x,y])=>player(x,y,'D','defense',13)).join('')}
+      ${[70,105,140,175,210].map(x=>player(x,225,'OL','offense',13)).join('')}${player(245,245,'RB','offense',13)}${i===1?player(280,225,'TE','offense',13):''}${player(160,280,'QB','offense',15)}
+      ${i===2?`${player(30,260,'WR','offense',14)}<path data-action="screen" d="M140 280L45 265" stroke="#ffd54a" stroke-width="3" stroke-dasharray="6 4"/>${arrow('drop',40,115,30,235)}`:''}
+    </svg><p>${notes[i]}</p></div>`;
+  }).join('')}<p>빨강 실선: 실제 러시 · 파랑 점선: 후퇴/스크린 대응 · 노랑 점선: 패스. 먼저 전면 위협을 보고, 스냅 뒤 실제 이동과 보호 책임을 다시 확인하세요.</p></section>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'zero-threat-quarters-screen-bait') return zeroThreatQuartersScreen(item);
   if (item?.diagram?.kind === 'cross-dog-creeper-rb-center') return crossDogCreeper(item);
   if (item?.diagram?.kind === 'three-underneath-vs-zone-dropper') return threeUnderneath(item);
   if (item?.diagram?.kind === 'delayed-corner-blitz-protection-commitment') return delayedCornerBlitz(item);
