@@ -437,6 +437,7 @@ export const briefings = [
     "tactics": [
       {
         "id": "2026-12-13-williams-odunze-scramble-deep",
+        "narrativeMode": "integrated",
         "team": "Bears",
         "label": "전술 교실 · 구단 설명과 취재 분석",
         "title": "QB가 오른쪽으로 빠져도 플레이는 끝나지 않는다…Odunze의 두 번의 깊은 TD",
