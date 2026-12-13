@@ -987,7 +987,32 @@ function zeroThreatQuartersScreen(item) {
   }).join('')}<p>빨강 실선: 실제 러시 · 파랑 점선: 후퇴/스크린 대응 · 노랑 점선: 패스. 먼저 전면 위협을 보고, 스냅 뒤 실제 이동과 보호 책임을 다시 확인하세요.</p></section>`;
 }
 
+function scrambleRightDeepTarget(item) {
+  return `<svg class="play-diagram" viewBox="0 0 720 430" role="img" aria-labelledby="deep-target-title deep-target-desc" style="display:block;width:100%;max-width:720px;height:auto">
+    <title id="deep-target-title">${escapeXml(item.title)}</title>
+    <desc id="deep-target-desc">일반 개념도. Williams의 오른쪽 이동과 Odunze의 깊은 표적 관계. 실제 정렬·원래 루트·수비 콜 재현은 아니다.</desc>
+    <defs><marker id="deep-target-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path fill="#ffd54a" d="M0 0L10 5L0 10z"/></marker></defs>
+    <rect width="720" height="430" rx="12" fill="#102c25"/>
+    <g fill="#f4f6fa" font-family="sans-serif" font-size="20">
+      <text x="24" y="32">스크램블 · 공격 ↑ · 일반 개념도</text>
+      <rect data-action="deep-target" x="430" y="65" width="245" height="85" rx="14" fill="#285376" stroke="#78c8ff" stroke-dasharray="7 5"/>
+      <circle cx="540" cy="110" r="24" fill="#ffd54a"/><text x="540" y="117" text-anchor="middle" fill="#102c25">WR</text>
+      <text x="440" y="180">Odunze · 깊은 표적</text>
+      <ellipse cx="265" cy="255" rx="80" ry="35" fill="#683b46"/>
+      <text x="210" y="262">압박 영역</text>
+      <text x="24" y="205">① 보호 붕괴</text>
+      <circle cx="270" cy="335" r="24" fill="#ffd54a"/><text x="270" y="342" text-anchor="middle" fill="#102c25">QB</text>
+      <path data-action="qb-right" d="M300 335Q390 370 465 330" fill="none" stroke="#ffd54a" stroke-width="5" marker-end="url(#deep-target-arrow)"/>
+      <path data-action="deep-pass" d="M480 315L535 145" fill="none" stroke="white" stroke-width="4" stroke-dasharray="8 6" marker-end="url(#deep-target-arrow)"/>
+      <text x="24" y="385">② Williams 오른쪽 이동</text>
+      <text x="505" y="265">③ 패스 연결</text>
+      <text x="24" y="415" font-size="17">노랑: QB 이동 · 흰 점선: 패스 · 파랑: 깊은 표적</text>
+    </g>
+  </svg>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'scramble-right-deep-target') return scrambleRightDeepTarget(item);
   if (item?.diagram?.kind === 'zero-threat-quarters-screen-bait') return zeroThreatQuartersScreen(item);
   if (item?.diagram?.kind === 'cross-dog-creeper-rb-center') return crossDogCreeper(item);
   if (item?.diagram?.kind === 'three-underneath-vs-zone-dropper') return threeUnderneath(item);
