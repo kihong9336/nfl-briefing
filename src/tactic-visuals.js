@@ -1011,7 +1011,43 @@ function scrambleRightDeepTarget(item) {
   </svg>`;
 }
 
+function december14Diagram(item) {
+  const zero = item.diagram.kind === 'cover-zero-seven-v-six-go';
+  const arrow = (action, d, color='#ffd54a') => `<path data-action="${action}" d="${d}" fill="none" stroke="${color}" stroke-width="4" marker-end="url(#dec14-${zero}-arrow)"/>`;
+  return `<svg class="play-diagram" viewBox="0 0 720 430" role="img" aria-label="${escapeXml(item.title)}" style="display:block;width:100%;max-width:720px;height:auto">
+    <title>${escapeXml(item.title)}</title><desc>관계 개념도 · 실제 전체 배치 재현 아님. ${zero?'일곱 압박수와 여섯 보호 인원, 깊은 도움 없는 일대일.':'Rice의 통과 루트를 인계하고 Cook이 자기 구역에 남는다.'}</desc>
+    <defs><marker id="dec14-${zero}-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path fill="#f4f6fa" d="M0 0L10 5L0 10z"/></marker></defs>
+    <rect width="720" height="430" rx="12" fill="#102c25"/>
+    <g fill="#f4f6fa" font-family="sans-serif" font-size="19">
+    <text x="24" y="30">${zero?'Cover 0 · 공격 ↑':'레드존 패스오프 · 공격 ↑'} · 관계 개념도</text>
+    <path class="line-scrimmage" d="M20 260H700"/><text x="24" y="252">LOS</text>
+    ${zero ? `
+    <text x="24" y="68">① 24초 · 2nd &amp; 10 · 깊은 도움 없음</text>
+    ${[140,190,240,290,340,390,440].map((x,i)=>`<g data-role="rusher">${player(x,210,i===6?'F':'D','defense',18)}</g>${arrow('rush-'+i,`M${x} 230L${i===6?380:x} ${i===6?335:275}`,'#ff5b68')}`).join('')}
+    ${[140,190,240,290,340,390].map(x=>`<g data-role="protector">${player(x,290,'B','offense',18)}</g>`).join('')}
+    ${player(280,360,'QB')}${player(590,300,'WR')}${player(620,185,'CB','defense')}
+    ${arrow('go-return','M590 275V95Q550 90 555 140')}
+    ${arrow('throw-before-pressure','M300 350L555 145','#78c8ff')}
+    <text x="75" y="170">② 7명 압박 / 6명 보호</text>
+    <text x="460" y="85">③ go → 돌아서 캐치</text>
+    <text x="450" y="345">Franklin vs Stephens</text>
+    <text x="24" y="410">F: 자유 압박수 · 공이 먼저 출발하면 일대일이 남음</text>` : `
+    <rect x="25" y="55" width="670" height="155" rx="12" fill="#285376" fill-opacity="0.5"/>
+    <text x="30" y="83">엔드존 · 3rd &amp; goal · 4야드</text>
+    ${player(115,225,'Rice')}${player(530,190,'TE')}${player(470,135,'Cook','defense')}${player(260,120,'D','defense')}${player(320,300,'QB')}${player(200,280,'Mafe','defense')}
+    ${arrow('rice-through','M130 205Q220 170 350 170')}
+    ${arrow('zone-handoff','M440 115L290 115','#78c8ff')}
+    <ellipse data-action="cook-stay" cx="470" cy="135" rx="58" ry="43" fill="none" stroke="#78c8ff" stroke-width="3" stroke-dasharray="6 5"/>
+    ${arrow('qb-retreat','M320 323L350 370')}${arrow('mafe-pressure','M220 285L292 330','#ff5b68')}
+    ${arrow('contested-pass','M365 350L487 170','#78c8ff')}
+    <text x="30" y="365">① Rice 통과</text><text x="380" y="240">② Cook 잔류 · 루트 인계</text>
+    <text x="390" y="320">③ 후퇴하며 좁은 창에 패스</text>
+    <text x="24" y="410">노랑: 공격 이동 · 파랑: 인계/패스 · 빨강: 압박</text>`}
+    </g></svg>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (['cover-zero-seven-v-six-go', 'redzone-zone-passoff-receiver-bait'].includes(item?.diagram?.kind)) return december14Diagram(item);
   if (item?.diagram?.kind === 'scramble-right-deep-target') return scrambleRightDeepTarget(item);
   if (item?.diagram?.kind === 'zero-threat-quarters-screen-bait') return zeroThreatQuartersScreen(item);
   if (item?.diagram?.kind === 'cross-dog-creeper-rb-center') return crossDogCreeper(item);
