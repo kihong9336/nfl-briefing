@@ -1046,7 +1046,30 @@ function december14Diagram(item) {
     </g></svg>`;
 }
 
+function rbDirectSnapLeftGuard(item) {
+  return `<svg class="play-diagram" viewBox="0 0 320 300" role="img" aria-label="${escapeXml(item.title)}" style="display:block;width:100%;max-width:100%;height:auto">
+    <title>${escapeXml(item.title)}</title>
+    <defs><marker id="rb-direct-snap-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="#f4cc58" d="M0 0L10 5L0 10z"/></marker></defs>
+    <rect width="320" height="300" rx="12" fill="#102c25"/>
+    <g fill="#f4f6fa" font-family="sans-serif" font-size="14">
+      <text x="16" y="25">Q2 1:10 · 3rd-and-1 · PIT 5</text>
+      <text x="16" y="51">직접 스냅 · 공격 방향 ↑</text>
+      <path d="M20 130H300" stroke="#ffffff" stroke-opacity=".4"/>
+      <text x="22" y="120">왼쪽 가드 방향</text>
+      <circle cx="180" cy="130" r="19" fill="#255e4c" stroke="#f4cc58"/>
+      <text x="175" y="135">C</text>
+      <circle cx="180" cy="232" r="24" fill="#255e4c" stroke="#f4cc58"/>
+      <text x="166" y="237">RB</text>
+      <text x="219" y="237">Tuten</text>
+      <path data-action="direct-snap" d="M180 152V201" fill="none" stroke="#78c8ff" stroke-width="3" stroke-dasharray="5 4" marker-end="url(#rb-direct-snap-arrow)"/>
+      <path data-action="left-guard-run" d="M153 232Q115 210 110 177L95 140V77" fill="none" stroke="#f4cc58" stroke-width="4" marker-end="url(#rb-direct-snap-arrow)"/>
+      <text x="198" y="180">직접 스냅</text>
+      <text x="16" y="281">점선: 스냅 · 실선: 주자 전진</text>
+    </g></svg>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'rb-direct-snap-left-guard') return rbDirectSnapLeftGuard(item);
   if (['cover-zero-seven-v-six-go', 'redzone-zone-passoff-receiver-bait'].includes(item?.diagram?.kind)) return december14Diagram(item);
   if (item?.diagram?.kind === 'scramble-right-deep-target') return scrambleRightDeepTarget(item);
   if (item?.diagram?.kind === 'zero-threat-quarters-screen-bait') return zeroThreatQuartersScreen(item);
