@@ -466,7 +466,8 @@ export const briefings = [
           "title": "Bills–Packers Week 14",
           "type": "전체 경기 하이라이트",
           "url": "https://www.youtube.com/watch?v=sQO1lJJYIYc"
-        }
+        },
+        "narrativeMode": "integrated"
       }
     ],
     "highlights": [
