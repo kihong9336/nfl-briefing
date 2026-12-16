@@ -1068,7 +1068,29 @@ function rbDirectSnapLeftGuard(item) {
     </g></svg>`;
 }
 
+function firstDownClockControl(item) {
+  return `<svg class="play-diagram" viewBox="0 0 320 300" role="img" aria-label="${escapeXml(item.title)}" style="display:block;width:100%;max-width:100%;height:auto">
+    <title>${escapeXml(item.title)}</title><desc>일반 개념도: 공격은 오른쪽. 갱신선을 넘고 골라인 전에 멈춰 새 다운과 시간을 함께 확보한다. 실제 배치나 거리 비례가 아니다.</desc>
+    <rect width="320" height="300" rx="12" fill="#102c25"/>
+    <g font-family="sans-serif" font-size="13" fill="#f4f6fa">
+    <text x="14" y="25">갱신선 → 정지 → 골라인 · 공격 →</text>
+    <rect x="150" y="68" width="95" height="100" fill="#f4cc58" fill-opacity=".15"/>
+    <path data-action="scrimmage" d="M55 65V170" stroke="#78c8ff" stroke-width="2"/>
+    <path data-action="line-to-gain" d="M150 65V170" stroke="#f4cc58" stroke-width="3"/>
+    <path data-action="goal-line" d="M245 65V170" stroke="#fff" stroke-width="3"/>
+    <text x="40" y="56">LOS</text><text x="130" y="56">갱신선</text><text x="226" y="56">골라인</text>
+    <path data-action="stop-before-goal" d="M75 115H195" stroke="#f4cc58" stroke-width="4"/>
+    <circle cx="195" cy="115" r="8" fill="#f4cc58"/>
+    <text x="71" y="100">캐치 →</text><text x="173" y="145">정지</text>
+    <text x="14" y="197">① 갱신선 통과: 새 다운 확보</text>
+    <text x="14" y="223">② 골라인 전 정지: 반격 시간 줄이기</text>
+    <text data-action="next-sneak" x="14" y="249">③ 다음 스니크도 지연 → 이후 득점</text>
+    <text x="14" y="280">상대 타임아웃 없음 · 득점 실패 위험</text>
+    </g></svg>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'first-down-before-goal-clock-control') return firstDownClockControl(item);
   if (item?.diagram?.kind === 'rb-direct-snap-left-guard') return rbDirectSnapLeftGuard(item);
   if (['cover-zero-seven-v-six-go', 'redzone-zone-passoff-receiver-bait'].includes(item?.diagram?.kind)) return december14Diagram(item);
   if (item?.diagram?.kind === 'scramble-right-deep-target') return scrambleRightDeepTarget(item);
