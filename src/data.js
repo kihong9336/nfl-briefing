@@ -1,5 +1,1393 @@
 export const briefings = [
   {
+    "date": "2026-12-17",
+    "weekday": "목요일",
+    "edition": "2026 정규시즌 WEEK 15 · 12월 17일",
+    "season": 2026,
+    "seasonType": "regular",
+    "week": 15,
+    "sample": false,
+    "dek": "18경기제 협상 시점 논의와 Irving의 구단 허용 결석, Clark 항소 결과를 짚는다. 금요일 10시 15분 49ers–Chargers전의 최종 출전 등급과 Herbert의 공격 변화를 함께 본다.",
+    "lead": {
+      "kicker": "오늘의 리그 핵심",
+      "title": "18경기제 협상은 언제?…시행 확정 아닌 출발점 논의",
+      "summary": "구단주들이 노조와 공식 협상을 시작할 시점을 논의한다는 취재가 나왔다. Irving은 개인 사유 결석을 허가받았고, Clark의 1경기 정지는 유지됐다. 내일 아침 49ers–Chargers전은 Lenoir 없이 열린다."
+    },
+    "topStoryKeys": [
+      "2026-12-16-owners-eighteen-game-talks-timing",
+      "2026-week15-49ers-chargers-lenoir-evans",
+      "2026-12-15-buccaneers-irving-retirement-posts",
+      "2026-12-16-cardinals-gold-federal-case",
+      "2026-12-13-lions-clark-ejection"
+    ],
+    "sections": [
+      {
+        "id": "2026-week15-49ers-chargers-lenoir-evans",
+        "eventKey": "2026-week15-49ers-chargers-lenoir-evans",
+        "team": "49ers",
+        "label": "TNF · 최종 출전 등급",
+        "title": "금요일 10시 15분 Chargers전…Lenoir OUT, Evans·Deebo 등 네 명 미정",
+        "summary": "미국 12월 16일 49ers 최종 보고서에서 Lenoir는 결장으로 확정됐다. Evans·Deebo Samuel·Puni·Greenlaw는 Questionable이다. 한국시간 경기는 12월 18일 금요일 10시 15분 시작한다.",
+        "commentary": "구단은 월요일 훈련이 없었고 화·수요일에는 워크스루를 진행해 이번 주 참여도가 추정치라고 설명했다. 따라서 제한 참여를 정상 훈련 복귀로 확대 해석하면 안 된다. 상대 Chargers는 Derwin James·Tre Harris·Travis Burke가 Questionable, Vidal·Henley가 OUT이다.",
+        "watch": "Lenoir의 빈자리를 맡는 코너백 조합과 Chargers의 James 출전 여부를 함께 보자. 최종 비활성 명단이 나오기 전 네 명의 49ers 출전을 단정하지 않는다.",
+        "takeaway": "전날 열려 있던 Lenoir의 출전 가능성은 닫혔다. 49ers의 리시버·가드·라인배커는 마지막 판단이 남았다.",
+        "sources": [
+          {
+            "label": "www.49ers.com",
+            "url": "https://www.49ers.com/news/lenoir-ruled-out-four-questionable-vs-chargers-practice-report-sfvslac"
+          },
+          {
+            "label": "www.chargers.com",
+            "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          }
+        ],
+        "changeSummary": "새로 확인된 변화: Lenoir는 결장으로 확정됐다",
+        "changeEvidence": {
+          "url": "https://www.49ers.com/news/lenoir-ruled-out-four-questionable-vs-chargers-practice-report-sfvslac",
+          "before": "미국 12월 15일 Shanahan 감독 설명을 전한 NBC/PFT에 따르면 Lenoir는 Rams전에서 무릎을 삐었지만 Chargers전 결장이 확정되지는 않았다. Evans는 화요일 제한 훈련으로 돌아왔다.",
+          "after": "Lenoir는 결장으로 확정됐다",
+          "quote": "Lenoir는 결장으로 확정됐다.",
+          "originalQuote": "has been ruled out from Thursday's primetime matchup.",
+          "translated": true,
+          "translationLanguage": "ko"
+        },
+        "update": {
+          "kind": "followup",
+          "evidence": "https://www.49ers.com/news/lenoir-ruled-out-four-questionable-vs-chargers-practice-report-sfvslac"
+        }
+      },
+      {
+        "id": "2026-12-13-patriots-devito-rib-injury",
+        "eventKey": "2026-12-13-patriots-devito-rib-injury",
+        "team": "patriots",
+        "label": "쿼터백 · 복귀 단계",
+        "title": "DeVito는 훈련 복귀, Maye는 원정 동행…출전 복귀는 아니다",
+        "summary": "ESPN의 미국 12월 16일 취재에서 DeVito가 수요일 훈련에 복귀했다. 공개된 훈련 구간에서 Morton과 Brandon Allen보다 먼저 반복 훈련을 소화했다. Maye도 Chiefs 원정에 동행하지만 이번 경기는 이미 OUT이다.",
+        "commentary": "Vrabel은 Maye가 사이드라인에 안전하게 설 수 있을 만큼 움직임이 나아졌다고 설명했다. Maye는 회의에 참여하고 훈련 시간에는 재활을 이어 간다. 원정 동행, 훈련 참여, 경기 출전은 서로 다른 단계다.",
+        "watch": "12월 22일 화요일 10시 15분 Chiefs전까지 DeVito의 최종 등급을 확인하자. Maye의 동행을 선발 교체 신호로 읽을 필요는 없다.",
+        "takeaway": "실전 준비는 DeVito 중심으로 이어지고, Maye의 진전은 아직 팀과 함께 현장에 서는 단계다.",
+        "sources": [
+          {
+            "label": "www.espn.com",
+            "url": "https://www.espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip"
+          },
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-16"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          }
+        ],
+        "changeSummary": "새로 확인된 변화: DeVito가 수요일 훈련에 복귀했다",
+        "changeEvidence": {
+          "url": "https://www.espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip",
+          "before": "NFL Network의 미국 12월 15일 보도에 따르면 갈비뼈를 다친 DeVito는 Chiefs전에 출전할 것으로 예상된다. 다만 Vrabel 감독은 이날 훈련에 참여하지 않는다고 밝혔다.",
+          "after": "DeVito가 수요일 훈련에 복귀했다",
+          "quote": "DeVito가 수요일 훈련에 복귀했다.",
+          "originalQuote": "DeVito returned to practice Wednesday",
+          "translated": true,
+          "translationLanguage": "ko"
+        },
+        "update": {
+          "kind": "followup",
+          "evidence": "https://www.espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip"
+        }
+      },
+      {
+        "id": "2026-12-16-chiefs-tucker-active-roster",
+        "eventKey": "2026-12-16-chiefs-tucker-active-roster",
+        "team": "chiefs",
+        "label": "로스터 · 정규 계약",
+        "title": "Chiefs, Tucker를 53인 로스터로…Butker 방출은 아니다",
+        "summary": "미국 12월 16일 Chiefs는 연습조의 Justin Tucker를 정규 로스터에 계약했다. 같은 날 DB Melvin Smith Jr.는 IR에 올랐다. NFL 거래 종합과 NBC/PFT가 이 조치를 확인했다.",
+        "commentary": "PFT에 따르면 Tucker는 최근 두 경기에서 필드골 6개 중 5개와 추가점 2개를 성공했다. 구단이 키커 운용을 정규 로스터 계약으로 이어 가는 변화이지, Butker와 결별했다는 뜻은 아니다. 두 경기의 성공률로 장기 우열까지 판단할 표본은 부족하다.",
+        "watch": "Patriots전 경기일 명단과 실제 킥 담당을 확인하자. 임시 승격과 정규 로스터 계약을 구분하면 이번 조치의 의미가 선명해진다.",
+        "takeaway": "Tucker의 역할이 정규 로스터로 이어졌다. Butker의 잔류 여부와 별개인 변화다.",
+        "sources": [
+          {
+            "label": "www.nbcsports.com",
+            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-sign-k-justin-tucker-to-53-man-roster"
+          },
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-16"
+          },
+          {
+            "label": "www.chiefs.com",
+            "url": "https://www.chiefs.com/team/transactions"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-16-reid-twentieth-ten-win-season-watch",
+        "eventKey": "2026-12-16-reid-twentieth-ten-win-season-watch",
+        "team": "chiefs",
+        "label": "기록 · 달성까지 1승",
+        "title": "Reid, 10승 시즌 스무 번째까지 1승…Shula·Belichick과 나란히 설까",
+        "summary": "NBC/PFT의 미국 12월 16일 정리에 따르면 9승 4패 Chiefs가 한 번 더 이기면 Andy Reid는 통산 스무 번째 10승 이상 시즌을 만든다. Don Shula·Bill Belichick과 역대 최다 동률이 되는 조건이다.",
+        "commentary": "이미 기록을 달성했다는 소식은 아니다. 장기간 경쟁력을 유지한 누적 성취를 보는 지표이며, 시즌 경기 수와 시대가 다른 감독들의 능력을 이 수치 하나로 순위 매길 수는 없다.",
+        "watch": "다음 상대 Patriots전에서 기록과 지구 우승 추격이 동시에 이어질지 보자.",
+        "takeaway": "다음 1승은 기록의 문턱이다. 조건부 마일스톤을 완료 기록과 구분하자.",
+        "sources": [
+          {
+            "label": "www.nbcsports.com",
+            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-is-one-win-away-from-his-20th-10-win-season-tying-don-shula-and-bill-belichick"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          }
+        ]
+      }
+    ],
+    "leagueWide": [
+      {
+        "id": "2026-12-16-owners-eighteen-game-talks-timing",
+        "eventKey": "2026-12-16-owners-eighteen-game-talks-timing",
+        "team": "nfl",
+        "label": "리그 운영 · 취재 보도",
+        "title": "18경기제, 아직 합의 아니다…구단주들은 협상 시작 시점 논의",
+        "summary": "미국 12월 16일 Front Office Sports의 Mark Maske는 구단주들이 18경기 정규시즌을 위한 NFLPA 공식 협상의 시작 시점을 논의하고 있다고 보도했다. 공식 교섭이 시작됐거나 시행연도가 정해졌다는 발표는 아니다.",
+        "commentary": "취재에 따르면 현 단체협약은 2030시즌까지이며 구단주들이 일방적으로 17경기를 넘길 수 없다. 추가 중계 상품과 수익이 구단주의 동력인 반면, 선수 안전과 휴식이 협상 쟁점이다. 국제 경기 확대·두 번째 바이위크·프리시즌 축소도 가능한 패키지로 거론되지만 확정 규정은 아니다.",
+        "watch": "공식 제안과 노조의 응답이 나오는지 보자. 2027년부터 18경기라고 관전 일정을 바꾸어 잡을 단계는 아니다.",
+        "takeaway": "18경기제의 새 소식은 시행 확정이 아니라 협상 시점을 찾는 움직임이다.",
+        "sources": [
+          {
+            "label": "frontofficesports.com",
+            "url": "https://frontofficesports.com/article/nfl-owners-trying-to-figure-out-when-to-launch-18-game-talks-with-nflpa"
+          }
+        ],
+        "why": "미국 12월 16일 Front Office Sports의 Mark Maske는 구단주들이 18경기 정규시즌을 위한 NFLPA 공식 협상의 시작 시점을 논의하고 있다고 보도했다. 공식 교섭이 시작됐거나 시행연도가 정해졌다는 발표는 아니다. 취재에 따르면 현 단체협약은 2030시즌까지이며 구단주들이 일방적으로 17경기를 넘길 수 없다. 추가 중계 상품과 수익이 구단주의 동력인 반면, 선수 안전과 휴식이 협상 쟁점이다. 국제 경기 확대·두 번째 바이위크·프리시즌 축소도 가능한 패키지로 거론되지만 확정 규정은 아니다. 공식 제안과 노조의 응답이 나오는지 보자. 2027년부터 18경기라고 관전 일정을 바꾸어 잡을 단계는 아니다.",
+        "url": "https://frontofficesports.com/article/nfl-owners-trying-to-figure-out-when-to-launch-18-game-talks-with-nflpa"
+      },
+      {
+        "id": "2026-12-15-buccaneers-irving-retirement-posts",
+        "eventKey": "2026-12-15-buccaneers-irving-retirement-posts",
+        "team": "buccaneers",
+        "label": "선수 동향 · 구단 반응",
+        "title": "Buccaneers, Irving의 개인 사유 결석 허용…은퇴 확정은 여전히 아냐",
+        "summary": "미국 12월 16일 Bowles 감독은 Irving의 개인 사유 팀 활동 불참을 허용했다. 전날 SNS 해석 중심 보도에서 구단의 공식 입장이 나온 것이다. 감독은 Saints전 결장을 확정하지 않았다.",
+        "commentary": "Bowles는 상황이 유동적이며 Irving이 중요한 팀 구성원이라고 밝혔다. 발목 문제도 함께 알려졌다. Mayfield는 향후 선택과 무관하게 동료를 지지하겠다고 말했다. 선수의 게시물을 근거로 질환이나 개인적 사정을 추정하지 않는다.",
+        "watch": "선수 본인의 명시적 결정과 구단의 다음 발표를 기다리자. 이번 조치는 은퇴 등록이나 징계 발표가 아니다.",
+        "takeaway": "확인된 변화는 구단이 허용한 결석과 지원 방침이다. 은퇴 여부는 미정으로 남아 있다.",
+        "sources": [
+          {
+            "label": "www.espn.com",
+            "url": "https://www.espn.com/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/buccaneers-bucky-irving-excused-from-team-activities-following-recent-social-media-posts"
+          }
+        ],
+        "changeSummary": "새로 확인된 변화: Irving의 개인 사유 팀 활동 불참을 허용했다",
+        "changeEvidence": {
+          "url": "https://www.espn.com/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons",
+          "before": "미국 12월 15일 NBC/PFT는 Bucky Irving의 Instagram 게시물들이 은퇴를 시사한다고 보도했다. 같은 보도에서 Buccaneers는 논평을 거절한 것으로 전해졌다.",
+          "after": "Irving의 개인 사유 팀 활동 불참을 허용했다",
+          "quote": "Irving의 개인 사유 팀 활동 불참을 허용했다.",
+          "originalQuote": "has been excused from team activities Wednesday \"for personal reasons,\"",
+          "translated": true,
+          "translationLanguage": "ko"
+        },
+        "update": {
+          "kind": "followup",
+          "evidence": "https://www.espn.com/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons"
+        },
+        "why": "미국 12월 16일 Bowles 감독은 Irving의 개인 사유 팀 활동 불참을 허용했다. 전날 SNS 해석 중심 보도에서 구단의 공식 입장이 나온 것이다. 감독은 Saints전 결장을 확정하지 않았다. Bowles는 상황이 유동적이며 Irving이 중요한 팀 구성원이라고 밝혔다. 발목 문제도 함께 알려졌다. Mayfield는 향후 선택과 무관하게 동료를 지지하겠다고 말했다. 선수의 게시물을 근거로 질환이나 개인적 사정을 추정하지 않는다. 선수 본인의 명시적 결정과 구단의 다음 발표를 기다리자. 이번 조치는 은퇴 등록이나 징계 발표가 아니다.",
+        "url": "https://www.espn.com/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons"
+      },
+      {
+        "id": "2026-12-13-lions-clark-ejection",
+        "eventKey": "2026-12-13-lions-clark-ejection",
+        "team": "lions",
+        "label": "징계 · 항소 결과",
+        "title": "Clark의 1경기 정지 유지…Vikings 원정 결장 확정",
+        "summary": "미국 12월 16일 NFL 발표를 전한 ESPN에 따르면 Chuck Clark의 1경기 무급 출장정지가 항소 후에도 유지됐다. 심리관 Ron Rivera의 결정으로 Vikings전에 결장한다.",
+        "commentary": "처분은 12월 13일 Titans전 행동에 관한 것이다. 두 팀 모두 10승 3패인 상황에서 Detroit는 중요한 지구 맞대결을 세이프티 한 명 없이 치른다. 경기 중 퇴장, 리그의 추가 정지, 항소 결과가 각각 다른 단계다.",
+        "watch": "12월 21일 월요일 10시 20분 Minnesota 원정에서 대체 세이프티 운용을 보자.",
+        "takeaway": "가능성이나 검토 단계가 끝났다. 항소 결과로 이번 주 수비 가용 인원이 확정됐다.",
+        "sources": [
+          {
+            "label": "www.espn.com",
+            "url": "https://www.espn.com/nfl/story/_/id/50800830/clark-miss-lions-game-vs-vikings-suspension-upheld"
+          },
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-16"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          }
+        ],
+        "changeSummary": "새로 확인된 변화: 1경기 무급 출장정지가 항소 후에도 유지됐다",
+        "changeEvidence": {
+          "url": "https://www.espn.com/nfl/story/_/id/50800830/clark-miss-lions-game-vs-vikings-suspension-upheld",
+          "before": "미국 12월 14일 NFL이 Chuck Clark에게 무급 1경기 출장정지를 부과했다. 전날 Titans전 퇴장 이후 실제 후속 처분이 나온 것이다. ESPN은 Clark이 이의신청을 했다고 전했다.",
+          "after": "1경기 무급 출장정지가 항소 후에도 유지됐다",
+          "quote": "1경기 무급 출장정지가 항소 후에도 유지됐다.",
+          "originalQuote": "one-game suspension without pay for unsportsmanlike conduct in Sunday's game has been upheld",
+          "translated": true,
+          "translationLanguage": "ko"
+        },
+        "update": {
+          "kind": "followup",
+          "evidence": "https://www.espn.com/nfl/story/_/id/50800830/clark-miss-lions-game-vs-vikings-suspension-upheld"
+        },
+        "why": "미국 12월 16일 NFL 발표를 전한 ESPN에 따르면 Chuck Clark의 1경기 무급 출장정지가 항소 후에도 유지됐다. 심리관 Ron Rivera의 결정으로 Vikings전에 결장한다. 처분은 12월 13일 Titans전 행동에 관한 것이다. 두 팀 모두 10승 3패인 상황에서 Detroit는 중요한 지구 맞대결을 세이프티 한 명 없이 치른다. 경기 중 퇴장, 리그의 추가 정지, 항소 결과가 각각 다른 단계다. 12월 21일 월요일 10시 20분 Minnesota 원정에서 대체 세이프티 운용을 보자.",
+        "url": "https://www.espn.com/nfl/story/_/id/50800830/clark-miss-lions-game-vs-vikings-suspension-upheld"
+      },
+      {
+        "id": "2026-12-16-cardinals-gold-federal-case",
+        "eventKey": "2026-12-16-cardinals-gold-federal-case",
+        "team": "cardinals",
+        "label": "사건 · 기소 보도",
+        "title": "징계 중인 Cardinals 스카우트 책임자 Gold, 연방법원 기소 보도",
+        "summary": "미국 12월 16일 공개된 AP와 New York Daily News 보도는 Cardinals의 정직 중인 대학 스카우팅 책임자 Ryan Gold가 Brooklyn 연방법원에서 형사 절차를 밟는다고 전했다. AP는 기소 사실을 보도하면서 문서에 구체적인 혐의 내용은 없다고 명시했다.",
+        "commentary": "앞선 7월 NFL 징계는 발표 전 드래프트 정보를 제공하고 베팅에 참여했다는 리그 조사 결과에 따른 것이었다. 이번 형사사건의 구체적인 죄명까지 같은 내용으로 단정할 수 없다. 두 매체는 1월 19일 유죄 인정 절차가 예정됐다고 전했지만, 이미 유죄 판결이 끝난 것은 아니다.",
+        "watch": "법원이 공개하는 구체 혐의와 실제 절차 결과를 확인해야 한다. 리그 징계와 형사 판단을 구분해서 읽자.",
+        "takeaway": "리그 징계 사안이 형사 절차로 이어졌다는 보도다. 정확한 혐의와 결론은 아직 구분해 남겨야 한다.",
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/suspended-cardinals-exec-ryan-gold-charged-in-brooklyn-federal-court"
+          },
+          {
+            "label": "sports.yahoo.com",
+            "url": "https://sports.yahoo.com/betting/articles/nfl-scouting-director-snared-gambling-180900667.html"
+          }
+        ],
+        "why": "미국 12월 16일 공개된 AP와 New York Daily News 보도는 Cardinals의 정직 중인 대학 스카우팅 책임자 Ryan Gold가 Brooklyn 연방법원에서 형사 절차를 밟는다고 전했다. AP는 기소 사실을 보도하면서 문서에 구체적인 혐의 내용은 없다고 명시했다. 앞선 7월 NFL 징계는 발표 전 드래프트 정보를 제공하고 베팅에 참여했다는 리그 조사 결과에 따른 것이었다. 이번 형사사건의 구체적인 죄명까지 같은 내용으로 단정할 수 없다. 두 매체는 1월 19일 유죄 인정 절차가 예정됐다고 전했지만, 이미 유죄 판결이 끝난 것은 아니다. 법원이 공개하는 구체 혐의와 실제 절차 결과를 확인해야 한다. 리그 징계와 형사 판단을 구분해서 읽자.",
+        "url": "https://www.nfl.com/news/suspended-cardinals-exec-ryan-gold-charged-in-brooklyn-federal-court"
+      },
+      {
+        "id": "2026-12-16-week14-player-awards",
+        "eventKey": "2026-12-16-week14-player-awards",
+        "team": "nfl",
+        "label": "공식 수상 · Week 14",
+        "title": "Allen·Hubbard 주간 공격상…Mack·Styles와 스페셜팀 두 명도 선정",
+        "summary": "NFL의 미국 12월 16일 발표에서 Week 14 공격상은 Josh Allen·Chuba Hubbard, 수비상은 Khalil Mack·Sonny Styles, 스페셜팀상은 Wil Lutz·Irvin Charles가 받았다.",
+        "commentary": "Allen에게는 통산 스무 번째 AFC 주간상이다. Mack는 Raiders전 2색과 강제 펌블, Charles는 Giants전 첫 공격을 끝낸 펀트 블록으로 인정받았다. 공격의 득점뿐 아니라 압박과 킥 플레이도 주간 평가의 중심에 섰다.",
+        "watch": "다음 경기에서는 Mack가 49ers 보호를 어떻게 흔드는지 보자. 주간 수상과 시즌 전체 우열은 별개의 평가다.",
+        "takeaway": "지난 경기 결과의 재전달이 아니라 새 수상 발표다. 킥과 수비에서도 승부를 바꾼 선수가 나왔다.",
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/bills-qb-josh-allen-panthers-rb-chuba-hubbard-highlight-players-of-the-week"
+          },
+          {
+            "label": "www.chargers.com",
+            "url": "https://www.chargers.com/news/khalil-mack-afc-defensive-player-of-the-week-2026"
+          }
+        ],
+        "why": "NFL의 미국 12월 16일 발표에서 Week 14 공격상은 Josh Allen·Chuba Hubbard, 수비상은 Khalil Mack·Sonny Styles, 스페셜팀상은 Wil Lutz·Irvin Charles가 받았다. Allen에게는 통산 스무 번째 AFC 주간상이다. Mack는 Raiders전 2색과 강제 펌블, Charles는 Giants전 첫 공격을 끝낸 펀트 블록으로 인정받았다. 공격의 득점뿐 아니라 압박과 킥 플레이도 주간 평가의 중심에 섰다. 다음 경기에서는 Mack가 49ers 보호를 어떻게 흔드는지 보자. 주간 수상과 시즌 전체 우열은 별개의 평가다.",
+        "url": "https://www.nfl.com/news/bills-qb-josh-allen-panthers-rb-chuba-hubbard-highlight-players-of-the-week"
+      },
+      {
+        "id": "2026-12-16-beyonce-halftime-guest-report",
+        "eventKey": "2026-12-16-beyonce-halftime-guest-report",
+        "team": "nfl",
+        "label": "하프타임쇼 · 미확정 보도",
+        "title": "Beyoncé의 Jay-Z 하프타임 합류설…NFL·아티스트 확인은 아직",
+        "summary": "미국 12월 16일 ESPN은 Entertainment Tonight의 소식통 보도를 인용해 Beyoncé가 Super Bowl LXI의 Jay-Z 무대에 함께할 것으로 예상된다고 전했다. 두 아티스트와 NFL·Apple Music은 이 보도를 공개 확인하지 않았다.",
+        "commentary": "관심을 모으는 게스트 소식이지만 확정 라인업과는 구분해야 한다. ESPN이 안내한 공연 무대는 미국 2027년 2월 14일 SoFi Stadium이다. 가능성이 거론된 곡을 실제 셋리스트처럼 소개할 근거는 없다.",
+        "watch": "NFL 또는 공연 주최 측의 공식 게스트 발표가 나오는지 보자.",
+        "takeaway": "합류 기대가 커졌지만 현재는 재인용된 취재 보도다. 공식 출연 확정으로 읽지는 말자.",
+        "sources": [
+          {
+            "label": "www.espn.com",
+            "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi"
+          }
+        ],
+        "why": "미국 12월 16일 ESPN은 Entertainment Tonight의 소식통 보도를 인용해 Beyoncé가 Super Bowl LXI의 Jay-Z 무대에 함께할 것으로 예상된다고 전했다. 두 아티스트와 NFL·Apple Music은 이 보도를 공개 확인하지 않았다. 관심을 모으는 게스트 소식이지만 확정 라인업과는 구분해야 한다. ESPN이 안내한 공연 무대는 미국 2027년 2월 14일 SoFi Stadium이다. 가능성이 거론된 곡을 실제 셋리스트처럼 소개할 근거는 없다. NFL 또는 공연 주최 측의 공식 게스트 발표가 나오는지 보자.",
+        "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi"
+      },
+      {
+        "id": "2026-12-16-wild-card-monday-broadcast-undecided",
+        "eventKey": "2026-12-16-wild-card-monday-broadcast-undecided",
+        "team": "nfl",
+        "label": "관전 실용 · 중계권",
+        "title": "월요일 와일드카드 미국 중계사 아직 미정…ESPN으로 단정 말자",
+        "summary": "미국 12월 16일 NBC/PFT는 Sports Business Journal의 취재를 인용해 NFL이 월요일 밤 와일드카드 경기 중계와 관련해 여러 파트너와 논의 중이라고 전했다. 해당 경기의 미국 중계사는 아직 정해지지 않았다는 보도다.",
+        "commentary": "지난 편성을 기억하고 시청 서비스를 미리 단정하면 놓칠 수 있다. 이 기사는 경기 날짜 변경이나 한국 중계권 발표가 아니다. PFT가 언급한 Netflix 가능성도 확정 계약이 아닌 필자의 전망이다.",
+        "watch": "플레이오프 대진과 중계사 공식 발표를 함께 확인하자. 미국 편성이 정해져도 한국 서비스 제공 여부는 별도로 봐야 한다.",
+        "takeaway": "익숙한 월요일 경기라도 중계 창구는 바뀔 수 있다. 아직 확정되지 않은 서비스 이름을 예약처럼 받아들이지 말자.",
+        "sources": [
+          {
+            "label": "www.nbcsports.com",
+            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-wild-card-game-remains-up-for-grabs"
+          }
+        ],
+        "why": "미국 12월 16일 NBC/PFT는 Sports Business Journal의 취재를 인용해 NFL이 월요일 밤 와일드카드 경기 중계와 관련해 여러 파트너와 논의 중이라고 전했다. 해당 경기의 미국 중계사는 아직 정해지지 않았다는 보도다. 지난 편성을 기억하고 시청 서비스를 미리 단정하면 놓칠 수 있다. 이 기사는 경기 날짜 변경이나 한국 중계권 발표가 아니다. PFT가 언급한 Netflix 가능성도 확정 계약이 아닌 필자의 전망이다. 플레이오프 대진과 중계사 공식 발표를 함께 확인하자. 미국 편성이 정해져도 한국 서비스 제공 여부는 별도로 봐야 한다.",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-wild-card-game-remains-up-for-grabs"
+      },
+      {
+        "id": "2026-week15-ngs-playoff-leverage",
+        "eventKey": "2026-week15-ngs-playoff-leverage",
+        "team": "nfl",
+        "label": "순위 해설 · 모델 전망",
+        "title": "Lions–Vikings는 진출보다 지구 우승의 갈림길…NGS가 본 Week 15",
+        "summary": "NFL이 미국 12월 15일 13시 ET 기준으로 공개한 Next Gen Stats 모델에서 Minnesota의 지구 우승 확률은 Detroit전 승리 시 53%, 패배 시 8%다. Detroit는 승리 시 40%, 패배 시 5%로 제시됐다.",
+        "commentary": "이는 이미 확정된 진출 조건이 아니라 남은 경기를 모델링한 전망이다. Bears–Bills에서는 Buffalo의 AFC 1번 시드 확률이 승리 시 76%, 패배 시 55%로 갈린다. 같은 1승이라도 플레이오프 진출·지구 우승·1번 시드에 미치는 영향은 다르다.",
+        "watch": "한국 12월 20일 10시 20분 Bears–Bills, 21일 10시 20분 Lions–Vikings 순서로 보자. 수치는 15일 모델 스냅샷이며 오늘의 실시간 확률로 제시하지 않는다.",
+        "takeaway": "이번 주의 핵심은 누가 올라가느냐만이 아니다. 1월에 홈에서 몇 경기를 치르느냐가 함께 걸려 있다.",
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-15-can-impact-afc-nfc-playoff-pictures"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          }
+        ],
+        "why": "NFL이 미국 12월 15일 13시 ET 기준으로 공개한 Next Gen Stats 모델에서 Minnesota의 지구 우승 확률은 Detroit전 승리 시 53%, 패배 시 8%다. Detroit는 승리 시 40%, 패배 시 5%로 제시됐다. 이는 이미 확정된 진출 조건이 아니라 남은 경기를 모델링한 전망이다. Bears–Bills에서는 Buffalo의 AFC 1번 시드 확률이 승리 시 76%, 패배 시 55%로 갈린다. 같은 1승이라도 플레이오프 진출·지구 우승·1번 시드에 미치는 영향은 다르다. 한국 12월 20일 10시 20분 Bears–Bills, 21일 10시 20분 Lions–Vikings 순서로 보자. 수치는 15일 모델 스냅샷이며 오늘의 실시간 확률로 제시하지 않는다.",
+        "url": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-15-can-impact-afc-nfc-playoff-pictures"
+      },
+      {
+        "id": "2026-12-16-cardinals-slovis-starter",
+        "eventKey": "2026-12-16-cardinals-slovis-starter",
+        "team": "cardinals",
+        "label": "선발 결정 · 쿼터백",
+        "title": "Cardinals, Jets전도 Slovis 선발…Beck은 백업",
+        "summary": "미국 12월 16일 NFL 종합에 따르면 Mike LaFleur 감독은 Jets전에 Kedon Slovis가 선발, 신인 Carson Beck이 백업이라고 밝혔다. Beck은 이날 허리 문제로 제한 참여였다.",
+        "commentary": "선발 결정과 훈련 참여도는 서로 다른 정보다. Beck이 제한 참여했다는 이유만으로 팀의 장기 쿼터백 계획까지 바뀌었다고 볼 수는 없다.",
+        "watch": "한국 12월 21일 06시 05분 경기에서 Slovis의 실제 공격 운용을 보자. 다음 주의 선발까지 이번 발표로 확정된 것은 아니다.",
+        "takeaway": "이번 주 선발은 분명해졌다. 신인의 장기 평가나 시즌 전체 결론으로 확대할 필요는 없다.",
+        "sources": [
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-16"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          }
+        ],
+        "why": "미국 12월 16일 NFL 종합에 따르면 Mike LaFleur 감독은 Jets전에 Kedon Slovis가 선발, 신인 Carson Beck이 백업이라고 밝혔다. Beck은 이날 허리 문제로 제한 참여였다. 선발 결정과 훈련 참여도는 서로 다른 정보다. Beck이 제한 참여했다는 이유만으로 팀의 장기 쿼터백 계획까지 바뀌었다고 볼 수는 없다. 한국 12월 21일 06시 05분 경기에서 Slovis의 실제 공격 운용을 보자. 다음 주의 선발까지 이번 발표로 확정된 것은 아니다.",
+        "url": "https://amp.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-16"
+      },
+      {
+        "id": "2026-12-16-giants-sauls-kicker-switch",
+        "eventKey": "2026-12-16-giants-sauls-kicker-switch",
+        "team": "giants",
+        "label": "선발 교체 · 스페셜팀",
+        "title": "Giants, Browns전 키커는 Sauls…Zvada 대신 맡긴다",
+        "summary": "미국 12월 16일 John Harbaugh 감독은 Browns전 키커를 Ben Sauls로 바꾼다고 밝혔다. ESPN에 따르면 Sauls는 전날 연습조에 계약했고 수요일 훈련에서 주전 킥을 맡았다.",
+        "commentary": "Zvada는 이번 시즌 필드골 32회 중 24회를 성공했다. 감독은 지난 Seattle전 실패 뒤 변화를 결정했다고 설명했다. Sauls를 이번 주에 쓰는 결정이지 이후 모든 경기의 보장 계약을 발표한 것은 아니다.",
+        "watch": "한국 12월 21일 03시 Browns전 전 경기일 승격과 명단을 확인하자. 지구 경쟁에서 득점 기회를 마무리하는 역할을 맡게 된다.",
+        "takeaway": "새 계약의 이름보다 당장 누가 차는지가 핵심이다. Giants가 이번 주 담당을 바꿨다.",
+        "sources": [
+          {
+            "label": "www.espn.com",
+            "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
+          },
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-16"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          }
+        ],
+        "why": "미국 12월 16일 John Harbaugh 감독은 Browns전 키커를 Ben Sauls로 바꾼다고 밝혔다. ESPN에 따르면 Sauls는 전날 연습조에 계약했고 수요일 훈련에서 주전 킥을 맡았다. Zvada는 이번 시즌 필드골 32회 중 24회를 성공했다. 감독은 지난 Seattle전 실패 뒤 변화를 결정했다고 설명했다. Sauls를 이번 주에 쓰는 결정이지 이후 모든 경기의 보장 계약을 발표한 것은 아니다. 한국 12월 21일 03시 Browns전 전 경기일 승격과 명단을 확인하자. 지구 경쟁에서 득점 기회를 마무리하는 역할을 맡게 된다.",
+        "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
+      },
+      {
+        "id": "2026-12-15-jefferson-hospital-fashion-show",
+        "eventKey": "2026-12-15-jefferson-hospital-fashion-show",
+        "team": "vikings",
+        "label": "팬 문화 · 지역사회",
+        "title": "Jefferson, 어린이 병원을 패션쇼로…아이들이 고른 특별한 의상",
+        "summary": "ESPN의 미국 12월 16일 보도에 따르면 Justin Jefferson은 전날 Minneapolis의 Fairview Masonic Children’s Hospital에서 홀리데이 패션쇼를 열었다. 소아 환자 20명 이상이 의상을 꾸미는 데 참여했다.",
+        "commentary": "경기 전 터널에서 직접 스타일을 보여 주던 리시버가 이번에는 아이들의 선택을 무대 중심에 놓았다. 이번 행사는 경기 성적이나 수상 경쟁과 별개로 지역사회에서 선수가 맡는 역할을 보여 준다.",
+        "watch": "다가오는 Vikings 경기에서는 필드의 Jefferson뿐 아니라 지역사회와 연결되는 선수 활동에도 눈을 돌려 보자.",
+        "takeaway": "12월 15일 열린 행사다. 주간 경쟁 뉴스 사이에서 아이들이 주인공이 된 장면도 기억할 만하다.",
+        "sources": [
+          {
+            "label": "www.espn.com",
+            "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show"
+          }
+        ],
+        "why": "ESPN의 미국 12월 16일 보도에 따르면 Justin Jefferson은 전날 Minneapolis의 Fairview Masonic Children’s Hospital에서 홀리데이 패션쇼를 열었다. 소아 환자 20명 이상이 의상을 꾸미는 데 참여했다. 경기 전 터널에서 직접 스타일을 보여 주던 리시버가 이번에는 아이들의 선택을 무대 중심에 놓았다. 이번 행사는 경기 성적이나 수상 경쟁과 별개로 지역사회에서 선수가 맡는 역할을 보여 준다. 다가오는 Vikings 경기에서는 필드의 Jefferson뿐 아니라 지역사회와 연결되는 선수 활동에도 눈을 돌려 보자.",
+        "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show"
+      },
+      {
+        "id": "2026-week14-chargers-raiders-result",
+        "eventKey": "2026-week14-chargers-raiders-result",
+        "team": "chargers",
+        "label": "전술 후속 · 구단 분석",
+        "title": "Herbert 옆에 RB를 돌려놓았다…Day가 단순하게 바꾼 공격",
+        "summary": "Chargers의 미국 12월 16일 분석은 Raiders전에서 빈 백필드와 피스톨 정렬을 쓰지 않았다고 설명했다. Day는 Herbert 옆에 러닝백을 두어 압박 대응을 도왔다. 앞서 전한 승리 결과를 넘어 구체적인 공격 변화가 공개됐다.",
+        "commentary": "구단이 인용한 PFF 집계에서 좌우 두 명씩 배치하는 2×2 정렬 비율은 20.5%에서 39.7%로 늘었다. 동작을 줄여 수비를 읽고 보호를 조정할 여유를 준다는 설명이다. 단 한 경기의 변화이므로 49ers 수비를 상대로도 그대로 통할지는 따로 확인해야 한다.",
+        "watch": "금요일 49ers전에서는 러닝백의 시작 위치, 추가 러셔 처리, Herbert가 첫 선택 뒤 얼마나 빨리 전환하는지를 보자. 아래 전술 교실은 이 보호 책임을 풀어 설명한다.",
+        "takeaway": "공격을 복잡하게 만드는 것만이 해법은 아니다. 보호와 판단을 단순하게 만든 변화가 다음 상대에게도 통할지가 시험이다.",
+        "sources": [
+          {
+            "label": "www.chargers.com",
+            "url": "https://www.chargers.com/news/justin-herbert-shane-day-49ers-offense"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/49ers-vs-chargers-three-must-know-storylines-for-thursday-s-week-15-prime-time-game"
+          }
+        ],
+        "changeSummary": "새로 확인된 변화: 빈 백필드와 피스톨 정렬을 쓰지 않았다",
+        "changeEvidence": {
+          "url": "https://www.chargers.com/news/justin-herbert-shane-day-49ers-offense",
+          "before": "Chargers가 Raiders를 41-18로 꺾었다. Mike McDaniel 해임 뒤 Shane Day가 공격 호출을 맡은 첫 경기에서 시즌 최다 득점을 냈고, 첫 세 공격을 연속 TD로 마쳤다.",
+          "after": "빈 백필드와 피스톨 정렬을 쓰지 않았다",
+          "quote": "빈 백필드와 피스톨 정렬을 쓰지 않았다.",
+          "originalQuote": "they ran zero plays with an empty backfield and no plays out of the pistol",
+          "translated": true,
+          "translationLanguage": "ko"
+        },
+        "update": {
+          "kind": "followup",
+          "evidence": "https://www.chargers.com/news/justin-herbert-shane-day-49ers-offense"
+        },
+        "why": "Chargers의 미국 12월 16일 분석은 Raiders전에서 빈 백필드와 피스톨 정렬을 쓰지 않았다고 설명했다. Day는 Herbert 옆에 러닝백을 두어 압박 대응을 도왔다. 앞서 전한 승리 결과를 넘어 구체적인 공격 변화가 공개됐다. 구단이 인용한 PFF 집계에서 좌우 두 명씩 배치하는 2×2 정렬 비율은 20.5%에서 39.7%로 늘었다. 동작을 줄여 수비를 읽고 보호를 조정할 여유를 준다는 설명이다. 단 한 경기의 변화이므로 49ers 수비를 상대로도 그대로 통할지는 따로 확인해야 한다. 금요일 49ers전에서는 러닝백의 시작 위치, 추가 러셔 처리, Herbert가 첫 선택 뒤 얼마나 빨리 전환하는지를 보자. 아래 전술 교실은 이 보호 책임을 풀어 설명한다.",
+        "url": "https://www.chargers.com/news/justin-herbert-shane-day-49ers-offense"
+      }
+    ],
+    "tactics": [
+      {
+        "id": "2026-week14-herbert-rb-protection-responsibility",
+        "team": "chargers",
+        "label": "전술 교실 · 구단 분석",
+        "title": "RB를 옆에 둔 이유: Herbert가 다시 보호를 조정하는 공격",
+        "concept": "패스 보호는 라인맨 다섯 명만의 일이 아니다. QB 옆 러닝백은 추가 압박을 맡을 수 있고, QB는 수비 인원을 읽어 보호와 패스 타이밍을 조정한다.",
+        "easy": "문 앞을 지키는 다섯 명 옆에 보조 담당자를 한 명 남겨 두는 방식이다. 갑자기 다른 문으로 들어오는 수비를 처리할 여지가 생기지만, 그만큼 바로 패스 길로 나가는 선수는 줄 수 있다.",
+        "gameUse": "Chargers의 12월 16일 분석에 따르면 Raiders전에는 빈 백필드와 피스톨 정렬이 없었고, Day는 Herbert 옆에 러닝백을 두어 압박 처리를 도왔다. 이는 구단 필자의 전 경기 분석을 설명한 것으로 특정 스냅의 배치를 직접 복원한 것은 아니다.",
+        "whyItWorks": "공격 전 움직임을 줄이고 수비를 읽게 하려는 것이 Day가 밝힌 의도다. 러닝백을 가까이 두면 QB가 추가 압박에 대한 보호를 조정할 선택지가 생긴다. 보호와 빠른 다음 선택이 함께 작동해야 하며, 한 경기의 개선을 원인 하나로 증명할 수는 없다.",
+        "defenseCounter": "수비는 누가 돌진할지 늦게 드러내거나 짧은 패스 출구를 가릴 수 있다. 공격은 러닝백을 무조건 막는 선수로 고정하기보다 실제 압박 여부와 남은 출구를 함께 읽어야 한다.",
+        "source": {
+          "label": "www.chargers.com",
+          "url": "https://www.chargers.com/news/justin-herbert-shane-day-49ers-offense"
+        },
+        "sources": [
+          {
+            "label": "www.chargers.com",
+            "url": "https://www.chargers.com/news/justin-herbert-shane-day-49ers-offense"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/49ers-vs-chargers-three-must-know-storylines-for-thursday-s-week-15-prime-time-game"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873118"
+          }
+        ],
+        "video": {
+          "title": "Los Angeles Chargers vs Las Vegas Raiders Game Highlights | 2026 NFL Season Week 14",
+          "type": "전체 경기 하이라이트",
+          "url": "https://www.youtube.com/watch?v=nE0Zjrwqof4",
+          "publishedAt": "2026-12-13T16:34:23-08:00"
+        },
+        "diagram": {
+          "kind": "pass-protection-responsibility",
+          "caption": "일반 개념도: OL의 기본 블록, RB의 추가 압박 처리, QB의 공 처리 책임을 구분한다. 실제 경기 정렬 재현은 아니다."
+        },
+        "breakdown": [
+          {
+            "label": "① 스냅 전 · 보호의 여분을 남긴다",
+            "text": "빈 백필드 대신 러닝백을 QB 옆에 둔다. 추가 압박에 대응할 선수를 확보하는 대신, 모든 선수가 즉시 패스 루트로 나가는 구조와는 달라진다. QB는 먼저 수비의 접근 인원을 확인한다."
+          },
+          {
+            "label": "② 스냅 후 · 실제로 오는 수비를 나눈다",
+            "text": "라인맨의 기본 블록과 러닝백의 보조 역할을 구분한다. 라인에 서 있던 수비가 물러날 수도 있어 보이는 숫자만으로 압박을 단정하면 안 된다. 기사에서 Herbert가 보호를 조정했다고 설명한 지점이다."
+          },
+          {
+            "label": "③ 공 처리 · 보호는 기다릴 권리가 아니다",
+            "text": "추가 블로커가 있어도 공을 오래 들고 있을 안전이 보장되지는 않는다. 구단 분석처럼 첫 선택에서 다음 선택으로 빠르게 옮기고, 패스가 없을 때 움직이는 판단까지 이어져야 한다."
+          }
+        ],
+        "watchOrder": [
+          "러닝백이 스냅 전에 QB 옆에 있는가",
+          "수비 중 누가 실제로 돌진하고 누가 물러나는가",
+          "QB가 보호 조정 뒤 공을 언제 내보내는가"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "title": "Los Angeles Chargers vs Las Vegas Raiders Game Highlights | 2026 NFL Season Week 14",
+        "channel": "NFL",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "videoId": "nE0Zjrwqof4",
+        "url": "https://www.youtube.com/watch?v=nE0Zjrwqof4",
+        "publishedAt": "2026-12-13T16:34:23-08:00",
+        "type": "전체 경기 하이라이트",
+        "note": "",
+        "evidence": {
+          "checkedAt": "2026-12-17T18:06:29.822+09:00",
+          "authorVerified": true,
+          "playabilityStatus": "OK",
+          "metadataFile": "b69725c7b3c5.raw",
+          "sourceURLs": [
+            "https://www.youtube.com/watch?v=nE0Zjrwqof4"
+          ],
+          "directlyWatched": false
+        }
+      },
+      {
+        "title": "Week 15 Playoff Bracket Revealed: Who’s In, Who’s out according to Next Gen Stats",
+        "channel": "NFL",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "videoId": "oMsf7STu7L4",
+        "url": "https://www.youtube.com/watch?v=oMsf7STu7L4",
+        "publishedAt": "2026-12-16T16:34:48-08:00",
+        "type": "NFL 공식 · 플레이오프 해설",
+        "note": "",
+        "evidence": {
+          "checkedAt": "2026-12-17T18:03:46.633+09:00",
+          "authorVerified": true,
+          "playabilityStatus": "OK",
+          "metadataFile": "6fa21ae5c021.raw",
+          "sourceURLs": [
+            "https://www.youtube.com/watch?v=oMsf7STu7L4"
+          ],
+          "directlyWatched": false
+        }
+      },
+      {
+        "title": "Week 14 Mic'd Up! \"Holy catfish\" | Game Day All Access",
+        "channel": "NFL",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "videoId": "Pj5QpHs25B4",
+        "url": "https://www.youtube.com/watch?v=Pj5QpHs25B4",
+        "publishedAt": "2026-12-16T13:23:58-08:00",
+        "type": "NFL 공식 · 현장 음성/리뷰",
+        "note": "",
+        "evidence": {
+          "checkedAt": "2026-12-17T18:03:46.634+09:00",
+          "authorVerified": true,
+          "playabilityStatus": "OK",
+          "metadataFile": "34cd65556b36.raw",
+          "sourceURLs": [
+            "https://www.youtube.com/watch?v=Pj5QpHs25B4"
+          ],
+          "directlyWatched": false
+        }
+      },
+      {
+        "title": "Top 5 Route Runners in the NFL | Film Watchers",
+        "channel": "NFL",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "videoId": "trq3gseQztk",
+        "url": "https://www.youtube.com/watch?v=trq3gseQztk",
+        "publishedAt": "2026-12-16T15:00:26-08:00",
+        "type": "NFL 공식 · 전술 해설",
+        "note": "",
+        "evidence": {
+          "checkedAt": "2026-12-17T18:03:46.634+09:00",
+          "authorVerified": true,
+          "playabilityStatus": "OK",
+          "metadataFile": "fd9d1f14b68c.raw",
+          "sourceURLs": [
+            "https://www.youtube.com/watch?v=trq3gseQztk"
+          ],
+          "directlyWatched": false
+        }
+      }
+    ],
+    "schedule": [
+      {
+        "gameDate": "2026-12-18",
+        "date": "12/18",
+        "weekday": "금",
+        "time": "10:15",
+        "status": "경기 예정",
+        "matchup": "San Francisco 49ers at Los Angeles Chargers",
+        "note": "한국시간 킥오프. 경기 직전 최종 명단과 이용 서비스의 편성을 확인하자.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-17T18:01:59.836+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-17",
+        "gameId": "401873124"
+      },
+      {
+        "gameDate": "2026-12-20",
+        "date": "12/20",
+        "weekday": "일",
+        "time": "07:00",
+        "status": "경기 예정",
+        "matchup": "Seattle Seahawks at Philadelphia Eagles",
+        "note": "한국시간 킥오프. 경기 직전 최종 명단과 이용 서비스의 편성을 확인하자.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-17T18:01:59.836+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-17",
+        "gameId": "401873125"
+      },
+      {
+        "gameDate": "2026-12-20",
+        "date": "12/20",
+        "weekday": "일",
+        "time": "10:20",
+        "status": "경기 예정",
+        "matchup": "Chicago Bears at Buffalo Bills",
+        "note": "한국시간 킥오프. 경기 직전 최종 명단과 이용 서비스의 편성을 확인하자.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-17T18:01:59.836+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-17",
+        "gameId": "401873126"
+      },
+      {
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Miami Dolphins at Green Bay Packers",
+        "note": "한국시간 킥오프. 경기 직전 최종 명단과 이용 서비스의 편성을 확인하자.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-17T18:01:59.836+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-17",
+        "gameId": "401873133"
+      },
+      {
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Indianapolis Colts at Tennessee Titans",
+        "note": "한국시간 킥오프. 경기 직전 최종 명단과 이용 서비스의 편성을 확인하자.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-17T18:01:59.836+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-17",
+        "gameId": "401873131"
+      },
+      {
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Cleveland Browns at New York Giants",
+        "note": "한국시간 킥오프. 경기 직전 최종 명단과 이용 서비스의 편성을 확인하자.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-17T18:01:59.836+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-17",
+        "gameId": "401873130"
+      },
+      {
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Baltimore Ravens at Pittsburgh Steelers",
+        "note": "한국시간 킥오프. 경기 직전 최종 명단과 이용 서비스의 편성을 확인하자.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-17T18:01:59.836+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-17",
+        "gameId": "401873128"
+      },
+      {
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "New Orleans Saints at Tampa Bay Buccaneers",
+        "note": "한국시간 킥오프. 경기 직전 최종 명단과 이용 서비스의 편성을 확인하자.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-17T18:01:59.836+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-17",
+        "gameId": "401873134"
+      },
+      {
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Atlanta Falcons at Washington Commanders",
+        "note": "한국시간 킥오프. 경기 직전 최종 명단과 이용 서비스의 편성을 확인하자.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-17T18:01:59.836+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-17",
+        "gameId": "401873127"
+      },
+      {
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Cincinnati Bengals at Carolina Panthers",
+        "note": "한국시간 킥오프. 경기 직전 최종 명단과 이용 서비스의 편성을 확인하자.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-17T18:01:59.836+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-17",
+        "gameId": "401873129"
+      },
+      {
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Jacksonville Jaguars at Houston Texans",
+        "note": "한국시간 킥오프. 경기 직전 최종 명단과 이용 서비스의 편성을 확인하자.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-17T18:01:59.836+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-17",
+        "gameId": "401873132"
+      },
+      {
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "06:05",
+        "status": "경기 예정",
+        "matchup": "New York Jets at Arizona Cardinals",
+        "note": "한국시간 킥오프. 경기 직전 최종 명단과 이용 서비스의 편성을 확인하자.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-17T18:01:59.836+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-17",
+        "gameId": "401873135"
+      },
+      {
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "06:25",
+        "status": "경기 예정",
+        "matchup": "Denver Broncos at Las Vegas Raiders",
+        "note": "한국시간 킥오프. 경기 직전 최종 명단과 이용 서비스의 편성을 확인하자.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-17T18:01:59.836+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-17",
+        "gameId": "401873137"
+      },
+      {
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "06:25",
+        "status": "경기 예정",
+        "matchup": "Dallas Cowboys at Los Angeles Rams",
+        "note": "한국시간 킥오프. 경기 직전 최종 명단과 이용 서비스의 편성을 확인하자.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-17T18:01:59.836+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-17",
+        "gameId": "401873136"
+      },
+      {
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "10:20",
+        "status": "경기 예정",
+        "matchup": "Detroit Lions at Minnesota Vikings",
+        "note": "한국시간 킥오프. 경기 직전 최종 명단과 이용 서비스의 편성을 확인하자.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-17T18:01:59.836+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-17",
+        "gameId": "401873138"
+      },
+      {
+        "gameDate": "2026-12-22",
+        "date": "12/22",
+        "weekday": "화",
+        "time": "10:15",
+        "status": "경기 예정",
+        "matchup": "New England Patriots at Kansas City Chiefs",
+        "note": "한국시간 킥오프. 경기 직전 최종 명단과 이용 서비스의 편성을 확인하자.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-17T18:01:59.836+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-17",
+        "gameId": "401873139"
+      },
+      {
+        "gameDate": "2026-12-25",
+        "date": "12/25",
+        "weekday": "금",
+        "time": "10:15",
+        "status": "경기 예정",
+        "matchup": "Houston Texans at Philadelphia Eagles",
+        "note": "한국시간. 미국 중계 Prime Video; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          }
+        ],
+        "checkedAt": "2026-12-15T18:14:24.730+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-15"
+      },
+      {
+        "gameDate": "2026-12-26",
+        "date": "12/26",
+        "weekday": "토",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Green Bay Packers at Chicago Bears",
+        "note": "한국시간. 미국 중계 Netflix; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          }
+        ],
+        "checkedAt": "2026-12-15T18:14:24.730+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-15"
+      },
+      {
+        "gameDate": "2026-12-26",
+        "date": "12/26",
+        "weekday": "토",
+        "time": "06:30",
+        "status": "경기 예정",
+        "matchup": "Buffalo Bills at Denver Broncos",
+        "note": "한국시간. 미국 중계 Netflix; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          }
+        ],
+        "checkedAt": "2026-12-15T18:14:24.730+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-15"
+      },
+      {
+        "gameDate": "2026-12-26",
+        "date": "12/26",
+        "weekday": "토",
+        "time": "10:15",
+        "status": "경기 예정",
+        "matchup": "Los Angeles Rams at Seattle Seahawks",
+        "note": "한국시간. 미국 중계 FOX; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          }
+        ],
+        "checkedAt": "2026-12-15T18:14:24.730+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-15"
+      },
+      {
+        "gameDate": "2026-12-27",
+        "date": "12/27",
+        "weekday": "일",
+        "time": "06:30",
+        "status": "경기 예정",
+        "matchup": "Cincinnati Bengals at Indianapolis Colts",
+        "note": "한국시간. 미국 중계 NFL Network; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          }
+        ],
+        "checkedAt": "2026-12-15T18:14:24.730+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-15"
+      },
+      {
+        "gameDate": "2026-12-27",
+        "date": "12/27",
+        "weekday": "일",
+        "time": "10:00",
+        "status": "경기 예정",
+        "matchup": "Washington Commanders at Minnesota Vikings",
+        "note": "한국시간. 미국 중계 NFL Network; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          }
+        ],
+        "checkedAt": "2026-12-15T18:14:24.730+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-15"
+      },
+      {
+        "gameDate": "2026-12-28",
+        "date": "12/28",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Tampa Bay Buccaneers at Atlanta Falcons",
+        "note": "한국시간. 미국 중계 CBS; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          }
+        ],
+        "checkedAt": "2026-12-15T18:14:24.730+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-15"
+      },
+      {
+        "gameDate": "2026-12-28",
+        "date": "12/28",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Cleveland Browns at Baltimore Ravens",
+        "note": "한국시간. 미국 중계 CBS; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          }
+        ],
+        "checkedAt": "2026-12-15T18:14:24.730+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-15"
+      },
+      {
+        "gameDate": "2026-12-28",
+        "date": "12/28",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Los Angeles Chargers at Miami Dolphins",
+        "note": "한국시간. 미국 중계 FOX; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          }
+        ],
+        "checkedAt": "2026-12-15T18:14:24.730+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-15"
+      },
+      {
+        "gameDate": "2026-12-28",
+        "date": "12/28",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Arizona Cardinals at New Orleans Saints",
+        "note": "한국시간. 미국 중계 FOX; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          }
+        ],
+        "checkedAt": "2026-12-15T18:14:24.730+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-15"
+      },
+      {
+        "gameDate": "2026-12-28",
+        "date": "12/28",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "New England Patriots at New York Jets",
+        "note": "한국시간. 미국 중계 CBS; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          }
+        ],
+        "checkedAt": "2026-12-15T18:14:24.730+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-15"
+      },
+      {
+        "gameDate": "2026-12-28",
+        "date": "12/28",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Carolina Panthers at Pittsburgh Steelers",
+        "note": "한국시간. 미국 중계 FOX; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          }
+        ],
+        "checkedAt": "2026-12-15T18:14:24.730+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-15"
+      },
+      {
+        "gameDate": "2026-12-28",
+        "date": "12/28",
+        "weekday": "월",
+        "time": "06:05",
+        "status": "경기 예정",
+        "matchup": "Tennessee Titans at Las Vegas Raiders",
+        "note": "한국시간. 미국 중계 FOX; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          }
+        ],
+        "checkedAt": "2026-12-15T18:14:24.730+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-15"
+      },
+      {
+        "gameDate": "2026-12-28",
+        "date": "12/28",
+        "weekday": "월",
+        "time": "06:25",
+        "status": "경기 예정",
+        "matchup": "San Francisco 49ers at Kansas City Chiefs",
+        "note": "한국시간. 미국 중계 CBS; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          }
+        ],
+        "checkedAt": "2026-12-15T18:14:24.730+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-15"
+      },
+      {
+        "gameDate": "2026-12-28",
+        "date": "12/28",
+        "weekday": "월",
+        "time": "10:20",
+        "status": "경기 예정",
+        "matchup": "Jacksonville Jaguars at Dallas Cowboys",
+        "note": "한국시간. 미국 중계 NBC; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          }
+        ],
+        "checkedAt": "2026-12-15T18:14:24.730+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-15"
+      },
+      {
+        "gameDate": "2026-12-29",
+        "date": "12/29",
+        "weekday": "화",
+        "time": "10:15",
+        "status": "경기 예정",
+        "matchup": "New York Giants at Detroit Lions",
+        "note": "한국시간. 미국 중계 ESPN/ABC; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          }
+        ],
+        "checkedAt": "2026-12-15T18:14:24.730+09:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-15"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "weekday": "수요일",
     "edition": "2026 정규시즌 WEEK 15 · 12월 16일",
