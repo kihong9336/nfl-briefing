@@ -1089,7 +1089,35 @@ function firstDownClockControl(item) {
     </g></svg>`;
 }
 
+function motionAwayOutsideZone(item) {
+  return `<svg class="play-diagram" viewBox="0 0 320 530" role="img" aria-label="${escapeXml(item.title)}" style="display:block;width:100%;max-width:100%;height:auto">
+  <title>${escapeXml(item.title)}</title><desc>일반 개념도. 위쪽이 공격 방향. 오른쪽 모션에 수비 담당이 교환되고 러닝은 반대인 왼쪽 간격을 향한다. 실제 선수 배치 재현이 아니다.</desc>
+  <defs><marker id="motion-away-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path fill="#f4cc58" d="M0 0L10 5L0 10z"/></marker></defs>
+  <rect width="320" height="530" rx="12" fill="#102c25"/>
+  <g font-family="sans-serif" font-size="13" fill="#f4f6fa">
+  <text x="14" y="25">모션 → / 러닝 ← · 공격 방향 ↑</text>
+  <text x="14" y="55">① 이동 전: 수비가 WR을 담당</text>
+  <circle cx="70" cy="92" r="17" fill="#93424a"/><text x="60" y="97">DB</text>
+  <circle cx="70" cy="140" r="18" fill="#255e4c"/><text x="59" y="145">WR</text>
+  <path data-action="motion-right" d="M70 140H250" fill="none" stroke="#f4cc58" stroke-width="3" marker-end="url(#motion-away-arrow)"/>
+  <text x="125" y="122">모션 오른쪽</text>
+  <text x="14" y="190">② 담당 교환: S ↓ / 기존 DB ↑</text>
+  <circle cx="225" cy="230" r="17" fill="#93424a"/><text x="220" y="235">S</text>
+  <circle cx="75" cy="300" r="17" fill="#93424a"/><text x="65" y="305">DB</text>
+  <path data-action="safety-down" d="M225 250V300" fill="none" stroke="#78c8ff" stroke-width="3" marker-end="url(#motion-away-arrow)"/>
+  <path data-action="defender-replace" d="M85 280Q110 230 195 230" fill="none" stroke="#78c8ff" stroke-width="3" marker-end="url(#motion-away-arrow)"/>
+  <text x="174" y="330">슬롯으로 내려옴</text>
+  <text x="14" y="365">③ 러닝은 반대편: 빈 간격을 공략</text>
+  <ellipse data-action="open-gap" cx="65" cy="410" rx="32" ry="25" fill="#f4cc58" fill-opacity=".2" stroke="#f4cc58" stroke-dasharray="4 4"/>
+  <text x="45" y="415">공백</text>
+  <path data-action="run-left" d="M180 470H65V440" fill="none" stroke="#f4cc58" stroke-width="4" marker-end="url(#motion-away-arrow)"/>
+  <text x="196" y="474">RB</text>
+  <text x="14" y="513">수비 대응: 교환 뒤 러닝 간격도 분담</text>
+  </g></svg>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'motion-away-outside-zone-exchange') return motionAwayOutsideZone(item);
   if (item?.diagram?.kind === 'first-down-before-goal-clock-control') return firstDownClockControl(item);
   if (item?.diagram?.kind === 'rb-direct-snap-left-guard') return rbDirectSnapLeftGuard(item);
   if (['cover-zero-seven-v-six-go', 'redzone-zone-passoff-receiver-bait'].includes(item?.diagram?.kind)) return december14Diagram(item);
