@@ -4,6 +4,15 @@ import {renderTacticDiagram} from '../src/tactic-visuals.js';
 import {validateEdition} from '../src/publish.js';
 import {briefings} from '../src/data.js';
 import {chromium} from 'playwright';
+import {generateStaticPages} from '../src/static-pages.js';
+test('December 19 published tactic includes its diagram before steps in static HTML',()=>{
+ const e=briefings.find(e=>e.date==='2026-12-19');
+ assert.ok(e);
+ const html=generateStaticPages([e])['editions/2026-12-19/index.html'];
+ assert.ok(html.includes('data-action="hurdle"'));
+ assert.ok(html.indexOf('data-action="hurdle"')<html.indexOf('class="play-steps"'));
+ assert.ok(html.includes(e.tactics[0].source.url));
+});
 const kind='pat-hurdle-block-return';
 const item={title:'추가점 블록과 수비 리턴',diagram:{kind}};
 test('PAT diagram separates approach, hurdle, block and return without invented distances',()=>{

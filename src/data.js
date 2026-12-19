@@ -1310,7 +1310,8 @@ export const briefings = [
         "diagram": {
           "kind": "pat-hurdle-block-return",
           "caption": "실제 장면의 좌표 복원이 아닌 추가점 블록·리턴의 일반 개념도."
-        }
+        },
+        "narrativeMode": "integrated"
       }
     ]
   },
