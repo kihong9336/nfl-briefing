@@ -1116,7 +1116,33 @@ function motionAwayOutsideZone(item) {
   </g></svg>`;
 }
 
+function patHurdleBlockReturn(item) {
+  return `<svg class="play-diagram" viewBox="0 0 320 550" style="width:100%;height:auto" role="img" aria-labelledby="pat-title pat-desc">
+  <title id="pat-title">${escapeXml(item.title)}</title>
+  <desc id="pat-desc">일반 개념도. 위에서 아래로 접근·도약·블록, 이후 반대 방향 리턴과 킥팀 추격. 실제 좌표나 거리 재현 아님.</desc>
+  <defs><marker id="pat-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="#f4cc58" d="M0 0L10 5L0 10z"/></marker></defs>
+  <rect width="320" height="550" rx="12" fill="#102e24"/>
+  <g fill="#f0f3ee" font-family="sans-serif" font-size="13">
+  <text x="14" y="25">일반 개념도 · 실제 좌표·거리 재현 아님</text>
+  <text x="14" y="55">① 킥팀 배치와 한 걸음 접근</text>
+  <text x="42" y="95">Burke</text><text x="136" y="95">LS</text>
+  <text x="205" y="135">홀더</text><text x="258" y="155">키커</text>
+  <path data-action="approach" d="M65 105L110 120" fill="none" stroke="#f4cc58" stroke-width="3" marker-end="url(#pat-arrow)"/>
+  <text x="14" y="195">② LS 위로 도약 → 킥 차단</text>
+  <circle cx="145" cy="260" r="18" fill="#255e4c"/><text x="136" y="265">LS</text>
+  <path data-action="hurdle" d="M65 275Q145 175 220 275" fill="none" stroke="#f4cc58" stroke-width="3" stroke-dasharray="5 4" marker-end="url(#pat-arrow)"/>
+  <path data-action="kick-block" d="M265 310L225 280M215 270L235 290M235 270L215 290" fill="none" stroke="#78c8ff" stroke-width="3"/>
+  <text x="14" y="335">접근·도약과 공의 차단을 나누어 관찰</text>
+  <text x="14" y="375">③ 반대 엔드존으로 리턴 · 수비 2점</text>
+  <path data-action="return" d="M75 490V405" fill="none" stroke="#f4cc58" stroke-width="4" marker-end="url(#pat-arrow)"/>
+  <path data-action="pursuit" d="M190 500Q160 450 110 420" fill="none" stroke="#78c8ff" stroke-width="3" stroke-dasharray="5 4" marker-end="url(#pat-arrow)"/>
+  <text x="30" y="515">리턴 ↑</text><text x="184" y="465">킥팀 추격</text>
+  <text x="14" y="540">블록 뒤에도 공과 양 팀의 방향을 따라가기</text>
+  </g></svg>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'pat-hurdle-block-return') return patHurdleBlockReturn(item);
   if (item?.diagram?.kind === 'motion-away-outside-zone-exchange') return motionAwayOutsideZone(item);
   if (item?.diagram?.kind === 'first-down-before-goal-clock-control') return firstDownClockControl(item);
   if (item?.diagram?.kind === 'rb-direct-snap-left-guard') return rbDirectSnapLeftGuard(item);
