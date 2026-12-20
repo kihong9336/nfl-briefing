@@ -1141,7 +1141,32 @@ function patHurdleBlockReturn(item) {
   </g></svg>`;
 }
 
+function coverZeroQuickRelease(item) {
+  return `<svg class="play-diagram" viewBox="0 0 320 560" style="width:100%;height:auto" role="img" aria-labelledby="zero-quick-title zero-quick-desc">
+  <title id="zero-quick-title">${escapeXml(item.title)}</title>
+  <desc id="zero-quick-desc">일반 개념도. 압박, 빠른 패스, 맨 커버 추격 순서. 실제 정렬과 루트 및 거리 재현 아님.</desc>
+  <defs><marker id="zero-quick-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="#f4cc58" d="M0 0L10 5L0 10z"/></marker></defs>
+  <rect width="320" height="560" rx="12" fill="#102e24"/>
+  <g fill="#f0f3ee" font-family="sans-serif" font-size="13">
+  <text x="14" y="25">일반 개념도 · 실제 배치·거리 재현 아님</text>
+  <text x="14" y="58">① 압박 강화 ↔ 깊은 도움 수비 없음</text>
+  <text x="45" y="100">압박</text><text x="224" y="150">QB</text>
+  <path data-action="pressure" d="M80 105L210 140" fill="none" stroke="#ff5b68" stroke-width="3" marker-end="url(#zero-quick-arrow)"/>
+  <text x="14" y="183">맨 커버 매치업과 태클 부담 증가</text>
+  <text x="14" y="225">② 압박이 닿기 전에 빠른 릴리스</text>
+  <text x="42" y="300">QB</text><text x="235" y="265">WR</text>
+  <path data-action="quick-release" d="M70 290L220 260" fill="none" stroke="#f4cc58" stroke-width="3" stroke-dasharray="5 4" marker-end="url(#zero-quick-arrow)"/>
+  <text x="14" y="345">긴 패스 보호 대신 빠르게 연결</text>
+  <text x="14" y="388">③ 공을 받은 선수 전진 · 수비 추격</text>
+  <text x="48" y="515">WR</text><text x="205" y="500">수비</text>
+  <path data-action="advance" d="M60 490V415" fill="none" stroke="#f4cc58" stroke-width="3" marker-end="url(#zero-quick-arrow)"/>
+  <path data-action="pursuit" d="M215 478Q150 460 85 425" fill="none" stroke="#78c8ff" stroke-width="3" stroke-dasharray="5 4" marker-end="url(#zero-quick-arrow)"/>
+  <text x="14" y="548">수비 대응: 릴리스 방해·태클 각도 유지</text>
+  </g></svg>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'cover-zero-quick-release-yac') return coverZeroQuickRelease(item);
   if (item?.diagram?.kind === 'pat-hurdle-block-return') return patHurdleBlockReturn(item);
   if (item?.diagram?.kind === 'motion-away-outside-zone-exchange') return motionAwayOutsideZone(item);
   if (item?.diagram?.kind === 'first-down-before-goal-clock-control') return firstDownClockControl(item);
