@@ -1,5 +1,1623 @@
 export const briefings = [
   {
+    "date": "2026-12-21",
+    "weekday": "월요일",
+    "edition": "2026 NFL WEEK 15 · 12월 21일 저녁 브리핑",
+    "season": 2026,
+    "seasonType": "regular",
+    "week": 15,
+    "sample": false,
+    "dek": "Panthers와 Jaguars가 지구 우승을 확정했다. Lions의 수비가 NFC North를 흔들었고 Broncos는 또 역전했다. 내일 Chiefs–Patriots에는 Denver의 진출 조건도 걸려 있다.",
+    "lead": {
+      "kicker": "오늘의 리그 핵심",
+      "title": "Panthers·Jaguars 지구 우승…Lions 7색, Broncos는 또 막판 역전",
+      "summary": "Carolina는 45-20, Jacksonville은 16-10으로 나란히 지구 2연패를 완성했다. Detroit는 Minnesota를 27-24로 꺾었고 Denver는 31-30 역전승. 다음 경기는 한국 12월 22일 10시 15분 Chiefs–Patriots다."
+    },
+    "sections": [
+      {
+        "id": "2026-12-19-chiefs-karlaftis-pressure-walker-milestone",
+        "eventKey": "2026-12-19-chiefs-karlaftis-pressure-walker-milestone",
+        "team": "chiefs",
+        "label": "내일 관전 · 기록",
+        "title": "화요일 10시 15분 Chiefs–Patriots…Karlaftis의 압박, Walker의 1,000야드",
+        "summary": "Chiefs의 12월 19일 프리뷰는 Week 15 진입 시점 Karlaftis의 압박을 NGS 67회, PFF 68회로 소개했다. 두 집계 모두 당시 리그 선두였다. Walker는 시즌 1,000러싱야드까지 9야드가 남았다.",
+        "commentary": "압박은 집계 기관의 판정 기준이 달라 숫자를 섞으면 안 된다. DeVito는 최근 세 선발 경기에서 11색을 당했다. Kansas City가 먼저 러닝을 막아 긴 패싱다운을 만들 수 있는지가 관전 포인트다.",
+        "watch": "한국 12월 22일 10시 15분 킥오프. Mahomes는 최종 부상 등급이 없지만 DeVito는 Questionable이다. Denver가 이긴 만큼 Patriots가 지거나 비기면 Broncos의 진출도 확정된다.",
+        "takeaway": "개인 기록 도전과 AFC 경쟁이 겹친 경기다. 압박 총량보다 실제 다운·거리와 보호 성공을 보자.",
+        "sources": [
+          {
+            "label": "www.chiefs.com",
+            "url": "https://www.chiefs.com/news/five-things-to-watch-on-monday-patriots-vs-chiefs"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-15-2026-nfl-season"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-20-patriots-morton-mahomes-mentor",
+        "eventKey": "2026-12-20-patriots-morton-mahomes-mentor",
+        "team": "patriots",
+        "label": "선수 이야기 · 취재",
+        "title": "Mahomes의 조언을 받던 Morton…이번엔 Patriots 백업으로 같은 경기장에",
+        "summary": "ESPN의 Mike Reiss가 미국 12월 20일 전한 인터뷰에서 Behren Morton은 Texas Tech 시절부터 Mahomes에게 경기 전 조언과 지원을 받았다고 말했다. Maye의 부상 이후 Morton은 Patriots의 주된 백업 역할을 맡고 있다.",
+        "commentary": "DeVito가 갈비뼈 문제를 관리하는 동안 일부 훈련에서 주전 스냅도 받았다. 이는 Morton 선발 확정이나 교체 예고가 아니라 백업 준비 과정이다. 두 선수의 인연은 내일 경기를 보는 또 하나의 이야기다.",
+        "watch": "실제 출전은 DeVito의 최종 상태와 경기 상황에 달려 있다. Morton이 투입된다면 패스 성공 수보다 콜 전달과 공격 운영을 먼저 보자.",
+        "takeaway": "멘토와 신인이 상대 팀에서 만난다. 준비 중인 백업이라는 사실을 선발 교체 발표로 읽지는 말자.",
+        "sources": [
+          {
+            "label": "www.espn.com",
+            "url": "https://www.espn.com/nfl/story/_/id/50820408/new-england-patriots-notebook-qb-morton-patrick-mahomes"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-20-patriots-spillane-fine-appeal",
+        "eventKey": "2026-12-20-patriots-spillane-fine-appeal",
+        "team": "patriots",
+        "label": "징계 · 이의신청 일정",
+        "title": "Spillane, Week 13 벌금 이의신청 예고…새 출장정지 아니다",
+        "summary": "ESPN의 12월 20일 보도에서 Robert Spillane은 Bills의 Kincaid를 향한 Week 13 태클에 부과된 17,911달러 벌금의 이의신청 심리가 미국 화요일로 예정됐다고 밝혔다.",
+        "commentary": "사유는 무방비 리시버에 대한 접촉이며 해당 플레이에는 현장 반칙 깃발이 나오지 않았다. 선수는 어깨와 허용 부위를 사용했다고 설명했다. 선수의 입장과 리그의 판단은 구분해야 한다.",
+        "watch": "미국 12월 22일 예정 절차의 결과가 공개되는지 보자. 이미 벌금이 취소됐거나 Chiefs전 출장정지가 생겼다는 의미는 아니다.",
+        "takeaway": "현장 판정과 사후 벌금은 다른 절차다. 지금 확인된 변화는 이의신청 일정이지 취소 결정이 아니다.",
+        "sources": [
+          {
+            "label": "www.espn.com",
+            "url": "https://www.espn.com/nfl/story/_/id/50820408/new-england-patriots-notebook-qb-morton-patrick-mahomes"
+          }
+        ]
+      }
+    ],
+    "leagueWide": [
+      {
+        "id": "2026-week15-bengals-panthers-result",
+        "eventKey": "2026-week15-bengals-panthers-result",
+        "team": "Panthers",
+        "label": "경기 결과 · 지구 우승",
+        "title": "Panthers 45-20, NFC South 2연패…Young 340야드·4TD",
+        "summary": "한국 12월 21일 Carolina가 Cincinnati를 45-20으로 꺾었다. Tampa Bay의 패배까지 겹쳐 8승 6패로 NFC South 우승을 확정했다. Bryce Young은 31회 중 23회 성공, 340야드·4TD·0INT를 기록했다.",
+        "commentary": "McMillan은 5캐치·171야드·2TD, Hubbard는 19캐리·100야드·2TD를 보탰다. 팀 총공격은 500야드였다. 지난주 52점에 이어 45점으로, NFL Research는 구단 최초 연속 45점 이상 경기라고 설명했다. 두 경기 폭발력과 시즌 전체의 안정성은 별도로 평가해야 한다.",
+        "watch": "홈 와일드카드 경기를 확보했다. 다음 Pittsburgh전에서는 큰 패스뿐 아니라 3rd down에서 공격권을 이어갈 수 있는지도 보자.",
+        "takeaway": "지구 우승은 확정이다. 패스와 러닝이 함께 폭발한 공격을 더 강한 상대에게도 이어갈지가 다음 질문이다.",
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/panthers-clinch-nfc-south-win-bengals-buccaneers-loss"
+          },
+          {
+            "label": "static.www.nfl.com",
+            "url": "https://static.www.nfl.com/image/upload/v1797841522/gamecenter/ac6046a8-4feb-11f1-abca-2c54536568a9.pdf"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
+          }
+        ],
+        "why": "한국 12월 21일 Carolina가 Cincinnati를 45-20으로 꺾었다. Tampa Bay의 패배까지 겹쳐 8승 6패로 NFC South 우승을 확정했다. Bryce Young은 31회 중 23회 성공, 340야드·4TD·0INT를 기록했다. McMillan은 5캐치·171야드·2TD, Hubbard는 19캐리·100야드·2TD를 보탰다. 팀 총공격은 500야드였다. 지난주 52점에 이어 45점으로, NFL Research는 구단 최초 연속 45점 이상 경기라고 설명했다. 두 경기 폭발력과 시즌 전체의 안정성은 별도로 평가해야 한다. 홈 와일드카드 경기를 확보했다. 다음 Pittsburgh전에서는 큰 패스뿐 아니라 3rd down에서 공격권을 이어갈 수 있는지도 보자.",
+        "url": "https://www.nfl.com/news/panthers-clinch-nfc-south-win-bengals-buccaneers-loss"
+      },
+      {
+        "id": "2026-week15-jaguars-texans-result",
+        "eventKey": "2026-week15-jaguars-texans-result",
+        "team": "Jaguars",
+        "label": "경기 결과 · 지구 우승",
+        "title": "Jaguars 16-10, Lawrence 없이 AFC South 우승…수비가 끝냈다",
+        "summary": "Jacksonville이 Houston을 16-10으로 꺾고 10승 4패, AFC South 2연패를 확정했다. 뇌진탕 프로토콜의 Lawrence 대신 선발로 나선 Ewers는 23회 중 11회 성공, 80야드·0TD·1INT였다.",
+        "commentary": "승리를 백업 QB의 대활약으로 읽으면 핵심을 놓친다. Jaguars는 44차례 러닝으로 161야드를 얻었고 Texans의 3rd down을 13회 중 1회 성공으로 막았다. Stroud의 두 인터셉션과 잃은 펌블 하나가 짧은 필드와 마지막 수비 기회를 만들었다.",
+        "watch": "남은 정규시즌은 시드 경쟁과 Lawrence의 회복을 함께 봐야 한다. 구단의 연속 지구 우승은 1998~1999년 AFC Central 이후 처음이고, AFC South에서는 최초다.",
+        "takeaway": "공격의 폭발력보다 러닝 물량과 수비의 공 탈취가 우승을 확정한 경기다.",
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/jaguars-clinch-afc-south-win-texans"
+          },
+          {
+            "label": "static.www.nfl.com",
+            "url": "https://static.www.nfl.com/image/upload/v1797841523/gamecenter/ac604e37-4feb-11f1-abca-2c54536568a9.pdf"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
+          }
+        ],
+        "why": "Jacksonville이 Houston을 16-10으로 꺾고 10승 4패, AFC South 2연패를 확정했다. 뇌진탕 프로토콜의 Lawrence 대신 선발로 나선 Ewers는 23회 중 11회 성공, 80야드·0TD·1INT였다. 승리를 백업 QB의 대활약으로 읽으면 핵심을 놓친다. Jaguars는 44차례 러닝으로 161야드를 얻었고 Texans의 3rd down을 13회 중 1회 성공으로 막았다. Stroud의 두 인터셉션과 잃은 펌블 하나가 짧은 필드와 마지막 수비 기회를 만들었다. 남은 정규시즌은 시드 경쟁과 Lawrence의 회복을 함께 봐야 한다. 구단의 연속 지구 우승은 1998~1999년 AFC Central 이후 처음이고, AFC South에서는 최초다.",
+        "url": "https://www.nfl.com/news/jaguars-clinch-afc-south-win-texans"
+      },
+      {
+        "id": "2026-week15-lions-vikings-result",
+        "eventKey": "2026-week15-lions-vikings-result",
+        "team": "Lions",
+        "label": "경기 결과 · NFC North",
+        "title": "Lions 27-24, 7색과 픽식으로 Vikings 제압…Gibbs 133야드",
+        "summary": "Detroit가 Minnesota를 27-24로 꺾고 11승 3패가 됐다. Gibbs는 26캐리·133야드·2TD로 복귀했고, 수비는 Cousins에게 7색과 2INT를 기록했다. Reed의 4쿼터 32야드 인터셉션 리턴 TD가 동점을 깼다.",
+        "commentary": "Cousins의 262패싱야드·3TD만 보면 놓치는 비용이 있다. 색으로 60야드를 잃었고, 종료 33초 전 Cisco의 인터셉션이 마지막 공격을 끊었다. Goff는 167야드·0TD였지만 턴오버 없이 버텼다. Bears와 승패가 같아졌지만 맞대결 우위는 Chicago에 있다.",
+        "watch": "St. Brown은 갈비뼈 부상으로 경기를 마치지 못했다. Campbell은 장기 부상을 예상하지 않는다고 했으나 미국 월요일 추가 평가가 남았다. Green Bay가 이겼으므로 Detroit의 플레이오프 진출이 이날 확정된 것은 아니다.",
+        "takeaway": "패싱 TD 수보다 색 손실·공 탈취·러닝 지원이 승부를 설명한다. Detroit는 지구 경쟁에 남았지만 진출 확정은 아니다.",
+        "sources": [
+          {
+            "label": "static.www.nfl.com",
+            "url": "https://static.www.nfl.com/image/upload/v1797841525/gamecenter/ac7f6703-4feb-11f1-abca-2c54536568a9.pdf"
+          },
+          {
+            "label": "www.espn.com",
+            "url": "https://www.espn.com/nfl/story/_/id/50810794/lions-beat-vikings-nfc-north-showdown-jahmyr-gibbs-pass-rush"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-15-2026-nfl-season"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/notable-injuries-news-sunday-week-15-games-2026"
+          }
+        ],
+        "why": "Detroit가 Minnesota를 27-24로 꺾고 11승 3패가 됐다. Gibbs는 26캐리·133야드·2TD로 복귀했고, 수비는 Cousins에게 7색과 2INT를 기록했다. Reed의 4쿼터 32야드 인터셉션 리턴 TD가 동점을 깼다. Cousins의 262패싱야드·3TD만 보면 놓치는 비용이 있다. 색으로 60야드를 잃었고, 종료 33초 전 Cisco의 인터셉션이 마지막 공격을 끊었다. Goff는 167야드·0TD였지만 턴오버 없이 버텼다. Bears와 승패가 같아졌지만 맞대결 우위는 Chicago에 있다. St. Brown은 갈비뼈 부상으로 경기를 마치지 못했다. Campbell은 장기 부상을 예상하지 않는다고 했으나 미국 월요일 추가 평가가 남았다. Green Bay가 이겼으므로 Detroit의 플레이오프 진출이 이날 확정된 것은 아니다.",
+        "url": "https://static.www.nfl.com/image/upload/v1797841525/gamecenter/ac7f6703-4feb-11f1-abca-2c54536568a9.pdf"
+      },
+      {
+        "id": "2026-week15-broncos-raiders-result",
+        "eventKey": "2026-week15-broncos-raiders-result",
+        "team": "Broncos",
+        "label": "경기 결과 · 기록",
+        "title": "Broncos 31-30 역전승…Nix 시즌 8번째 결승 드라이브",
+        "summary": "Denver가 Las Vegas를 31-30으로 꺾고 11승 3패가 됐다. Nix는 42회 중 30회 성공, 326야드·3TD·2INT였다. 막판 9플레이·86야드 공격을 Franklin에게 보내는 TD 패스로 마무리했다.",
+        "commentary": "NFL Research는 Nix의 시즌 8번째 결승 드라이브를 1950년 이후 단일시즌 공동 최다로 집계했다. 다만 접전 승리 능력과 수비 안정성은 다른 문제다. Raiders는 총 382야드를 얻었고 Mendoza는 56야드 러싱 TD도 기록했다.",
+        "watch": "내일 Chiefs–Patriots에서 New England가 지거나 비기면 Denver의 플레이오프 진출이 확정된다. 다음 Bills전은 한국 12월 26일 06시 30분이다.",
+        "takeaway": "또 한 번 뒤집었지만 수비의 큰 플레이 허용은 남았다. 진출 확정 여부는 내일 Patriots 결과까지 기다린다.",
+        "sources": [
+          {
+            "label": "static.www.nfl.com",
+            "url": "https://static.www.nfl.com/image/upload/v1797841523/gamecenter/ac7f60fe-4feb-11f1-abca-2c54536568a9.pdf"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-15-2026-nfl-season"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "why": "Denver가 Las Vegas를 31-30으로 꺾고 11승 3패가 됐다. Nix는 42회 중 30회 성공, 326야드·3TD·2INT였다. 막판 9플레이·86야드 공격을 Franklin에게 보내는 TD 패스로 마무리했다. NFL Research는 Nix의 시즌 8번째 결승 드라이브를 1950년 이후 단일시즌 공동 최다로 집계했다. 다만 접전 승리 능력과 수비 안정성은 다른 문제다. Raiders는 총 382야드를 얻었고 Mendoza는 56야드 러싱 TD도 기록했다. 내일 Chiefs–Patriots에서 New England가 지거나 비기면 Denver의 플레이오프 진출이 확정된다. 다음 Bills전은 한국 12월 26일 06시 30분이다.",
+        "url": "https://static.www.nfl.com/image/upload/v1797841523/gamecenter/ac7f60fe-4feb-11f1-abca-2c54536568a9.pdf"
+      },
+      {
+        "id": "2026-week15-cowboys-rams-result",
+        "eventKey": "2026-week15-cowboys-rams-result",
+        "team": "Rams",
+        "label": "경기 결과 · 탈락",
+        "title": "Rams 30-23, Cowboys 탈락…Corum 149야드와 Garrett의 공 탈취",
+        "summary": "Los Angeles가 Dallas를 30-23으로 꺾고 8승 6패가 됐다. Corum은 러싱 149야드·1TD를 기록했고 Rams의 팀 러싱은 191야드였다. Dallas는 5승 9패로 플레이오프 경쟁에서 탈락했다.",
+        "commentary": "Garrett의 스트립색 뒤 Rams가 공격 흐름을 잡았다. 총 퍼스트다운은 32-18, 점유 시간은 36분 55초 대 23분 5초로 Rams가 앞섰다. Dallas의 Pickens는 주중 팀 기준을 충족하지 못했다는 감독 결정으로 첫 시리즈를 벤치에서 시작했으며 구체적 사유는 공개되지 않았다.",
+        "watch": "Rams는 다음 Seattle전이 중요하다. Cowboys에서는 탈락 이후 남은 경기 운영과 팀 규율을 보되, 이번 벤치를 리그 출장정지로 혼동하지 말자.",
+        "takeaway": "Rams는 러닝과 공 탈취로 생존했고 Dallas는 탈락했다. Pickens의 처분은 팀 내부 첫 시리즈 벤치였다.",
+        "sources": [
+          {
+            "label": "static.www.nfl.com",
+            "url": "https://static.www.nfl.com/image/upload/v1797841524/gamecenter/ac7f5336-4feb-11f1-abca-2c54536568a9.pdf"
+          },
+          {
+            "label": "www.espn.com",
+            "url": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
+          }
+        ],
+        "why": "Los Angeles가 Dallas를 30-23으로 꺾고 8승 6패가 됐다. Corum은 러싱 149야드·1TD를 기록했고 Rams의 팀 러싱은 191야드였다. Dallas는 5승 9패로 플레이오프 경쟁에서 탈락했다. Garrett의 스트립색 뒤 Rams가 공격 흐름을 잡았다. 총 퍼스트다운은 32-18, 점유 시간은 36분 55초 대 23분 5초로 Rams가 앞섰다. Dallas의 Pickens는 주중 팀 기준을 충족하지 못했다는 감독 결정으로 첫 시리즈를 벤치에서 시작했으며 구체적 사유는 공개되지 않았다. Rams는 다음 Seattle전이 중요하다. Cowboys에서는 탈락 이후 남은 경기 운영과 팀 규율을 보되, 이번 벤치를 리그 출장정지로 혼동하지 말자.",
+        "url": "https://static.www.nfl.com/image/upload/v1797841524/gamecenter/ac7f5336-4feb-11f1-abca-2c54536568a9.pdf"
+      },
+      {
+        "id": "2026-week15-browns-giants-result",
+        "eventKey": "2026-week15-browns-giants-result",
+        "team": "Giants",
+        "label": "경기 결과 · NFC East",
+        "title": "Giants 21-13 역전승…0-10에서 러닝으로 경기 방향을 바꿨다",
+        "summary": "New York이 Cleveland를 21-13으로 꺾고 8승 5패 1무가 됐다. 전반 0-10에서 후반 21점을 연속으로 올렸다. Skattebo는 117러싱야드와 TD를 기록했다.",
+        "commentary": "Giants의 후반 첫 공격은 14플레이 중 12번이 러닝이었다. 반면 Browns는 Sanders의 펌블과 두 인터셉션으로 기회를 잃었다. 최종 총야드는 Cleveland가 291-289로 조금 앞섰지만, 야드 총량이 득점 기회의 보존을 설명해 주지는 않는다.",
+        "watch": "Washington도 패하면서 NFC East 격차가 벌어졌다. 다음 Detroit전에서는 느린 출발을 되풀이하지 않고 공격권을 지킬 수 있는지 보자.",
+        "takeaway": "야드에서는 밀리지 않은 Browns가 공을 잃었고, Giants는 후반 러닝으로 경기를 뒤집었다.",
+        "sources": [
+          {
+            "label": "static.www.nfl.com",
+            "url": "https://static.www.nfl.com/image/upload/v1797841520/gamecenter/ac6051b9-4feb-11f1-abca-2c54536568a9.pdf"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
+          }
+        ],
+        "why": "New York이 Cleveland를 21-13으로 꺾고 8승 5패 1무가 됐다. 전반 0-10에서 후반 21점을 연속으로 올렸다. Skattebo는 117러싱야드와 TD를 기록했다. Giants의 후반 첫 공격은 14플레이 중 12번이 러닝이었다. 반면 Browns는 Sanders의 펌블과 두 인터셉션으로 기회를 잃었다. 최종 총야드는 Cleveland가 291-289로 조금 앞섰지만, 야드 총량이 득점 기회의 보존을 설명해 주지는 않는다. Washington도 패하면서 NFC East 격차가 벌어졌다. 다음 Detroit전에서는 느린 출발을 되풀이하지 않고 공격권을 지킬 수 있는지 보자.",
+        "url": "https://static.www.nfl.com/image/upload/v1797841520/gamecenter/ac6051b9-4feb-11f1-abca-2c54536568a9.pdf"
+      },
+      {
+        "id": "2026-week15-ravens-steelers-result",
+        "eventKey": "2026-week15-ravens-steelers-result",
+        "team": "Steelers",
+        "label": "경기 결과 · 팀 내부 반응",
+        "title": "Ravens–Steelers 13-13…23년 연속 비패배 시즌에도 웃지 못했다",
+        "summary": "Baltimore와 Pittsburgh가 연장 끝에 13-13으로 비겼다. Steelers는 8승 5패 1무로 23시즌 연속 정규시즌 승률 5할 이상을 확보했다. Ravens는 4승 9패 1무가 됐다.",
+        "commentary": "기록과 경기 내용은 달랐다. Baltimore는 3rd down 13회 모두 실패했고 Pittsburgh도 18회 중 4회만 성공했다. Warren은 경기 뒤 게임 계획과 문화를 문제로 지목했고 McCarthy는 막판 운영이 지나치게 보수적이었다고 인정했다. 선수의 비판은 확인됐지만 감독 교체 발표는 아니다.",
+        "watch": "다음 Panthers전에서 첫 다운 러닝과 긴 패싱다운의 빈도를 보자. Watt의 3색을 득점으로 연결하지 못한 공격이 실제로 바뀌는지가 핵심이다.",
+        "takeaway": "장기 기록은 이어졌지만 공격 운영의 답은 나오지 않았다. 내부 비판과 실제 변화는 구분해서 지켜보자.",
+        "sources": [
+          {
+            "label": "static.www.nfl.com",
+            "url": "https://static.www.nfl.com/image/upload/v1797841522/gamecenter/ac60550d-4feb-11f1-abca-2c54536568a9.pdf"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/steelers-tie-with-ravens-extends-nfl-record-streak-to-23-straight-non-losing-seasons"
+          },
+          {
+            "label": "www.espn.com",
+            "url": "https://www.espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture"
+          }
+        ],
+        "why": "Baltimore와 Pittsburgh가 연장 끝에 13-13으로 비겼다. Steelers는 8승 5패 1무로 23시즌 연속 정규시즌 승률 5할 이상을 확보했다. Ravens는 4승 9패 1무가 됐다. 기록과 경기 내용은 달랐다. Baltimore는 3rd down 13회 모두 실패했고 Pittsburgh도 18회 중 4회만 성공했다. Warren은 경기 뒤 게임 계획과 문화를 문제로 지목했고 McCarthy는 막판 운영이 지나치게 보수적이었다고 인정했다. 선수의 비판은 확인됐지만 감독 교체 발표는 아니다. 다음 Panthers전에서 첫 다운 러닝과 긴 패싱다운의 빈도를 보자. Watt의 3색을 득점으로 연결하지 못한 공격이 실제로 바뀌는지가 핵심이다.",
+        "url": "https://static.www.nfl.com/image/upload/v1797841522/gamecenter/ac60550d-4feb-11f1-abca-2c54536568a9.pdf"
+      },
+      {
+        "id": "2026-week15-saints-buccaneers-result",
+        "eventKey": "2026-week15-saints-buccaneers-result",
+        "team": "Saints",
+        "label": "경기 결과 · 공 탈취",
+        "title": "Saints 32-20 역전…Young의 INT·스트립색, Buccaneers는 탈락",
+        "summary": "New Orleans가 Tampa Bay를 32-20으로 꺾고 5연패를 끝냈다. 6-17에서 뒤집었고, 턴오버 싸움은 5-1이었다. Estime의 46야드 러닝 TD와 Olave의 65야드 리시빙 TD가 반격을 이끌었다.",
+        "commentary": "Young은 패스를 가로채 38야드를 전진해 상대 2야드 지점까지 갔고, 4쿼터에는 Mayfield의 공을 빼앗는 색과 펌블 회수까지 만들었다. Tampa Bay는 5승 9패로 플레이오프 경쟁에서 탈락했다.",
+        "watch": "Young의 장면에서는 패스러셔가 QB만 쫓는지, 빠져나오는 러닝백을 맡는지 보자. 자세한 원리는 오늘 전술 교실에서 연결한다.",
+        "takeaway": "긴 득점 플레이와 수비의 공 탈취가 함께 승부를 뒤집었다. Young의 인터셉션 자체가 TD였던 것은 아니다.",
+        "sources": [
+          {
+            "label": "static.www.nfl.com",
+            "url": "https://static.www.nfl.com/image/upload/v1797841524/gamecenter/ac60584b-4feb-11f1-abca-2c54536568a9.pdf"
+          },
+          {
+            "label": "www.neworleanssaints.com",
+            "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-game-recap"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/panthers-clinch-nfc-south-win-bengals-buccaneers-loss"
+          }
+        ],
+        "why": "New Orleans가 Tampa Bay를 32-20으로 꺾고 5연패를 끝냈다. 6-17에서 뒤집었고, 턴오버 싸움은 5-1이었다. Estime의 46야드 러닝 TD와 Olave의 65야드 리시빙 TD가 반격을 이끌었다. Young은 패스를 가로채 38야드를 전진해 상대 2야드 지점까지 갔고, 4쿼터에는 Mayfield의 공을 빼앗는 색과 펌블 회수까지 만들었다. Tampa Bay는 5승 9패로 플레이오프 경쟁에서 탈락했다. Young의 장면에서는 패스러셔가 QB만 쫓는지, 빠져나오는 러닝백을 맡는지 보자. 자세한 원리는 오늘 전술 교실에서 연결한다.",
+        "url": "https://static.www.nfl.com/image/upload/v1797841524/gamecenter/ac60584b-4feb-11f1-abca-2c54536568a9.pdf"
+      },
+      {
+        "id": "2026-week15-falcons-commanders-result",
+        "eventKey": "2026-week15-falcons-commanders-result",
+        "team": "Falcons",
+        "label": "경기 결과 · 마일스톤",
+        "title": "Falcons 22-21, 25초 남기고 역전…Diggs 1,000캐치의 날은 패배",
+        "summary": "Atlanta가 Washington을 22-21로 꺾었다. 종료 25초 전 Dalton–Branch의 29야드 TD 뒤 Blair에게 보낸 2점 패스가 결승점이었다. Dalton은 309야드·3TD·1INT를 기록했다.",
+        "commentary": "Washington의 Diggs는 전반 네 번째 캐치로 통산 1,000리셉션을 채워 NFL 역대 19번째로 이 기록에 도달했다. 개인 기록과 팀 결과는 갈렸다. Atlanta는 London의 뇌진탕, Bijan Robinson의 무릎 부상에도 끝까지 공격을 이어갔다.",
+        "watch": "Stefanski는 Robinson이 무릎끼리 부딪혔고 예방 차원에서 복귀시키지 않았다고 설명했다. 출전 가능 날짜는 다음 보고서가 필요하다. Washington은 Giants 추격에 큰 손실을 입었다.",
+        "takeaway": "Atlanta의 마지막 TD는 동점 준비가 아니라 2점 전환을 통한 역전으로 이어졌다. Diggs의 대기록도 함께 남았다.",
+        "sources": [
+          {
+            "label": "static.www.nfl.com",
+            "url": "https://static.www.nfl.com/image/upload/v1797841520/gamecenter/ac605e66-4feb-11f1-abca-2c54536568a9.pdf"
+          },
+          {
+            "label": "www.cbssports.com",
+            "url": "https://www.cbssports.com/nfl/news/commanders-stefon-diggs-reaches-historic-milestone-career-receptions"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/notable-injuries-news-sunday-week-15-games-2026"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
+          }
+        ],
+        "why": "Atlanta가 Washington을 22-21로 꺾었다. 종료 25초 전 Dalton–Branch의 29야드 TD 뒤 Blair에게 보낸 2점 패스가 결승점이었다. Dalton은 309야드·3TD·1INT를 기록했다. Washington의 Diggs는 전반 네 번째 캐치로 통산 1,000리셉션을 채워 NFL 역대 19번째로 이 기록에 도달했다. 개인 기록과 팀 결과는 갈렸다. Atlanta는 London의 뇌진탕, Bijan Robinson의 무릎 부상에도 끝까지 공격을 이어갔다. Stefanski는 Robinson이 무릎끼리 부딪혔고 예방 차원에서 복귀시키지 않았다고 설명했다. 출전 가능 날짜는 다음 보고서가 필요하다. Washington은 Giants 추격에 큰 손실을 입었다.",
+        "url": "https://static.www.nfl.com/image/upload/v1797841520/gamecenter/ac605e66-4feb-11f1-abca-2c54536568a9.pdf"
+      },
+      {
+        "id": "2026-week15-dolphins-packers-result",
+        "eventKey": "2026-week15-dolphins-packers-result",
+        "team": "Packers",
+        "label": "경기 결과 · 와일드카드",
+        "title": "Packers 28-7, 긴 공격으로 반등…Willis 복귀전은 161야드에 묶였다",
+        "summary": "Green Bay가 Miami를 28-7로 꺾고 8승 6패가 됐다. Love는 패싱 215야드·2TD에 러싱 47야드·1TD를 보탰다. 팀 러싱은 시즌 최다 163야드, 점유 시간은 38분 7초였다.",
+        "commentary": "네 번의 TD 공격이 모두 5분 이상 이어졌다. 한 방 패스보다 짧은 연결과 러닝이 수비의 휴식까지 만들었다. Miami는 Willis가 돌아왔지만 팀 총공격이 161야드에 그쳤다. 부상 복귀 한 경기만으로 장기적인 기량을 단정할 수는 없다.",
+        "watch": "다음은 한국 12월 26일 03시 Bears 원정이다. 약한 상대를 상대로 찾은 공격 리듬이 지구 라이벌에게도 통하는지 보자.",
+        "takeaway": "Green Bay는 와일드카드 추격을 이어갔다. 이번에는 긴 득점 드라이브가 승리 방식이었다.",
+        "sources": [
+          {
+            "label": "static.www.nfl.com",
+            "url": "https://static.www.nfl.com/image/upload/v1797841520/gamecenter/ac604a6e-4feb-11f1-abca-2c54536568a9.pdf"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "why": "Green Bay가 Miami를 28-7로 꺾고 8승 6패가 됐다. Love는 패싱 215야드·2TD에 러싱 47야드·1TD를 보탰다. 팀 러싱은 시즌 최다 163야드, 점유 시간은 38분 7초였다. 네 번의 TD 공격이 모두 5분 이상 이어졌다. 한 방 패스보다 짧은 연결과 러닝이 수비의 휴식까지 만들었다. Miami는 Willis가 돌아왔지만 팀 총공격이 161야드에 그쳤다. 부상 복귀 한 경기만으로 장기적인 기량을 단정할 수는 없다. 다음은 한국 12월 26일 03시 Bears 원정이다. 약한 상대를 상대로 찾은 공격 리듬이 지구 라이벌에게도 통하는지 보자.",
+        "url": "https://static.www.nfl.com/image/upload/v1797841520/gamecenter/ac604a6e-4feb-11f1-abca-2c54536568a9.pdf"
+      },
+      {
+        "id": "2026-week15-jets-cardinals-result",
+        "eventKey": "2026-week15-jets-cardinals-result",
+        "team": "Jets",
+        "label": "경기 결과 · 신기록",
+        "title": "Jets 35-14…McBride는 TE 최초 3년 연속 100캐치",
+        "summary": "Jets가 Cardinals를 35-14로 이겼다. Geno Smith는 23회 중 18회 성공, 261야드·2TD·1INT였다. Arizona의 McBride는 이 경기에서 타이트엔드 최초로 3시즌 연속 100리셉션을 달성했다.",
+        "commentary": "Jets는 27-0까지 앞섰고 Arizona의 초반 아홉 공격을 무득점으로 막았다. Slovis가 복부 부상으로 이탈한 뒤 Beck이 들어왔다. McBride의 기록은 세 시즌의 누적 생산량이며, 한 경기의 팀 공격 성공과는 다른 평가다.",
+        "watch": "Arizona의 다음 선발 QB 결정과 McBride의 표적 비중을 보자. Smith가 잠시 빠졌을 때 Klubnik이 첫 NFL 패싱 TD를 기록한 점도 Jets의 선수 평가에 남는다.",
+        "takeaway": "경기 승자는 Jets였고 역사적 기록은 McBride에게 남았다. 팀 성적과 개인 생산량을 함께 읽을 경기다.",
+        "sources": [
+          {
+            "label": "static.www.nfl.com",
+            "url": "https://static.www.nfl.com/image/upload/v1797841523/gamecenter/ac60617b-4feb-11f1-abca-2c54536568a9.pdf"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/notable-injuries-news-sunday-week-15-games-2026"
+          }
+        ],
+        "why": "Jets가 Cardinals를 35-14로 이겼다. Geno Smith는 23회 중 18회 성공, 261야드·2TD·1INT였다. Arizona의 McBride는 이 경기에서 타이트엔드 최초로 3시즌 연속 100리셉션을 달성했다. Jets는 27-0까지 앞섰고 Arizona의 초반 아홉 공격을 무득점으로 막았다. Slovis가 복부 부상으로 이탈한 뒤 Beck이 들어왔다. McBride의 기록은 세 시즌의 누적 생산량이며, 한 경기의 팀 공격 성공과는 다른 평가다. Arizona의 다음 선발 QB 결정과 McBride의 표적 비중을 보자. Smith가 잠시 빠졌을 때 Klubnik이 첫 NFL 패싱 TD를 기록한 점도 Jets의 선수 평가에 남는다.",
+        "url": "https://static.www.nfl.com/image/upload/v1797841523/gamecenter/ac60617b-4feb-11f1-abca-2c54536568a9.pdf"
+      },
+      {
+        "id": "2026-week15-colts-titans-result",
+        "eventKey": "2026-week15-colts-titans-result",
+        "team": "Titans",
+        "label": "경기 결과 · 성장",
+        "title": "Titans 20-14…전반 20-0 뒤 무득점, 그래도 마지막 수비는 버텼다",
+        "summary": "Tennessee가 Indianapolis를 20-14로 꺾고 3승 11패가 됐다. Ward는 249패싱야드·2TD, Pollard는 25캐리·143야드를 기록했다. Titans는 전반 20점을 얻은 뒤 후반에는 득점하지 못했다.",
+        "commentary": "Colts는 McGowan의 57야드 러닝 TD 등으로 따라붙었지만 뒤집지 못했다. Titans는 Taylor를 11캐리·16야드로 묶었다. 좋은 출발과 후반 공격 정체가 공존한 경기이므로 승리만으로 공격 문제가 해결됐다고 보기는 어렵다.",
+        "watch": "Tate는 발목 부상으로 이탈했다. 다음 경기에서는 리시버 가용성과 전반 이후에도 공격권을 유지하는 능력을 함께 살피자.",
+        "takeaway": "Ward와 Pollard의 생산량은 호재지만, 큰 리드를 지킬 때 공격이 멈춘 문제는 다음 숙제다.",
+        "sources": [
+          {
+            "label": "static.www.nfl.com",
+            "url": "https://static.www.nfl.com/image/upload/v1797841522/gamecenter/ac605b63-4feb-11f1-abca-2c54536568a9.pdf"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/notable-injuries-news-sunday-week-15-games-2026"
+          }
+        ],
+        "why": "Tennessee가 Indianapolis를 20-14로 꺾고 3승 11패가 됐다. Ward는 249패싱야드·2TD, Pollard는 25캐리·143야드를 기록했다. Titans는 전반 20점을 얻은 뒤 후반에는 득점하지 못했다. Colts는 McGowan의 57야드 러닝 TD 등으로 따라붙었지만 뒤집지 못했다. Titans는 Taylor를 11캐리·16야드로 묶었다. 좋은 출발과 후반 공격 정체가 공존한 경기이므로 승리만으로 공격 문제가 해결됐다고 보기는 어렵다. Tate는 발목 부상으로 이탈했다. 다음 경기에서는 리시버 가용성과 전반 이후에도 공격권을 유지하는 능력을 함께 살피자.",
+        "url": "https://static.www.nfl.com/image/upload/v1797841522/gamecenter/ac605b63-4feb-11f1-abca-2c54536568a9.pdf"
+      },
+      {
+        "id": "2026-12-20-bears-gardner-johnson-return",
+        "eventKey": "2026-12-20-bears-gardner-johnson-return",
+        "team": "Bears",
+        "label": "로스터 · 취재 보도",
+        "title": "Bears, Gardner-Johnson 복귀 추진…Packers전 앞둔 세컨더리 보강",
+        "summary": "미국 12월 20일 CBS는 Bears가 C.J. Gardner-Johnson과 재결합하며 신체검사 절차가 남았다고 보도했다. 선수도 SNS에서 복귀를 알렸고 Ben Johnson 감독은 그가 구단 시설에 있다고 확인했다.",
+        "commentary": "Bills전에서 Gordon의 햄스트링, Thieneman의 뇌진탕, Hicks의 발가락 부상이 겹쳤다. 즉시 보강할 필요가 커졌지만 계약 절차와 실제 경기 출전은 같은 단계가 아니다.",
+        "watch": "한국 12월 26일 03시 Packers전까지 실제 거래 등록과 출전 명단을 확인하자. 베테랑 합류만으로 커버리지 문제가 해결된다고 단정하지 않는다.",
+        "takeaway": "부상으로 얇아진 세컨더리의 보강이다. 복귀 의사와 취재 보도는 확인됐지만 경기 출전은 별도다.",
+        "sources": [
+          {
+            "label": "www.cbssports.com",
+            "url": "https://www.cbssports.com/nfl/news/bears-to-sign-veteran-defensive-back-c-j-gardner-johnson"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/notable-injuries-news-sunday-week-15-games-2026"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "why": "미국 12월 20일 CBS는 Bears가 C.J. Gardner-Johnson과 재결합하며 신체검사 절차가 남았다고 보도했다. 선수도 SNS에서 복귀를 알렸고 Ben Johnson 감독은 그가 구단 시설에 있다고 확인했다. Bills전에서 Gordon의 햄스트링, Thieneman의 뇌진탕, Hicks의 발가락 부상이 겹쳤다. 즉시 보강할 필요가 커졌지만 계약 절차와 실제 경기 출전은 같은 단계가 아니다. 한국 12월 26일 03시 Packers전까지 실제 거래 등록과 출전 명단을 확인하자. 베테랑 합류만으로 커버리지 문제가 해결된다고 단정하지 않는다.",
+        "url": "https://www.cbssports.com/nfl/news/bears-to-sign-veteran-defensive-back-c-j-gardner-johnson"
+      },
+      {
+        "id": "2026-week15-seahawks-eagles-result",
+        "eventKey": "2026-week15-seahawks-eagles-result",
+        "team": "Eagles",
+        "label": "부상 · 후속 보도",
+        "title": "Milton, 하이 앵클 스프레인 보도…McKee가 다음 선발 후보",
+        "summary": "미국 12월 20일 NFL Network와 ESPN의 취재 보도에 따르면 Milton은 하이 앵클 스프레인으로 남은 세 경기 결장 가능성이 크다. MRI 결과가 전해졌고 Texans전에는 McKee가 선발로 나설 전망이다.",
+        "commentary": "전날 전한 Seahawks전 이탈에서 구체적 부상과 잔여 시즌 전망으로 바뀐 후속이다. 아직 잔여 경기 결장을 구단의 최종 확정 발표로 표현할 단계는 아니다. 이미 탈락한 Eagles에는 남은 QB 평가와 회복 계획이 중요해졌다.",
+        "watch": "Texans전은 한국 12월 25일 10시 15분이다. 짧은 준비 기간 안에 구단이 발표하는 실제 선발과 로스터 처리를 보자.",
+        "takeaway": "단순한 경기 중 이탈보다 심각한 전망이 나왔다. 다만 시즌 종료 확정이 아니라 취재진의 결장 예상이다.",
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/eagles-qb-joe-milton-high-ankle-sprain-out-2026-season-tanner-mckee"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "why": "미국 12월 20일 NFL Network와 ESPN의 취재 보도에 따르면 Milton은 하이 앵클 스프레인으로 남은 세 경기 결장 가능성이 크다. MRI 결과가 전해졌고 Texans전에는 McKee가 선발로 나설 전망이다. 전날 전한 Seahawks전 이탈에서 구체적 부상과 잔여 시즌 전망으로 바뀐 후속이다. 아직 잔여 경기 결장을 구단의 최종 확정 발표로 표현할 단계는 아니다. 이미 탈락한 Eagles에는 남은 QB 평가와 회복 계획이 중요해졌다. Texans전은 한국 12월 25일 10시 15분이다. 짧은 준비 기간 안에 구단이 발표하는 실제 선발과 로스터 처리를 보자.",
+        "url": "https://www.nfl.com/news/eagles-qb-joe-milton-high-ankle-sprain-out-2026-season-tanner-mckee",
+        "changeSummary": "MRI 후 하이 앵클 스프레인과 잔여 세 경기 결장 가능성이 새로 보도됐다.",
+        "changeEvidence": {
+          "url": "https://www.nfl.com/news/eagles-qb-joe-milton-high-ankle-sprain-out-2026-season-tanner-mckee",
+          "before": "Milton이 4쿼터 왼쪽 발목 부상으로 이탈했고",
+          "after": "하이 앵클 스프레인으로 남은 세 경기 결장 가능성이 크다",
+          "quote": "Milton은 하이 앵클 스프레인으로 남은 세 경기 결장 가능성이 크다.",
+          "originalQuote": "An MRI showed that the quarterback sustained a high ankle sprain in the Philadelphia Eagles'\n25-17 loss\nto the Seattle Seahawks on Saturday, which will likely knock him out for the final three games of the regular season, NFL Network's Ian Rapoport and ESPN's Adam Schefter reported Sunday.",
+          "translated": true,
+          "quoteLanguage": "ko",
+          "originalLanguage": "en"
+        }
+      },
+      {
+        "id": "2026-12-17-inspire-change-new-grants",
+        "eventKey": "2026-12-17-inspire-change-new-grants",
+        "team": "NFL",
+        "label": "리그 문화 · 지난주 미수록",
+        "title": "경기장 Inspire Change 로고의 배경…새 파트너 6곳에 140만 달러",
+        "summary": "NFL이 미국 12월 17일 발표한 Inspire Change 계획에는 새 비영리 파트너 6곳을 위한 총 140만 달러 지원이 포함됐다. Weeks 15·16 경기장과 방송에서 관련 활동을 소개한다.",
+        "commentary": "앞서 소개한 구단별 Changemaker 32명 시상과는 별도의 지원 발표다. 교육·취업 기회·사법 개혁·지역 위기 대응 등이 대상이며, 이번 캠페인 영상에는 49ers의 Fred Warner도 참여한다.",
+        "watch": "엔드존과 헬멧에 보이는 문구를 경기 광고만으로 넘기지 말고 어떤 지역 프로그램을 소개하는지 살펴보자. 오늘 새로 발표된 지원금은 아니다.",
+        "takeaway": "지난주 발표된 새 지원 사업이다. 경기장 로고와 구단별 시상 뒤에 서로 다른 지역사회 프로그램이 있다.",
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/inspire-change-advancing-social-justice"
+          }
+        ],
+        "why": "NFL이 미국 12월 17일 발표한 Inspire Change 계획에는 새 비영리 파트너 6곳을 위한 총 140만 달러 지원이 포함됐다. Weeks 15·16 경기장과 방송에서 관련 활동을 소개한다. 앞서 소개한 구단별 Changemaker 32명 시상과는 별도의 지원 발표다. 교육·취업 기회·사법 개혁·지역 위기 대응 등이 대상이며, 이번 캠페인 영상에는 49ers의 Fred Warner도 참여한다. 엔드존과 헬멧에 보이는 문구를 경기 광고만으로 넘기지 말고 어떤 지역 프로그램을 소개하는지 살펴보자. 오늘 새로 발표된 지원금은 아니다.",
+        "url": "https://www.nfl.com/news/inspire-change-advancing-social-justice"
+      }
+    ],
+    "tactics": [
+      {
+        "id": "2026-12-21-young-flat-tip-interception",
+        "team": "Saints",
+        "label": "전술 교실 · 선수 설명과 공식 기록",
+        "narrativeMode": "integrated",
+        "title": "QB에게 달려가지 않은 EDGE…Young이 러닝백 패스를 빼앗은 이유",
+        "concept": "플랫은 스크리미지 라인 근처의 바깥쪽 짧은 공간이다. EDGE도 플레이에 따라 그 공간의 패스 수비를 맡는다. 패스러셔라는 포지션 이름이 매번 QB를 향해 돌진한다는 뜻은 아니다.",
+        "easy": "Young은 경기 뒤 자신에게 플랫 책임이 있었고 러닝백이 그쪽으로 나왔다고 설명했다. QB를 쫓는 대신 짧은 패스 길목을 지킨 것이 공을 만질 기회로 이어졌다.",
+        "gameUse": "Saints–Buccaneers전 3쿼터 1분 05초, Tampa Bay 41야드의 1st-and-10이었다. Mayfield가 Tucker에게 던진 짧은 왼쪽 패스를 Young이 가로채 38야드를 전진했다. 공식 게임북의 리턴 종료 지점은 Tampa Bay 2야드다.",
+        "whyItWorks": "공을 받을 러닝백만 보고 던지면 그 사이를 맡은 수비수를 놓칠 수 있다. NFL 해설은 Young이 공을 쳐 올린 뒤 잡았다고 설명했고, Young 본인도 커버리지 책임을 지켰다고 말했다. 공을 건드리는 데서 끝내지 않고 직접 확보해 공격권을 바꾼 사례다.",
+        "defenseCounter": "수비는 패스가 나왔다고 담당 공간을 버리지 않는 것이 우선이다. 공격은 반대로 빠져나오는 러닝백 앞의 수비수를 확인하고, 창이 닫혀 있으면 다음 선택지나 합법적인 포기를 판단해야 한다. 이는 일반적 대응 원리이며 이 경기의 전체 콜을 재현한 것은 아니다.",
+        "source": {
+          "label": "www.neworleanssaints.com",
+          "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-postgame-quotes"
+        },
+        "sources": [
+          {
+            "label": "www.neworleanssaints.com",
+            "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-postgame-quotes"
+          },
+          {
+            "label": "static.www.nfl.com",
+            "url": "https://static.www.nfl.com/image/upload/v1797841524/gamecenter/ac60584b-4feb-11f1-abca-2c54536568a9.pdf"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
+          }
+        ],
+        "video": {
+          "title": "Saints–Buccaneers, Week 15",
+          "type": "전체 경기 하이라이트",
+          "url": "https://www.youtube.com/watch?v=J7BMtjDnn74"
+        },
+        "diagram": {
+          "kind": "pass-tip-interception",
+          "caption": "패스 길목에서 공 굴절→직접 포구를 설명하는 일반 개념도다. 실제 선수 정렬·커버리지 전체를 재현하지 않는다."
+        },
+        "breakdown": [
+          {
+            "label": "1 · 포지션보다 이번 플레이의 책임",
+            "text": "Young은 플랫을 맡았다고 설명했다. 러닝백이 짧은 바깥 공간으로 나오면 QB만 쫓지 않고 그 패스 길목을 지켜야 한다. 공격은 EDGE가 앞으로 오지 않는 순간을 읽어야 한다."
+          },
+          {
+            "label": "2 · 열린 리시버와 열린 패스 길은 다르다",
+            "text": "Tucker가 패스 표적이었어도 둘 사이의 길이 안전한 것은 아니다. Young이 그 경로에 남아 공을 건드리고 직접 확보했다. 짧은 패스도 커버리지 확인이 빠지면 공을 잃을 수 있다."
+          },
+          {
+            "label": "3 · 턴오버를 짧은 득점 공격으로 연결",
+            "text": "Young은 38야드를 리턴해 상대 2야드에서 멈췄다. 이어 Etienne의 2야드 러닝 TD가 나왔다. 인터셉션, 리턴, 뒤이은 공격 득점을 구분하면 수비가 만든 가치가 더 선명해진다."
+          }
+        ],
+        "watchOrder": [
+          "스냅 뒤 Young이 QB와 러닝백 중 어느 쪽 책임을 따라가는지 본다.",
+          "짧은 패스 경로에 수비수가 남아 있는지 확인한다.",
+          "공을 확보한 지점과 리턴 종료 후 공격 시작 위치를 연결한다."
+        ],
+        "evidenceScope": "선수의 경기 후 설명·NFL 해설·공식 게임북에 근거한다. 영상 프레임 직접 분석이나 특정 재생 시점 검증을 주장하지 않는다."
+      }
+    ],
+    "highlights": [
+      {
+        "title": "Cincinnati Bengals vs Carolina Panthers Game Highlights | 2026 NFL Season Week 15",
+        "channel": "NFL",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "videoId": "dypMzlJo25k",
+        "url": "https://www.youtube.com/watch?v=dypMzlJo25k",
+        "publishedAt": "2026-12-20T13:49:36-08:00",
+        "type": "전체 경기 하이라이트",
+        "evidence": {
+          "checkedAt": "2026-12-21T09:08:12.064301+00:00",
+          "authorVerified": true,
+          "playabilityStatus": "OK",
+          "metadataFile": "dypMzlJo25k.metadata.json",
+          "sourceURLs": [
+            "https://www.youtube.com/watch?v=dypMzlJo25k"
+          ]
+        }
+      },
+      {
+        "title": "Jacksonville Jaguars vs Houston Texans Game Highlights | 2026 NFL Season Week 15",
+        "channel": "NFL",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "videoId": "7sLxoapGr04",
+        "url": "https://www.youtube.com/watch?v=7sLxoapGr04",
+        "publishedAt": "2026-12-20T13:45:57-08:00",
+        "type": "전체 경기 하이라이트",
+        "evidence": {
+          "checkedAt": "2026-12-21T09:08:12.064511+00:00",
+          "authorVerified": true,
+          "playabilityStatus": "OK",
+          "metadataFile": "7sLxoapGr04.metadata.json",
+          "sourceURLs": [
+            "https://www.youtube.com/watch?v=7sLxoapGr04"
+          ]
+        }
+      },
+      {
+        "title": "Detroit Lions vs Minnesota Vikings Game Highlights | 2026 NFL Season Week 15",
+        "channel": "NFL",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "videoId": "y_EQCXt68iE",
+        "url": "https://www.youtube.com/watch?v=y_EQCXt68iE",
+        "publishedAt": "2026-12-20T20:36:18-08:00",
+        "type": "전체 경기 하이라이트",
+        "evidence": {
+          "checkedAt": "2026-12-21T09:05:18.462172+00:00",
+          "authorVerified": true,
+          "playabilityStatus": "OK",
+          "metadataFile": "y_EQCXt68iE.metadata.json",
+          "sourceURLs": [
+            "https://www.youtube.com/watch?v=y_EQCXt68iE"
+          ]
+        }
+      },
+      {
+        "title": "Denver Broncos vs Las Vegas Raiders Game Highlights | 2026 NFL Season Week 15",
+        "channel": "NFL",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "videoId": "gkGh-ljz17E",
+        "url": "https://www.youtube.com/watch?v=gkGh-ljz17E",
+        "publishedAt": "2026-12-20T16:55:39-08:00",
+        "type": "전체 경기 하이라이트",
+        "evidence": {
+          "checkedAt": "2026-12-21T09:05:18.462619+00:00",
+          "authorVerified": true,
+          "playabilityStatus": "OK",
+          "metadataFile": "gkGh-ljz17E.metadata.json",
+          "sourceURLs": [
+            "https://www.youtube.com/watch?v=gkGh-ljz17E"
+          ]
+        }
+      },
+      {
+        "title": "New Orleans Saints vs. Tampa Bay Buccaneers Game Highlights | 2026 NFL Season Week 15",
+        "channel": "NFL",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "videoId": "J7BMtjDnn74",
+        "url": "https://www.youtube.com/watch?v=J7BMtjDnn74",
+        "publishedAt": "2026-12-20T13:34:58-08:00",
+        "type": "전체 경기 하이라이트",
+        "evidence": {
+          "checkedAt": "2026-12-21T09:08:12.063861+00:00",
+          "authorVerified": true,
+          "playabilityStatus": "OK",
+          "metadataFile": "J7BMtjDnn74.metadata.json",
+          "sourceURLs": [
+            "https://www.youtube.com/watch?v=J7BMtjDnn74"
+          ]
+        }
+      },
+      {
+        "title": "Dallas Cowboys vs. Los Angeles Rams Game Highlights | 2026 NFL Season Week 15",
+        "channel": "NFL",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "videoId": "gPC2OFY3g_s",
+        "url": "https://www.youtube.com/watch?v=gPC2OFY3g_s",
+        "publishedAt": "2026-12-20T16:31:26-08:00",
+        "type": "전체 경기 하이라이트",
+        "evidence": {
+          "checkedAt": "2026-12-21T09:05:18.463459+00:00",
+          "authorVerified": true,
+          "playabilityStatus": "OK",
+          "metadataFile": "gPC2OFY3g_s.metadata.json",
+          "sourceURLs": [
+            "https://www.youtube.com/watch?v=gPC2OFY3g_s"
+          ]
+        }
+      },
+      {
+        "title": "New York Jets vs Arizona Cardinals Game Highlights | 2026 NFL Season Week 15",
+        "channel": "NFL",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "videoId": "T1DK0XWFrQI",
+        "url": "https://www.youtube.com/watch?v=T1DK0XWFrQI",
+        "publishedAt": "2026-12-20T16:35:41-08:00",
+        "type": "전체 경기 하이라이트",
+        "evidence": {
+          "checkedAt": "2026-12-21T09:05:18.463849+00:00",
+          "authorVerified": true,
+          "playabilityStatus": "OK",
+          "metadataFile": "T1DK0XWFrQI.metadata.json",
+          "sourceURLs": [
+            "https://www.youtube.com/watch?v=T1DK0XWFrQI"
+          ]
+        }
+      },
+      {
+        "title": "Baltimore Ravens vs. Pittsburgh Steelers Game Highlights | 2026 NFL Season Week 15",
+        "channel": "NFL",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "videoId": "HAmST8frwbQ",
+        "url": "https://www.youtube.com/watch?v=HAmST8frwbQ",
+        "publishedAt": "2026-12-20T13:54:30-08:00",
+        "type": "전체 경기 하이라이트",
+        "evidence": {
+          "checkedAt": "2026-12-21T09:05:18.464236+00:00",
+          "authorVerified": true,
+          "playabilityStatus": "OK",
+          "metadataFile": "HAmST8frwbQ.metadata.json",
+          "sourceURLs": [
+            "https://www.youtube.com/watch?v=HAmST8frwbQ"
+          ]
+        }
+      },
+      {
+        "title": "두 팀 모두 울게 만들었던 드라마같은 대학 미식축구 경기 | NCAA 아이오와 vs 테네시",
+        "channel": "미식축구 읽어주는 남자",
+        "channelId": "UCKF-sV1lgtP_exBfQ8cm9ag",
+        "videoId": "3WNfn58_e94",
+        "type": "채널 해설/리뷰",
+        "note": "업로드: 2026-12-21 18:00 KST · 대학 미식축구(NCAA) 영상.",
+        "url": "https://www.youtube.com/watch?v=3WNfn58_e94",
+        "publishedAt": "2026-12-21T09:00:11+00:00",
+        "evidence": {
+          "checkedAt": "2026-12-21T11:01:32.368809+00:00",
+          "sourceURLs": [
+            "https://www.youtube.com/feeds/videos.xml?channel_id=UCKF-sV1lgtP_exBfQ8cm9ag",
+            "https://www.youtube.com/watch?v=3WNfn58_e94"
+          ],
+          "authorVerified": true,
+          "channelId": "UCKF-sV1lgtP_exBfQ8cm9ag"
+        }
+      }
+    ],
+    "schedule": [
+      {
+        "gameId": "401873124",
+        "gameDate": "2026-12-18",
+        "date": "12/18",
+        "weekday": "금",
+        "time": "10:15",
+        "status": "종료",
+        "matchup": "San Francisco 49ers at Los Angeles Chargers",
+        "note": "San Francisco 49ers 31-21 Los Angeles Chargers. 종료 경기.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:02:13.093+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21",
+        "awayScore": 31,
+        "homeScore": 21,
+        "score": "31-21"
+      },
+      {
+        "gameId": "401873125",
+        "gameDate": "2026-12-20",
+        "date": "12/20",
+        "weekday": "일",
+        "time": "07:00",
+        "status": "종료",
+        "matchup": "Seattle Seahawks at Philadelphia Eagles",
+        "note": "Seattle Seahawks 25-17 Philadelphia Eagles. 종료 경기.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:02:13.093+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21",
+        "awayScore": 25,
+        "homeScore": 17,
+        "score": "25-17"
+      },
+      {
+        "gameId": "401873126",
+        "gameDate": "2026-12-20",
+        "date": "12/20",
+        "weekday": "일",
+        "time": "10:20",
+        "status": "종료",
+        "matchup": "Chicago Bears at Buffalo Bills",
+        "note": "Chicago Bears 28-34 Buffalo Bills. 종료 경기.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:02:13.093+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21",
+        "awayScore": 28,
+        "homeScore": 34,
+        "score": "28-34"
+      },
+      {
+        "gameId": "401873133",
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "종료",
+        "matchup": "Miami Dolphins at Green Bay Packers",
+        "note": "Miami Dolphins 7-28 Green Bay Packers. 종료 경기.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:02:13.093+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21",
+        "awayScore": 7,
+        "homeScore": 28,
+        "score": "7-28"
+      },
+      {
+        "gameId": "401873131",
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "종료",
+        "matchup": "Indianapolis Colts at Tennessee Titans",
+        "note": "Indianapolis Colts 14-20 Tennessee Titans. 종료 경기.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:02:13.093+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21",
+        "awayScore": 14,
+        "homeScore": 20,
+        "score": "14-20"
+      },
+      {
+        "gameId": "401873130",
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "종료",
+        "matchup": "Cleveland Browns at New York Giants",
+        "note": "Cleveland Browns 13-21 New York Giants. 종료 경기.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:02:13.093+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21",
+        "awayScore": 13,
+        "homeScore": 21,
+        "score": "13-21"
+      },
+      {
+        "gameId": "401873128",
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "종료",
+        "matchup": "Baltimore Ravens at Pittsburgh Steelers",
+        "note": "Baltimore Ravens 13-13 Pittsburgh Steelers. 종료 경기.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:02:13.093+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21",
+        "awayScore": 13,
+        "homeScore": 13,
+        "score": "13-13"
+      },
+      {
+        "gameId": "401873134",
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "종료",
+        "matchup": "New Orleans Saints at Tampa Bay Buccaneers",
+        "note": "New Orleans Saints 32-20 Tampa Bay Buccaneers. 종료 경기.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:02:13.093+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21",
+        "awayScore": 32,
+        "homeScore": 20,
+        "score": "32-20"
+      },
+      {
+        "gameId": "401873127",
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "종료",
+        "matchup": "Atlanta Falcons at Washington Commanders",
+        "note": "Atlanta Falcons 22-21 Washington Commanders. 종료 경기.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:02:13.093+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21",
+        "awayScore": 22,
+        "homeScore": 21,
+        "score": "22-21"
+      },
+      {
+        "gameId": "401873129",
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "종료",
+        "matchup": "Cincinnati Bengals at Carolina Panthers",
+        "note": "Cincinnati Bengals 20-45 Carolina Panthers. 종료 경기.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:02:13.093+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21",
+        "awayScore": 20,
+        "homeScore": 45,
+        "score": "20-45"
+      },
+      {
+        "gameId": "401873132",
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "종료",
+        "matchup": "Jacksonville Jaguars at Houston Texans",
+        "note": "Jacksonville Jaguars 16-10 Houston Texans. 종료 경기.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:02:13.093+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21",
+        "awayScore": 16,
+        "homeScore": 10,
+        "score": "16-10"
+      },
+      {
+        "gameId": "401873135",
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "06:05",
+        "status": "종료",
+        "matchup": "New York Jets at Arizona Cardinals",
+        "note": "New York Jets 35-14 Arizona Cardinals. 종료 경기.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:02:13.093+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21",
+        "awayScore": 35,
+        "homeScore": 14,
+        "score": "35-14"
+      },
+      {
+        "gameId": "401873137",
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "06:25",
+        "status": "종료",
+        "matchup": "Denver Broncos at Las Vegas Raiders",
+        "note": "Denver Broncos 31-30 Las Vegas Raiders. 종료 경기.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:02:13.093+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21",
+        "awayScore": 31,
+        "homeScore": 30,
+        "score": "31-30"
+      },
+      {
+        "gameId": "401873136",
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "06:25",
+        "status": "종료",
+        "matchup": "Dallas Cowboys at Los Angeles Rams",
+        "note": "Dallas Cowboys 23-30 Los Angeles Rams. 종료 경기.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:02:13.093+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21",
+        "awayScore": 23,
+        "homeScore": 30,
+        "score": "23-30"
+      },
+      {
+        "gameId": "401873138",
+        "gameDate": "2026-12-21",
+        "date": "12/21",
+        "weekday": "월",
+        "time": "10:20",
+        "status": "종료",
+        "matchup": "Detroit Lions at Minnesota Vikings",
+        "note": "Detroit Lions 27-24 Minnesota Vikings. 종료 경기.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:02:13.093+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21",
+        "awayScore": 27,
+        "homeScore": 24,
+        "score": "27-24"
+      },
+      {
+        "gameId": "401873139",
+        "gameDate": "2026-12-22",
+        "date": "12/22",
+        "weekday": "화",
+        "time": "10:15",
+        "status": "경기 예정",
+        "matchup": "New England Patriots at Kansas City Chiefs",
+        "note": "한국시간 킥오프. 경기일 최종 출전 명단을 확인하자.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:02:13.093+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21"
+      },
+      {
+        "gameDate": "2026-12-25",
+        "date": "12/25",
+        "weekday": "금",
+        "time": "10:15",
+        "status": "경기 예정",
+        "matchup": "Houston Texans at Philadelphia Eagles",
+        "note": "한국시간. 미국 중계 Prime Video; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:05:29.616+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21"
+      },
+      {
+        "gameDate": "2026-12-26",
+        "date": "12/26",
+        "weekday": "토",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Green Bay Packers at Chicago Bears",
+        "note": "한국시간. 미국 중계 Netflix; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:05:29.616+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21"
+      },
+      {
+        "gameDate": "2026-12-26",
+        "date": "12/26",
+        "weekday": "토",
+        "time": "06:30",
+        "status": "경기 예정",
+        "matchup": "Buffalo Bills at Denver Broncos",
+        "note": "한국시간. 미국 중계 Netflix; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:05:29.616+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21"
+      },
+      {
+        "gameDate": "2026-12-26",
+        "date": "12/26",
+        "weekday": "토",
+        "time": "10:15",
+        "status": "경기 예정",
+        "matchup": "Los Angeles Rams at Seattle Seahawks",
+        "note": "한국시간. 미국 중계 FOX; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:05:29.616+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21"
+      },
+      {
+        "gameDate": "2026-12-27",
+        "date": "12/27",
+        "weekday": "일",
+        "time": "06:30",
+        "status": "경기 예정",
+        "matchup": "Cincinnati Bengals at Indianapolis Colts",
+        "note": "한국시간. 미국 중계 NFL Network; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:05:29.616+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21"
+      },
+      {
+        "gameDate": "2026-12-27",
+        "date": "12/27",
+        "weekday": "일",
+        "time": "10:00",
+        "status": "경기 예정",
+        "matchup": "Washington Commanders at Minnesota Vikings",
+        "note": "한국시간. 미국 중계 NFL Network; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:05:29.616+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21"
+      },
+      {
+        "gameDate": "2026-12-28",
+        "date": "12/28",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Arizona Cardinals at New Orleans Saints",
+        "note": "한국시간. 미국 중계 FOX; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:05:29.616+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21"
+      },
+      {
+        "gameDate": "2026-12-28",
+        "date": "12/28",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Carolina Panthers at Pittsburgh Steelers",
+        "note": "한국시간. 미국 중계 FOX; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:05:29.616+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21"
+      },
+      {
+        "gameDate": "2026-12-28",
+        "date": "12/28",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Cleveland Browns at Baltimore Ravens",
+        "note": "한국시간. 미국 중계 CBS; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:05:29.616+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21"
+      },
+      {
+        "gameDate": "2026-12-28",
+        "date": "12/28",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Los Angeles Chargers at Miami Dolphins",
+        "note": "한국시간. 미국 중계 FOX; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:05:29.616+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21"
+      },
+      {
+        "gameDate": "2026-12-28",
+        "date": "12/28",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "New England Patriots at New York Jets",
+        "note": "한국시간. 미국 중계 CBS; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:05:29.616+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21"
+      },
+      {
+        "gameDate": "2026-12-28",
+        "date": "12/28",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Tampa Bay Buccaneers at Atlanta Falcons",
+        "note": "한국시간. 미국 중계 CBS; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:05:29.616+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21"
+      },
+      {
+        "gameDate": "2026-12-28",
+        "date": "12/28",
+        "weekday": "월",
+        "time": "06:05",
+        "status": "경기 예정",
+        "matchup": "Tennessee Titans at Las Vegas Raiders",
+        "note": "한국시간. 미국 중계 FOX; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:05:29.616+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21"
+      },
+      {
+        "gameDate": "2026-12-28",
+        "date": "12/28",
+        "weekday": "월",
+        "time": "06:25",
+        "status": "경기 예정",
+        "matchup": "San Francisco 49ers at Kansas City Chiefs",
+        "note": "한국시간. 미국 중계 CBS; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:05:29.616+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21"
+      },
+      {
+        "gameDate": "2026-12-28",
+        "date": "12/28",
+        "weekday": "월",
+        "time": "10:20",
+        "status": "경기 예정",
+        "matchup": "Jacksonville Jaguars at Dallas Cowboys",
+        "note": "한국시간. 미국 중계 NBC; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:05:29.616+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21"
+      },
+      {
+        "gameDate": "2026-12-29",
+        "date": "12/29",
+        "weekday": "화",
+        "time": "10:15",
+        "status": "경기 예정",
+        "matchup": "New York Giants at Detroit Lions",
+        "note": "한국시간. 미국 중계 ESPN/ABC; 한국 서비스 편성은 별도 확인.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-16"
+          }
+        ],
+        "checkedAt": "2026-12-21T09:05:29.616+00:00",
+        "verified": true,
+        "lastConfirmedEdition": "2026-12-21"
+      }
+    ],
+    "topStoryKeys": [
+      "2026-week15-bengals-panthers-result",
+      "2026-week15-jaguars-texans-result",
+      "2026-week15-lions-vikings-result",
+      "2026-week15-broncos-raiders-result",
+      "2026-12-19-chiefs-karlaftis-pressure-walker-milestone"
+    ]
+  },
+  {
     "date": "2026-12-20",
     "weekday": "일요일",
     "edition": "2026 NFL WEEK 15 · 12월 20일 저녁 브리핑",
