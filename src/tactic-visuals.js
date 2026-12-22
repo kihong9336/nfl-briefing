@@ -1165,7 +1165,49 @@ function coverZeroQuickRelease(item) {
   </g></svg>`;
 }
 
+function sidecarStretchRelease(item) {
+  return `<svg class="play-diagram" style="width:100%;max-width:480px;height:auto" viewBox="0 0 320 720" role="img" aria-labelledby="sidecar-title sidecar-desc">
+  <title id="sidecar-title">${escapeXml(item.title)}</title>
+  <desc id="sidecar-desc">역할 개념도 · 실제 배치 재현 아님. 러닝 동작 동안 공은 QB가 보유한다. 오른쪽 스트레치와 뒤쪽 블록을 보여 준 뒤 Raridon이 뒤 공간으로 나간다.</desc>
+  <defs><marker id="sidecar-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path fill="#f4cc58" d="M0 0L10 5L0 10z"/></marker></defs>
+  <rect width="320" height="720" rx="12" fill="#102a24"/>
+  <g fill="#f0f3ee" font-family="sans-serif" font-size="13">
+  <text x="12" y="26">역할 개념도 · 공격 ↑ · 거리 비례 아님</text>
+  <g data-phase="snap">
+  <text x="12" y="57">① 스냅 · 짧은 거리의 러닝 위협</text>
+  <path d="M20 110H300" stroke="#78c8ff" stroke-dasharray="5 4"/>
+  <text x="112" y="103">공격라인</text>
+  <path data-action="snap" d="M155 115V142" stroke="#f4cc58" stroke-width="2" marker-end="url(#sidecar-arrow)"/>
+  <text x="140" y="162">QB</text><circle data-ball-owner="QB" cx="173" cy="156" r="4" fill="#f4cc58"/>
+  <text x="214" y="163">sidecar</text><text x="214" y="181">옆쪽 지원</text>
+  <text x="12" y="214">정렬의 러닝 위협을 패스 준비에 사용</text>
+  </g>
+  <path d="M12 233H308" stroke="#456158"/>
+  <g data-phase="fake">
+  <text x="12" y="260">② 오른쪽 러닝처럼 · 뒤쪽은 블록</text>
+  <text x="112" y="300">공격라인</text>
+  <path data-action="stretch-right" d="M150 311H278" fill="none" stroke="#f4cc58" stroke-width="3" marker-end="url(#sidecar-arrow)"/>
+  <text x="24" y="340">Gilliam</text><text x="99" y="340">Latu</text>
+  <path data-action="backside-block" d="M60 345L35 315M120 345L94 315" fill="none" stroke="#78c8ff" stroke-width="3"/>
+  <text x="155" y="371">QB</text><circle data-ball-owner="QB" cx="186" cy="366" r="4" fill="#f4cc58"/>
+  <path data-action="fake-handoff" d="M190 365H264" fill="none" stroke="#aaa" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="12" y="410">회색 점선: 가짜 전달 · 공은 QB 보유</text>
+  </g>
+  <path d="M12 432H308" stroke="#456158"/>
+  <g data-phase="release">
+  <text x="12" y="460">③ TE 릴리스 → 열린 뒤 공간</text>
+  <ellipse cx="81" cy="520" rx="44" ry="23" fill="#78c8ff" fill-opacity=".16" stroke="#78c8ff" stroke-dasharray="4 4"/>
+  <text x="44" y="524">뒤 공간</text>
+  <path data-action="te-release" d="M62 615V550" fill="none" stroke="#f4cc58" stroke-width="3" marker-end="url(#sidecar-arrow)"/>
+  <text x="24" y="636">Raridon</text><text x="190" y="635">QB</text>
+  <path data-action="forward-pass" d="M194 613Q165 544 120 528" fill="none" stroke="#f4cc58" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#sidecar-arrow)"/>
+  <text x="12" y="676">수비 대응: 러닝과 깊은 패스 책임 분리</text>
+  <text x="12" y="701">실선: 이동 · 노란 점선: 전방 패스</text>
+  </g></g></svg>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'sidecar-stretch-backside-te-release') return sidecarStretchRelease(item);
   if (item?.diagram?.kind === 'cover-zero-quick-release-yac') return coverZeroQuickRelease(item);
   if (item?.diagram?.kind === 'pat-hurdle-block-return') return patHurdleBlockReturn(item);
   if (item?.diagram?.kind === 'motion-away-outside-zone-exchange') return motionAwayOutsideZone(item);
