@@ -1206,7 +1206,50 @@ function sidecarStretchRelease(item) {
   </g></g></svg>`;
 }
 
+function disguisedCover3Slants(item) {
+  return `<svg class="play-diagram" viewBox="0 0 320 760" role="img" aria-labelledby="disguise-title disguise-desc">
+  <title id="disguise-title">${escapeXml(item.title)}</title>
+  <desc id="disguise-desc">기사 기반 역할 개념도. 모션을 따라간 니켈은 Doubs의 슬랜트, 박스 세이프티는 Douglas의 슬랜트를 막는다. 실제 정렬과 거리 재현이 아니다.</desc>
+  <defs><marker id="disguise-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="context-stroke" d="M0 0L10 5L0 10z"/></marker></defs>
+  <rect class="field-bg" width="320" height="760" rx="12"/>
+  <g fill="#edf5f2" font-family="sans-serif" font-size="13">
+  <g data-phase="motion">
+  <text x="12" y="28">① 모션 추적: 맨처럼 보이기</text>
+  <path d="M16 145H304" stroke="#91ab9d" stroke-dasharray="4 4"/>
+  <text x="20" y="170">Doubs</text><text x="200" y="170">Douglas</text>
+  <text x="20" y="125">근접 CB</text><text x="200" y="100">니켈</text>
+  <path data-action="douglas-motion" d="M205 180H110" stroke="#ffd54a" stroke-width="3" marker-end="url(#disguise-arrow)"/>
+  <path data-action="nickel-follow" d="M205 107H110" stroke="#78c8ff" stroke-width="3" marker-end="url(#disguise-arrow)"/>
+  <text x="12" y="215">따라오는 수비 = 맨 확정은 아님</text>
+  </g>
+  <path d="M12 235H308" stroke="#456158"/>
+  <g data-phase="zone">
+  <text x="12" y="264">② 스냅 후: 패스 창 나눠 닫기</text>
+  <g fill="#78c8ff" fill-opacity=".15" stroke="#78c8ff"><rect x="15" y="280" width="90" height="40" rx="8"/><rect x="115" y="280" width="90" height="40" rx="8"/><rect x="215" y="280" width="90" height="40" rx="8"/></g>
+  <text x="114" y="305">깊은 3구역</text>
+  <ellipse cx="100" cy="390" rx="38" ry="25" fill="#78c8ff" fill-opacity=".2"/>
+  <ellipse cx="220" cy="390" rx="38" ry="25" fill="#78c8ff" fill-opacity=".2"/>
+  <path data-action="doubs-slant" d="M30 460V425L100 390" stroke="#ffd54a" stroke-width="3" fill="none" marker-end="url(#disguise-arrow)"/>
+  <path data-action="douglas-slant" d="M145 460V425L220 390" stroke="#ffd54a" stroke-width="3" fill="none" marker-end="url(#disguise-arrow)"/>
+  <path data-action="nickel-doubs" d="M100 345V377" stroke="#78c8ff" stroke-width="3" marker-end="url(#disguise-arrow)"/>
+  <path data-action="safety-douglas" d="M265 345L225 377" stroke="#78c8ff" stroke-width="3" marker-end="url(#disguise-arrow)"/>
+  <text x="78" y="340">니켈</text><text x="235" y="340">박스 S</text>
+  <text x="16" y="480">Doubs</text><text x="131" y="480">Douglas</text>
+  <text x="12" y="510">노랑: 루트 · 파랑: 수비 이동</text>
+  </g>
+  <path d="M12 530H308" stroke="#456158"/>
+  <g data-phase="sack">
+  <text x="12" y="560">③ 첫 패스 보류 → 색</text>
+  <text x="20" y="604">두 슬랜트 창 닫힘</text>
+  <path d="M155 615V655" stroke="#ff5b68" stroke-width="3" marker-end="url(#disguise-arrow)"/>
+  <text x="100" y="680">QB DeVito</text>
+  <text x="12" y="716">공격 대응: 스냅 후 다시 읽기</text>
+  <text x="12" y="742">짧은 대안 루트와 보호 시간 확보</text>
+  </g></g></svg>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'disguised-man-to-cover3-double-slants') return disguisedCover3Slants(item);
   if (item?.diagram?.kind === 'sidecar-stretch-backside-te-release') return sidecarStretchRelease(item);
   if (item?.diagram?.kind === 'cover-zero-quick-release-yac') return coverZeroQuickRelease(item);
   if (item?.diagram?.kind === 'pat-hurdle-block-return') return patHurdleBlockReturn(item);
