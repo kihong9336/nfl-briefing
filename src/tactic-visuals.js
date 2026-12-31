@@ -1248,7 +1248,23 @@ function disguisedCover3Slants(item) {
   </g></g></svg>`;
 }
 
+function chipDelayBullRush(item) {
+  const labels = ['① 칩 블록 접촉', '② TE 루트 출발 지연', '③ 불러시 · 보호 공간 축소'];
+  return `<section aria-label="${escapeXml(item.title)}" style="max-width:100%;min-width:0;overflow-wrap:anywhere"><p>일반 개념도 · 실제 정렬·거리 재현 아님 · 공격 ↑</p>${labels.map((label,i)=>`<details open data-panel="${i+1}"><summary style="padding:12px;cursor:pointer">${label}</summary>
+    <svg class="play-diagram" viewBox="0 0 320 340" role="img" aria-label="${label}" style="display:block;width:100%;max-width:100%;height:auto">
+    <title>${escapeXml(item.title)} · ${label}</title><rect class="field-bg" width="320" height="340" rx="12"/>
+    <defs><marker id="chip-rush-${i}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="context-stroke" d="M0 0L10 5L0 10z"/></marker></defs>
+    <g fill="#cbd5e1" font-size="13"><text x="18" y="28">DE Gillotte</text><text x="18" y="205">TE Kittle</text><text x="195" y="150">LT Williams</text><text x="195" y="315">QB Purdy</text></g>
+    ${player(105,i===0?65:i===1?100:145,'DE','defense',19)}${player(65,i===0?120:170,'TE','offense',19)}${player(220,i===2?235:180,'LT','offense',19)}${player(220,285,'QB','offense',19)}
+    <g fill="none" stroke-width="3" marker-end="url(#chip-rush-${i})">
+    ${i===0?'<path data-action="chip-contact" d="M78 103L92 83" stroke="#78c8ff"/>':''}
+    ${i===1?'<path data-action="delayed-release" d="M65 145V72" stroke="#ffd54a" stroke-dasharray="5 5"/><path d="M122 112L198 164" stroke="#ff5b68"/>':''}
+    ${i===2?'<path data-action="bull-rush" d="M122 157L204 217" stroke="#ff5b68"/><path data-action="pocket-collapse" d="M220 257V263" stroke="#ff5b68"/>':''}
+    </g><text x="18" y="335" fill="#cbd5e1" font-size="12">파랑: 칩 · 노랑 점선: 지연된 루트 · 빨강: 압박</text></svg></details>`).join('')}</section>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'chip-delay-bull-rush-pocket-collapse') return chipDelayBullRush(item);
   if (item?.diagram?.kind === 'disguised-man-to-cover3-double-slants') return disguisedCover3Slants(item);
   if (item?.diagram?.kind === 'sidecar-stretch-backside-te-release') return sidecarStretchRelease(item);
   if (item?.diagram?.kind === 'cover-zero-quick-release-yac') return coverZeroQuickRelease(item);
