@@ -1263,7 +1263,26 @@ function chipDelayBullRush(item) {
     </g><text x="18" y="335" fill="#cbd5e1" font-size="12">파랑: 칩 · 노랑 점선: 지연된 루트 · 빨강: 압박</text></svg></details>`).join('')}</section>`;
 }
 
+function wrScreenCutback(item) {
+  const labels = ['① 오른쪽 짧은 패스', '② 막힌 길 → 왼쪽 전환', '③ 앞선 블록과 추격 통로'];
+  return `<section aria-label="${escapeXml(item.title)}" style="max-width:100%;min-width:0;overflow-wrap:anywhere"><p>일반 개념도 · 실제 정렬·거리 재현 아님 · 공격 ↑</p>${labels.map((label,i)=>`<details open data-panel="${i+1}"><summary style="padding:12px;cursor:pointer">${label}</summary>
+  <svg class="play-diagram" viewBox="0 0 320 340" role="img" aria-label="${label}" style="display:block;width:100%;max-width:100%;height:auto">
+  <title>${escapeXml(item.title)} · ${label}</title><rect class="field-bg" width="320" height="340" rx="12"/>
+  <defs><marker id="screen-arrow-${i}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="context-stroke" d="M0 0L10 5L0 10z"/></marker></defs>
+  <path d="M15 175H305" stroke="#91ab9d" stroke-dasharray="4 4"/>
+  <g fill="#cbd5e1" font-size="13"><text x="16" y="30">공격 ↑</text><text x="160" y="165">출발선</text></g>
+  ${player(155,285,'QB','offense',17)}${player(250,215,'WR','offense',17)}
+  <g fill="none" stroke-width="3" marker-end="url(#screen-arrow-${i})">
+  ${i===0?'<path data-action="short-right-pass" d="M170 274L235 230" stroke="#ffd54a" stroke-dasharray="5 4"/>':''}
+  ${i===1?'<path data-action="left-cutback" d="M250 195 Q280 220 230 235 Q155 260 85 190 L85 125" stroke="#ffd54a"/><path d="M235 130L270 160M270 130L235 160" stroke="#ff5b68" marker-end="none"/>':''}
+  ${i===2?'<path data-action="lead-block" d="M85 153L85 105" stroke="#ffd54a"/><path data-action="pursuit-lane" d="M210 240Q145 295 88 220" stroke="#78c8ff" stroke-dasharray="5 4"/>':''}
+  </g>
+  <g fill="#cbd5e1" font-size="13">${i===0?'<text x="20" y="80">짧게 연결한 뒤 전진</text>':i===1?'<text x="180" y="110">처음 길 막힘</text><text x="18" y="80">왼쪽으로 전환</text>':'<text x="53" y="85">블로커</text><text x="20" y="315">파란 점선: 반대편 추격 통로</text>'}</g>
+  </svg></details>`).join('')}</section>`.replace(/[ \t]+$/gm, '');
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'wr-screen-cutback-lead-block') return wrScreenCutback(item);
   if (item?.diagram?.kind === 'chip-delay-bull-rush-pocket-collapse') return chipDelayBullRush(item);
   if (item?.diagram?.kind === 'disguised-man-to-cover3-double-slants') return disguisedCover3Slants(item);
   if (item?.diagram?.kind === 'sidecar-stretch-backside-te-release') return sidecarStretchRelease(item);
