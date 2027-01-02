@@ -1,5 +1,826 @@
 export const briefings = [
   {
+    "date": "2027-01-02",
+    "weekday": "토요일",
+    "edition": "2026 NFL WEEK 17 · 진출 경쟁과 새해 첫 주말",
+    "season": 2026,
+    "seasonType": "regular",
+    "week": 17,
+    "sample": false,
+    "dek": "Giants가 Wentz를 영입하고 McCarthy를 IR로 옮겼다. 지구 우승 결정전을 앞둔 Lions, 핵심 공격수가 빠진 49ers와 Rams, Chiefs의 진출 기회와 Nissan Stadium 마지막 경기를 짚는다.",
+    "lead": {
+      "kicker": "플레이오프 경쟁 · QB 재편",
+      "title": "Giants, Wentz 영입·McCarthy IR…마지막 두 경기 앞둔 경쟁팀들의 선택",
+      "summary": "New York이 백업 쿼터백을 보강했다. Detroit는 Gibbs 출전에 낙관하지만 수비 공백이 남았고, 한국 일요일에는 Chiefs의 진출 확정 도전이 먼저 열린다."
+    },
+    "sections": [
+      {
+        "id": "2026-week17-49ers-mccaffrey-kidney",
+        "eventKey": "2026-week17-49ers-mccaffrey-kidney",
+        "team": "49ers",
+        "label": "주요 소식",
+        "title": "McCaffrey 결장 확정, 주 단위 재평가…Evans·Samuel도 빠진다",
+        "takeaway": "결장 전망이 공식 확정으로 바뀌었다. 대체 러닝백 활용과 다음 주 재평가가 핵심이다.",
+        "sources": [
+          {
+            "label": "www.49ers.com",
+            "url": "https://www.49ers.com/news/mccaffrey-among-five-ruled-out-lenoir-set-to-return-vs-eagles-practice-report-phivssf"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-jan-1"
+          }
+        ],
+        "summary": "49ers가 미국 1월 1일 McCaffrey의 Eagles전 결장을 확정했다. 다음 주 다시 평가할 예정이며 Shanahan 감독은 신장 열상은 아니고 입원도 필요하지 않았다고 밝혔다.",
+        "commentary": "구단은 현재 IR 이동을 고려하지 않는다고 설명했다. Black과 James의 역할이 커지지만 감독은 게임플랜 자체를 바꾸지 않겠다고 했다. Evans·Samuel·Puni·Mykel Williams도 결장한다. 반대로 Lenoir는 복귀 준비를 마쳤다.",
+        "watch": "한국 1월 4일 06:25 Eagles전에서 러닝백의 패스 보호와 짧은 패스 대응을 보자. 회복 시점을 단정하지 말고 다음 주 재평가를 기다려야 한다.",
+        "changeSummary": "McCaffrey의 Eagles전 결장을 확정했다 이제 경기 준비와 로스터 운영의 기준이 달라졌다.",
+        "changeEvidence": {
+          "url": "https://www.49ers.com/news/mccaffrey-among-five-ruled-out-lenoir-set-to-return-vs-eagles-practice-report-phivssf",
+          "before": "Eagles전 결장이 예상되며 검사가 계속되고 있다고 전했다",
+          "after": "McCaffrey의 Eagles전 결장을 확정했다",
+          "quote": "[번역] 구단은 McCaffrey의 Eagles전 결장을 확정했다. 올 시즌 첫 결장이다.",
+          "originalQuote": "RB\nChristian McCaffrey\n(kidney) will miss his first game of the 2026 season on Sunday.",
+          "translated": true
+        }
+      },
+      {
+        "id": "2027-01-01-chiefs-chargers-day-preview",
+        "eventKey": "2027-01-01-chiefs-chargers-day-preview",
+        "team": "chiefs",
+        "label": "경기 프리뷰 · 구단 분석",
+        "title": "Chiefs가 다시 만나는 Chargers는 달라졌다…새 호출자 아래 세 경기의 변화",
+        "takeaway": "상승세는 실제 숫자로 보이지만 세 경기 표본이다. Chiefs는 상대의 최근 공격을 기준으로 준비해야 한다.",
+        "sources": [
+          {
+            "label": "www.chiefs.com",
+            "url": "https://www.chiefs.com/news/five-things-to-watch-on-saturday-chiefs-vs-chargers"
+          },
+          {
+            "label": "www.chiefs.com",
+            "url": "https://www.chiefs.com/news/how-to-watch-and-listen-week-17-chiefs-vs-chargers-x6397"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/playoff-clinching-scenarios-for-week-17-of-2026-nfl-season"
+          }
+        ],
+        "summary": "Chiefs 구단의 1월 1일 분석에 따르면 Shane Day가 공격 호출을 맡은 최근 세 경기에서 Chargers는 3rd-down 성공률 46.5%, 경기당 순패싱 237야드를 기록했다.",
+        "commentary": "이전 구간은 각각 35.2%, 166.4야드였다. 다만 새 표본은 세 경기뿐이고 두 승리는 수비가 약한 Miami와 Las Vegas를 상대로 거뒀다. 상대 수준과 경기 상황을 보정한 인과 효과가 아니므로 코치 교체만으로 강팀이 됐다고 단정할 수 없다.",
+        "watch": "한국 1월 3일 10:00, 미국 중계는 Peacock이다. 국내 편성과는 별개다. KC는 승리 또는 무승부면 진출을 확정한다. Herbert의 3rd-down 처리와 KC의 레드존 수비를 연결해 보자."
+      },
+      {
+        "id": "2027-01-01-kelce-eighth-thousand-watch",
+        "eventKey": "2027-01-01-kelce-eighth-thousand-watch",
+        "team": "chiefs",
+        "label": "기록 관전",
+        "title": "Kelce, 1천 야드까지 107야드…통산 여덟 번째 시즌을 노린다",
+        "takeaway": "893야드에서 출발하는 기록 도전이다. 아직 달성한 기록처럼 읽으면 안 된다.",
+        "sources": [
+          {
+            "label": "www.nbcsports.com",
+            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-kelce-goes-for-his-eighth-1-000-yard-season-twice-as-many-as-any-tight-end"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/players/travis-kelce/stats/logs/2026/"
+          }
+        ],
+        "summary": "NBC/PFT의 1월 1일 보도와 NFL 공식 경기별 기록상 Kelce는 이번 시즌 15경기에서 66리셉션·893야드를 기록했다. 남은 두 경기에서 107야드를 더하면 통산 여덟 번째 1천 리시빙 야드 시즌이 된다.",
+        "commentary": "PFT는 다른 타이트엔드의 최다 기록이 네 차례라고 소개했다. 이 수치는 장기간 쌓은 생산량의 기록이며 시대별 경기 수나 타깃 기회, 패스 환경을 보정한 효율 순위는 아니다.",
+        "watch": "한국 1월 3일 10:00 Chargers전부터 남은 거리를 좁힐 수 있다. 기록 달성 여부와 팀의 플레이오프 진출을 함께 보자."
+      },
+      {
+        "id": "2026-week17-patriots-devito-chest-practice",
+        "eventKey": "2026-week17-patriots-devito-chest-practice",
+        "team": "patriots",
+        "label": "주요 소식",
+        "title": "DeVito questionable, Henderson 결장…Patriots는 라인배커 뎁스도 흔들린다",
+        "takeaway": "공격 핵심의 출전 불확실성과 수비 2선 뎁스 문제가 동시에 남았다.",
+        "sources": [
+          {
+            "label": "www.patriots.com",
+            "url": "https://www.patriots.com/news/week-17-injury-report-patriots-vs-broncos"
+          },
+          {
+            "label": "www.patriots.com",
+            "url": "https://www.patriots.com/news/injury-report-analysis-christian-elliss-rhamondre-stevenson-among-seven-patriots-questionable-for-sunday-night-football-vs-broncos"
+          }
+        ],
+        "summary": "미국 1월 1일 최종 보고에서 DeVito는 출전 여부 불확실 판정을 받았다. Maye와 Henderson은 결장, Stevenson도 questionable이다.",
+        "commentary": "구단 분석은 라인배커 다섯 명 가운데 네 명이 부상 보고서에 올라 있고 Spillane만 건강하다고 짚었다. Denver 러닝백의 패스 참여에 대응해야 하는데 Elliss의 뇌진탕 프로토콜 진행과 후보 선수들의 건강이 함께 걸려 있다.",
+        "watch": "한국 1월 4일 10:20 경기를 앞두고 QB와 RB뿐 아니라 라인배커 출전 명단도 보자. 한 포지션의 이름만 바꾸면 해결되는 상황이 아니다.",
+        "changeSummary": "DeVito는 출전 여부 불확실 판정을 받았다 이제 경기 준비와 로스터 운영의 기준이 달라졌다.",
+        "changeEvidence": {
+          "url": "https://www.patriots.com/news/week-17-injury-report-patriots-vs-broncos",
+          "before": "가슴 부상으로 제한 훈련했다",
+          "after": "DeVito는 출전 여부 불확실 판정을 받았다",
+          "quote": "[번역] 최종 보고서 QUESTIONABLE 항목에서 DeVito는 출전 여부 불확실 판정을 받았다.",
+          "originalQuote": "QB Tommy DeVito - Chest (LP)",
+          "translated": true
+        }
+      }
+    ],
+    "leagueWide": [
+      {
+        "id": "2027-01-01-giants-wentz-claim-mccarthy-ir",
+        "eventKey": "2027-01-01-giants-wentz-claim-mccarthy-ir",
+        "team": "giants",
+        "label": "QB 이동 · 구단 발표",
+        "title": "Giants, Wentz 클레임·McCarthy IR…Winston 뒤의 보험을 마련했다",
+        "takeaway": "새 QB를 찾던 Giants의 선택은 Wentz다. 주전 교체가 아니라 부상 이후 백업 보강이다.",
+        "sources": [
+          {
+            "label": "www.giants.com",
+            "url": "https://www.giants.com/news/giants-claim-veteran-quarterback-carson-wentz-waivers-minnesota-vikings-jj-mccarthy-injured-reserve"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/qb-needy-giants-claim-carson-wentz-off-waivers-from-vikings"
+          }
+        ],
+        "why": "미국 1월 1일 Giants가 Minnesota에서 웨이버된 Carson Wentz를 영입하고 J.J. McCarthy를 IR로 옮겼다. Dallas전 선발은 Jameis Winston으로 예정돼 있다. 이는 전날 Wentz 방출 보도에서 한 단계 더 나아간 실제 새 소속 확정이다. 구단은 엄지 골절로 빠진 McCarthy의 자리를 정리하면서 베테랑 백업을 확보했다. Wentz 영입을 곧바로 선발 교체로 읽어서는 안 된다. 한국 1월 4일 03:00 Dallas전에서는 Winston의 공격 운영과 Wentz의 출전 명단 등록을 나눠 보자.",
+        "url": "https://www.giants.com/news/giants-claim-veteran-quarterback-carson-wentz-waivers-minnesota-vikings-jj-mccarthy-injured-reserve"
+      },
+      {
+        "id": "2026-12-30-gibbs-week17-hip-update",
+        "eventKey": "2026-12-30-gibbs-week17-hip-update",
+        "team": "lions",
+        "label": "주요 소식",
+        "title": "Gibbs는 “출전 가능” 전망…공식 questionable과 수비 공백은 남았다",
+        "takeaway": "Gibbs 출전 기대는 높아졌지만 최종 명단 확인은 필요하다. 지구 우승전의 수비 공백도 크다.",
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-jan-1"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-17-injury-report-2026-season"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/playoff-clinching-scenarios-for-week-17-of-2026-nfl-season"
+          }
+        ],
+        "why": "미국 1월 1일 Dan Campbell 감독은 Gibbs가 출전할 준비가 됐다고 밝혔다. 다만 공식 경기 상태는 questionable이다. 목요일 불참은 예방 차원이었다는 설명이다. Lions–Bears 승자가 NFC North 우승을 확정하는 경기다. Detroit는 Brian Branch와 Kerby Joseph이 결장하고 Chicago도 Kyle Monangai가 빠진다. Gibbs의 낙관적 전망이 양 팀의 다른 공백을 없애지는 않는다. 한국 1월 4일 06:25 킥오프 전 최종 명단을 확인하자. 감독의 전망과 공식 출전 상태는 같은 표현이 아니다.",
+        "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-jan-1",
+        "changeSummary": "Gibbs가 출전할 준비가 됐다고 밝혔다 이제 경기 준비와 로스터 운영의 기준이 달라졌다.",
+        "changeEvidence": {
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-jan-1",
+          "before": "목요일에는 발목 부상으로 훈련에 불참했다",
+          "after": "Gibbs가 출전할 준비가 됐다고 밝혔다",
+          "quote": "[번역] Dan Campbell 감독은 Gibbs가 출전할 준비가 됐다고 밝혔다.",
+          "originalQuote": "is \"good to go\" for Sunday's game against the Bears, per head coach Dan Campbell.",
+          "translated": true
+        }
+      },
+      {
+        "id": "2027-01-01-titans-nissan-farewell",
+        "eventKey": "2027-01-01-titans-nissan-farewell",
+        "team": "titans",
+        "label": "팬 문화 · 구장 운영",
+        "title": "Nissan Stadium 마지막 경기…Steelers전은 경기장과의 작별이기도 하다",
+        "takeaway": "Titans의 홈구장 작별과 Allar의 첫 선발이 겹친다. 현장 기념품은 선착순이다.",
+        "sources": [
+          {
+            "label": "www.tennesseetitans.com",
+            "url": "https://www.tennesseetitans.com/news/six-things-to-watch-for-the-titans-in-the-nissan-stadium-finale-vs-the-steelers"
+          },
+          {
+            "label": "www.espn.com",
+            "url": "https://www.espn.com/nfl/story/_/id/50935269/nissan-stadium-final-game-replica"
+          }
+        ],
+        "why": "Tennessee는 미국 1월 3일 Steelers전을 현 Nissan Stadium의 마지막 경기로 치른다. 구단은 Eddie George 등 옛 선수들이 함께하는 하프타임 기념행사와 드론·연막 연출을 예고했다. ESPN은 경기 전 경기장 모형을 선착순으로 배포하며 수량은 공개하지 않았다고 전했다. 원정 팬도 기념품 전원 지급으로 오해하지 말자. 경기에서는 첫 선발을 맡는 Pittsburgh 신인 QB Drew Allar가 Tennessee의 압박에 어떻게 대응하는지가 관전 포인트다. 한국 1월 4일 03:00 경기다. 우승 경쟁뿐 아니라 한 팀의 홈구장 시대가 끝나는 풍경도 볼 만하다.",
+        "url": "https://www.tennesseetitans.com/news/six-things-to-watch-for-the-titans-in-the-nissan-stadium-finale-vs-the-steelers"
+      },
+      {
+        "id": "2026-12-31-falcons-pearce-release",
+        "eventKey": "2026-12-31-falcons-pearce-release",
+        "team": "falcons",
+        "label": "주요 소식",
+        "title": "Pearce, 웨이버 클레임 없이 자유계약 신분으로",
+        "takeaway": "방출 뒤 클레임은 없었다. 새 팀 합류와 자유계약 신분은 구분해야 한다.",
+        "sources": [
+          {
+            "label": "www.nbcsports.com",
+            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-pearce-goes-unclaimed-on-waivers"
+          }
+        ],
+        "why": "NBC/PFT는 미국 1월 1일 Pearce가 다른 팀의 클레임 없이 웨이버를 통과했다고 전했다. 전날 Atlanta의 방출 뒤 새 소속이 정해진 것이 아니라 자유계약 신분이 된 것이다. 이전 보도의 동료와 충돌 경위를 새로운 사건처럼 다시 확대할 필요는 없다. 이번에 바뀐 사실은 계약상 지위다. 다음 확인점은 실제 새 계약이나 구단 발표다. 현재 어느 팀의 영입 의사도 확정된 것으로 쓰지 않는다.",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-pearce-goes-unclaimed-on-waivers",
+        "changeSummary": "다른 팀의 클레임 없이 웨이버를 통과했다고 전했다 이제 경기 준비와 로스터 운영의 기준이 달라졌다.",
+        "changeEvidence": {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-pearce-goes-unclaimed-on-waivers",
+          "before": "Atlanta가 James Pearce Jr.를 방출했다고 보도했고",
+          "after": "다른 팀의 클레임 없이 웨이버를 통과했다고 전했다",
+          "quote": "[번역] PFT는 다른 팀의 클레임 없이 웨이버를 통과했다고 전했다.",
+          "originalQuote": "The Falcons waived Pearce on Thursday and the 2025 first-round pick went unclaimed by the other 31 teams in the league.",
+          "translated": true
+        }
+      },
+      {
+        "id": "2027-01-01-jack-campbell-recovery-update",
+        "eventKey": "2027-01-01-jack-campbell-recovery-update",
+        "team": "lions",
+        "label": "선수 근황 · 본인 발표",
+        "title": "Jack Campbell의 새해 회복 소식…사지 움직임 회복, 복귀일 발표는 아니다",
+        "takeaway": "회복의 진전은 선수의 직접 설명이다. 이를 즉시 출전 가능으로 해석하지 않는다.",
+        "sources": [
+          {
+            "label": "www.espn.com",
+            "url": "https://www.espn.com/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health"
+          }
+        ],
+        "why": "ESPN은 미국 1월 1일 Jack Campbell이 직접 공개한 회복 근황을 전했다. 선수는 모든 팔다리를 움직일 수 있으며 예전의 힘을 되찾는 훈련을 하고 있다고 밝혔다. 11월 1일 목 부상 이후의 회복 소식이다. 선수가 설명한 진전과 경기 출전 허가는 다른 문제이며 이번 글에 복귀 날짜가 제시된 것은 아니다. 플레이오프 경쟁과 별개로 반가운 근황이다. 이후 선수와 구단이 공개하는 재활·복귀 소식을 기다리자.",
+        "url": "https://www.espn.com/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health"
+      },
+      {
+        "id": "2027-01-01-rams-garrett-adams-week17-out",
+        "eventKey": "2027-01-01-rams-garrett-adams-week17-out",
+        "team": "rams",
+        "label": "경기 변수 · 결장 확정",
+        "title": "Rams, Garrett·Adams 없이 Tampa Bay전…공수 핵심이 동시에 빠진다",
+        "takeaway": "공격과 수비를 각각 보완해야 한다. Garrett과 Adams의 공백을 하나의 문제로 묶지 말자.",
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-17-injury-report-2026-season"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-jan-1"
+          }
+        ],
+        "why": "미국 1월 1일 최종 보고에서 Rams는 Myles Garrett(무릎)과 Davante Adams(햄스트링)를 Buccaneers전 결장으로 분류했다. Omar Speights도 빠진다. 수비의 패스러시와 공격의 리시빙 선택지를 동시에 재배분해야 한다. 결장자 이름만으로 승패를 확정할 수는 없지만, 플레이오프 희망을 이어가려는 팀에 중요한 제약이다. 한국 1월 4일 03:00 경기에서 수비 압박을 누구에게 맡기는지, 공격의 타깃이 어디로 이동하는지 보자.",
+        "url": "https://www.nfl.com/news/nfl-week-17-injury-report-2026-season"
+      },
+      {
+        "id": "2027-01-01-bills-moore-knox-out",
+        "eventKey": "2027-01-01-bills-moore-knox-out",
+        "team": "bills",
+        "label": "시드 경쟁 · 결장 확정",
+        "title": "1번 시드 확정 기회 앞둔 Bills…Moore·Knox는 Miami전 결장",
+        "takeaway": "1번 시드 확정 기회는 유지되지만 리시버와 타이트엔드의 가용 인원이 줄었다.",
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/nfl-week-17-injury-report-2026-season"
+          },
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/news/playoff-clinching-scenarios-for-week-17-of-2026-nfl-season"
+          }
+        ],
+        "why": "미국 1월 1일 보고서에서 Buffalo는 DJ Moore와 Dawson Knox, Keleki Latu의 Miami전 결장을 확정했다. Bills는 승리 또는 무승부로 AFC 1번 시드와 첫 주 휴식을 확정할 수 있다. 공격의 패스 선택지가 줄어드는 날에 그 기회를 잡을 수 있을지가 관전 포인트다. Jacksonville 결과로 먼저 확정되는 경우도 있으므로 킥오프 시점의 순위를 확인해야 한다. 한국 1월 4일 03:00 경기를 보며 빈 타깃을 누가 가져가는지 살펴보자. 기존 진출 조건은 이번 부상 소식의 맥락이지 새 발표가 아니다.",
+        "url": "https://www.nfl.com/news/nfl-week-17-injury-report-2026-season"
+      }
+    ],
+    "tactics": [
+      {
+        "id": "2026-week16-savion-press-release-corner",
+        "team": "packers",
+        "label": "전술 교실 · 기사·공식 기록 해설",
+        "title": "수비수에게 곧장 다가간 뒤 꺾기: Savion Williams의 코너 루트",
+        "concept": "코너 루트는 앞으로 달리다 엔드존 바깥 모서리 방향으로 꺾는 경로다.",
+        "easy": "처음부터 옆으로 벌어지기보다 수비수를 뒤로 물린 뒤 방향을 바꾸는 것이 핵심이다.",
+        "gameUse": "미국 12월 25일 Bears전, 4쿼터 1:16에 Love가 Williams에게 14야드 TD를 던졌다. 공식 기록은 6리셉션·105야드·1TD다. Matt Schneidman의 기사에 실린 LaFleur 설명은 수비수 발밑으로 접근한 뒤 루트를 꺾는 과정을 강조한다.",
+        "whyItWorks": "수비수에게 직진 위협을 유지하면 방향 전환 전에 너무 일찍 바깥 길을 내보이지 않는다. 이는 해당 기사 설명을 바탕으로 한 원리 해설이다.",
+        "defenseCounter": "수비는 처음 접촉에서 진로를 늦추거나 바깥 지원과 공간을 나눌 수 있다. 이 경기의 실제 전체 수비 배치를 재현한 설명은 아니다.",
+        "breakdown": [
+          {
+            "label": "1. 릴리스: 첫 접촉에서 벗어나기",
+            "text": "릴리스는 리시버가 출발선에서 수비수의 방해를 벗어나는 동작이다. 기사에서 LaFleur 감독은 Williams가 밀착 수비를 상대로 출발하는 능력이 좋아졌다고 설명했다. 공격은 첫걸음부터 루트에 들어갈 공간을 만들고, 수비는 접촉으로 타이밍을 늦추려 한다."
+          },
+          {
+            "label": "2. 수직 진입: 수비수에게 직진 위협 남기기",
+            "text": "스템은 방향을 꺾기 전의 진입 구간이다. 쉽게 말해 수비수 앞까지 곧장 달려가는 준비 동작이다. 감독이 강조한 수비수 발밑으로의 접근은 바깥쪽 목적지를 너무 일찍 드러내지 않는 방법이다. 수비수는 뒤로 물러나면서도 균형을 유지해야 한다."
+          },
+          {
+            "label": "3. 코너 루트: 바깥 모서리로 방향 전환",
+            "text": "직진 위협을 준 뒤 바깥 모서리로 꺾는다. 공식 기록에는 4쿼터 1분 16초, Love의 14야드 TD 패스가 남아 있다. 수비수는 방향 전환을 따라붙거나 바깥 지원과 공간을 나눠 대응할 수 있다. 다음 경기에서는 꺾는 순간만 보지 말고 그 직전의 거리와 수비수 발 움직임부터 보자."
+          }
+        ],
+        "watchOrder": [
+          "스냅 직후 수비수와의 거리",
+          "방향을 꺾기 전 직진 구간",
+          "패스가 도착하는 바깥 공간"
+        ],
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/news/savion-williams-isn-t-just-a-gadget-player-anymore-that-s-great-news-for-the-packers-in-2027"
+        },
+        "video": {
+          "title": "Green Bay Packers vs. Chicago Bears Game Highlights | 2026 NFL Season Week 16",
+          "type": "전체 경기 하이라이트",
+          "url": "https://www.youtube.com/watch?v=Axi2ZDD1OlE"
+        },
+        "diagram": {
+          "kind": "press-release-vertical-stem-corner",
+          "caption": "실제 선수 배치 재현이 아닌 코너 루트 일반 개념도"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "title": "Every Pro Bowl Starter's Best Play of 2026 | NFL 2026 Season",
+        "channel": "NFL",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "videoId": "ztKce7TVeb8",
+        "type": "공식 시즌 명장면",
+        "url": "https://www.youtube.com/watch?v=ztKce7TVeb8",
+        "publishedAt": "2027-01-01T14:00:09-08:00",
+        "note": "",
+        "evidence": {
+          "checkedAt": "2027-01-02T18:10:32.710045+09:00",
+          "authorVerified": true,
+          "metadataPath": "/Users/user/projects/nfl-briefing/.incoming/2027-01-02.180112-8af6943e/pro-bowl-video.json",
+          "sourceURLs": [
+            "https://www.youtube.com/watch?v=ztKce7TVeb8"
+          ]
+        }
+      },
+      {
+        "title": "Green Bay Packers vs. Chicago Bears Game Highlights | 2026 NFL Season Week 16",
+        "channel": "NFL",
+        "channelId": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+        "videoId": "Axi2ZDD1OlE",
+        "type": "전체 경기 하이라이트",
+        "url": "https://www.youtube.com/watch?v=Axi2ZDD1OlE",
+        "publishedAt": "2026-12-25T13:24:53-08:00",
+        "note": "성탄절 경기 복습: Williams의 코너 루트 해설과 함께 볼 자료다.",
+        "evidence": {
+          "checkedAt": "2027-01-02T18:10:32.710436+09:00",
+          "authorVerified": true,
+          "metadataPath": "/Users/user/projects/nfl-briefing/.incoming/2027-01-02.180112-8af6943e/packers-video.json",
+          "sourceURLs": [
+            "https://www.youtube.com/watch?v=Axi2ZDD1OlE"
+          ]
+        }
+      }
+    ],
+    "schedule": [
+      {
+        "gameId": "401873160",
+        "gameDate": "2027-01-03",
+        "date": "01/03",
+        "weekday": "일",
+        "time": "06:30",
+        "status": "경기 예정",
+        "matchup": "Washington Commanders at Jacksonville Jaguars",
+        "note": "한국시간 킥오프. 미국 편성: NBC.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17"
+          },
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-how-to-watch-week-17-nfl-games-schedule-key-matchups-and-more"
+          }
+        ],
+        "checkedAt": "2027-01-02T18:10:32.709246+09:00",
+        "verified": true
+      },
+      {
+        "gameId": "401873158",
+        "gameDate": "2027-01-03",
+        "date": "01/03",
+        "weekday": "일",
+        "time": "10:00",
+        "status": "경기 예정",
+        "matchup": "Kansas City Chiefs at Los Angeles Chargers",
+        "note": "한국시간 킥오프. 미국 편성: Peacock.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17"
+          },
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-how-to-watch-week-17-nfl-games-schedule-key-matchups-and-more"
+          }
+        ],
+        "checkedAt": "2027-01-02T18:10:32.709440+09:00",
+        "verified": true
+      },
+      {
+        "gameId": "401873164",
+        "gameDate": "2027-01-04",
+        "date": "01/04",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "New Orleans Saints at Atlanta Falcons",
+        "note": "한국시간 킥오프. 미국 편성: Fox.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17"
+          },
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-how-to-watch-week-17-nfl-games-schedule-key-matchups-and-more"
+          }
+        ],
+        "checkedAt": "2027-01-02T18:10:32.709461+09:00",
+        "verified": true
+      },
+      {
+        "gameId": "401873162",
+        "gameDate": "2027-01-04",
+        "date": "01/04",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Indianapolis Colts at Cleveland Browns",
+        "note": "한국시간 킥오프. 미국 편성: Fox.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17"
+          },
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-how-to-watch-week-17-nfl-games-schedule-key-matchups-and-more"
+          }
+        ],
+        "checkedAt": "2027-01-02T18:10:32.709478+09:00",
+        "verified": true
+      },
+      {
+        "gameId": "401873165",
+        "gameDate": "2027-01-04",
+        "date": "01/04",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "New York Giants at Dallas Cowboys",
+        "note": "한국시간 킥오프. 미국 편성: Fox.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17"
+          },
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-how-to-watch-week-17-nfl-games-schedule-key-matchups-and-more"
+          }
+        ],
+        "checkedAt": "2027-01-02T18:10:32.709494+09:00",
+        "verified": true
+      },
+      {
+        "gameId": "401873166",
+        "gameDate": "2027-01-04",
+        "date": "01/04",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Pittsburgh Steelers at Tennessee Titans",
+        "note": "한국시간 킥오프. 미국 편성: CBS.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17"
+          },
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-how-to-watch-week-17-nfl-games-schedule-key-matchups-and-more"
+          }
+        ],
+        "checkedAt": "2027-01-02T18:10:32.709510+09:00",
+        "verified": true
+      },
+      {
+        "gameId": "401873161",
+        "gameDate": "2027-01-04",
+        "date": "01/04",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Buffalo Bills at Miami Dolphins",
+        "note": "한국시간 킥오프. 미국 편성: CBS.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17"
+          },
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-how-to-watch-week-17-nfl-games-schedule-key-matchups-and-more"
+          }
+        ],
+        "checkedAt": "2027-01-02T18:10:32.709526+09:00",
+        "verified": true
+      },
+      {
+        "gameId": "401873163",
+        "gameDate": "2027-01-04",
+        "date": "01/04",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Minnesota Vikings at New York Jets",
+        "note": "한국시간 킥오프. 미국 편성: CBS.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17"
+          },
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-how-to-watch-week-17-nfl-games-schedule-key-matchups-and-more"
+          }
+        ],
+        "checkedAt": "2027-01-02T18:10:32.709541+09:00",
+        "verified": true
+      },
+      {
+        "gameId": "401873159",
+        "gameDate": "2027-01-04",
+        "date": "01/04",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Los Angeles Rams at Tampa Bay Buccaneers",
+        "note": "한국시간 킥오프. 미국 편성: Fox.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17"
+          },
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-how-to-watch-week-17-nfl-games-schedule-key-matchups-and-more"
+          }
+        ],
+        "checkedAt": "2027-01-02T18:10:32.709556+09:00",
+        "verified": true
+      },
+      {
+        "gameId": "401873167",
+        "gameDate": "2027-01-04",
+        "date": "01/04",
+        "weekday": "월",
+        "time": "03:00",
+        "status": "경기 예정",
+        "matchup": "Seattle Seahawks at Carolina Panthers",
+        "note": "한국시간 킥오프. 미국 편성: CBS.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17"
+          },
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-how-to-watch-week-17-nfl-games-schedule-key-matchups-and-more"
+          }
+        ],
+        "checkedAt": "2027-01-02T18:10:32.709571+09:00",
+        "verified": true
+      },
+      {
+        "gameId": "401873168",
+        "gameDate": "2027-01-04",
+        "date": "01/04",
+        "weekday": "월",
+        "time": "06:05",
+        "status": "경기 예정",
+        "matchup": "Las Vegas Raiders at Arizona Cardinals",
+        "note": "한국시간 킥오프. 미국 편성: CBS.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17"
+          },
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-how-to-watch-week-17-nfl-games-schedule-key-matchups-and-more"
+          }
+        ],
+        "checkedAt": "2027-01-02T18:10:32.709586+09:00",
+        "verified": true
+      },
+      {
+        "gameId": "401873169",
+        "gameDate": "2027-01-04",
+        "date": "01/04",
+        "weekday": "월",
+        "time": "06:25",
+        "status": "경기 예정",
+        "matchup": "Detroit Lions at Chicago Bears",
+        "note": "한국시간 킥오프. 미국 편성: Fox.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17"
+          },
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-how-to-watch-week-17-nfl-games-schedule-key-matchups-and-more"
+          }
+        ],
+        "checkedAt": "2027-01-02T18:10:32.709603+09:00",
+        "verified": true
+      },
+      {
+        "gameId": "401873170",
+        "gameDate": "2027-01-04",
+        "date": "01/04",
+        "weekday": "월",
+        "time": "06:25",
+        "status": "경기 예정",
+        "matchup": "Philadelphia Eagles at San Francisco 49ers",
+        "note": "한국시간 킥오프. 미국 편성: Fox.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17"
+          },
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-how-to-watch-week-17-nfl-games-schedule-key-matchups-and-more"
+          }
+        ],
+        "checkedAt": "2027-01-02T18:10:32.709618+09:00",
+        "verified": true
+      },
+      {
+        "gameId": "401873157",
+        "gameDate": "2027-01-04",
+        "date": "01/04",
+        "weekday": "월",
+        "time": "10:20",
+        "status": "경기 예정",
+        "matchup": "Denver Broncos at New England Patriots",
+        "note": "한국시간 킥오프. 미국 편성: NBC.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17"
+          },
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-how-to-watch-week-17-nfl-games-schedule-key-matchups-and-more"
+          }
+        ],
+        "checkedAt": "2027-01-02T18:10:32.709633+09:00",
+        "verified": true
+      },
+      {
+        "gameId": "401873171",
+        "gameDate": "2027-01-05",
+        "date": "01/05",
+        "weekday": "화",
+        "time": "10:15",
+        "status": "경기 예정",
+        "matchup": "Houston Texans at Green Bay Packers",
+        "note": "한국시간 킥오프. 미국 편성: ESPN.",
+        "source": {
+          "label": "www.nfl.com",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+        },
+        "sources": [
+          {
+            "label": "www.nfl.com",
+            "url": "https://www.nfl.com/schedules/2026/by-week/week-17"
+          },
+          {
+            "label": "site.api.espn.com",
+            "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17"
+          },
+          {
+            "label": "amp.nfl.com",
+            "url": "https://amp.nfl.com/news/nfl-how-to-watch-week-17-nfl-games-schedule-key-matchups-and-more"
+          }
+        ],
+        "checkedAt": "2027-01-02T18:10:32.709647+09:00",
+        "verified": true
+      }
+    ],
+    "topStoryKeys": [
+      "2027-01-01-giants-wentz-claim-mccarthy-ir",
+      "2026-12-30-gibbs-week17-hip-update",
+      "2027-01-01-chiefs-chargers-day-preview",
+      "2026-week17-49ers-mccaffrey-kidney",
+      "2027-01-01-titans-nissan-farewell"
+    ]
+  },
+  {
     "date": "2027-01-01",
     "weekday": "금요일",
     "edition": "2026 NFL WEEK 17 · 2027년 새해 첫 저녁 브리핑",

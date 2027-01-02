@@ -1281,7 +1281,23 @@ function wrScreenCutback(item) {
   </svg></details>`).join('')}</section>`.replace(/[ \t]+$/gm, '');
 }
 
+function pressReleaseCorner(item) {
+  const labels = ['① 릴리스: 첫 접촉 벗어나기', '② 직진: 수비수를 뒤로', '③ 코너: 바깥으로 꺾기'];
+  return `<section aria-label="${escapeXml(item.title)}" style="max-width:100%;min-width:0;overflow-wrap:anywhere"><p>일반 개념도 · 실제 배치·거리 재현 아님 · 공격 ↑</p>${labels.map((label,i)=>`<details open data-panel="${i+1}"><summary style="padding:12px;cursor:pointer">${label}</summary>
+  <svg class="play-diagram" viewBox="0 0 320 340" role="img" aria-label="${label}" style="display:block;width:100%;max-width:100%;height:auto">
+  <title>${escapeXml(item.title)} · ${label}</title><rect class="field-bg" width="320" height="340" rx="12"/>
+  <defs><marker id="corner-arrow-${i}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="context-stroke" d="M0 0L10 5L0 10z"/></marker></defs>
+  <path d="M300 35V310" stroke="#91ab9d"/><text x="220" y="28" fill="#cbd5e1" font-size="13">바깥 경계</text>
+  ${player(70,280,'QB','offense',17)}${player(170,i===0?265:i===1?235:180,'WR','offense',17)}${player(170,i===0?215:i===1?160:120,'CB','defense',17)}
+  <g fill="none" stroke-width="3" marker-end="url(#corner-arrow-${i})">
+  ${i===0?'<path data-action="wr-release" d="M170 245Q205 222 187 195" stroke="#ffd54a"/>':''}
+  ${i===1?'<path data-action="vertical-stem" d="M170 215V185" stroke="#ffd54a"/><path data-action="cb-retreat" d="M170 140V85" stroke="#78c8ff"/>':''}
+  ${i===2?'<path data-action="corner-break" d="M170 180L270 80" stroke="#ffd54a"/><path data-action="forward-pass" d="M85 265Q180 230 270 80" stroke="#ffd54a" stroke-dasharray="5 4"/>':''}
+  </g><g fill="#cbd5e1" font-size="12"><text x="15" y="318">노랑 실선: WR · 점선: 패스</text><text x="15" y="334">CB: 수비수 · 파랑: 후퇴</text></g></svg></details>`).join('')}</section>`;
+}
+
 export function renderTacticDiagram(item) {
+  if (item?.diagram?.kind === 'press-release-vertical-stem-corner') return pressReleaseCorner(item);
   if (item?.diagram?.kind === 'wr-screen-cutback-lead-block') return wrScreenCutback(item);
   if (item?.diagram?.kind === 'chip-delay-bull-rush-pocket-collapse') return chipDelayBullRush(item);
   if (item?.diagram?.kind === 'disguised-man-to-cover3-double-slants') return disguisedCover3Slants(item);
