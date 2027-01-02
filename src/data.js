@@ -319,7 +319,8 @@ export const briefings = [
         "diagram": {
           "kind": "press-release-vertical-stem-corner",
           "caption": "실제 선수 배치 재현이 아닌 코너 루트 일반 개념도"
-        }
+        },
+        "narrativeMode": "integrated"
       }
     ],
     "highlights": [

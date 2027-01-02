@@ -1293,7 +1293,7 @@ function pressReleaseCorner(item) {
   ${i===0?'<path data-action="wr-release" d="M170 245Q205 222 187 195" stroke="#ffd54a"/>':''}
   ${i===1?'<path data-action="vertical-stem" d="M170 215V185" stroke="#ffd54a"/><path data-action="cb-retreat" d="M170 140V85" stroke="#78c8ff"/>':''}
   ${i===2?'<path data-action="corner-break" d="M170 180L270 80" stroke="#ffd54a"/><path data-action="forward-pass" d="M85 265Q180 230 270 80" stroke="#ffd54a" stroke-dasharray="5 4"/>':''}
-  </g><g fill="#cbd5e1" font-size="12"><text x="15" y="318">노랑 실선: WR · 점선: 패스</text><text x="15" y="334">CB: 수비수 · 파랑: 후퇴</text></g></svg></details>`).join('')}</section>`;
+  </g><g fill="#cbd5e1" font-size="12"><text x="15" y="318">노랑 실선: WR · 점선: 패스</text><text x="15" y="334">CB: 수비수 · 파랑: 후퇴</text></g></svg></details>`).join('')}</section>`.replace(/[ \t]+$/gm, '');
 }
 
 export function renderTacticDiagram(item) {
